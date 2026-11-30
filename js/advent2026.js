@@ -16,7 +16,7 @@ const READ_STORAGE_KEY = 'advent2026-read';
 const VIEW_STORAGE_KEY = 'advent2026-view';
 const VALID_VIEWS = new Set(['grid', 'list']);
 
-const UNPUBLISHED_THUMB = 'assets/media/advent/unpublished.jpg';
+const UNPUBLISHED_THUMB = 'assets/media/advent/unpublished.jpg?v=20261130c';
 
 const PLATFORM_BADGE = {
   local: { label: 'Local', className: 'badge--local' },
@@ -157,7 +157,7 @@ const createListCard = ({ day, article, isRead }) => {
 
   const thumbHtml = isOpen && meta?.image
     ? `<div class="card__thumb"><img src="${escapeHtml(meta.image)}" alt="" width="272" height="153" loading="lazy" decoding="async" /></div>`
-    : `<div class="card__thumb card__thumb--unpublished"><img src="${UNPUBLISHED_THUMB}" alt="" width="1024" height="576" loading="lazy" decoding="async" /></div>`;
+    : `<div class="card__thumb card__thumb--unpublished"><img src="${UNPUBLISHED_THUMB}" alt="" width="956" height="506" loading="lazy" decoding="async" /></div>`;
   const badgeHtml = badge
     ? `<span class="badge ${badge.className} badge--corner">${escapeHtml(badge.label)}</span>`
     : '';

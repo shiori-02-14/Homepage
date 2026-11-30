@@ -8814,17 +8814,30 @@ section.fortune-section .fortune-title {
 
 @media (max-width: 560px) {
   #advent2026-page .advent-calendar {
-    overflow-x: auto;
+    overflow: hidden;
   }
 
-  #advent2026-page .advent-weekdays,
-  #advent2026-page .advent-grid {
-    min-width: 42rem;
+  #advent2026-page .advent-weekdays span {
+    height: 32px;
+    font-size: 0.62rem;
+    letter-spacing: 0;
   }
 
   #advent2026-page .advent-cell,
   #advent2026-page .advent-cell__body {
-    min-height: 5.2rem;
+    min-height: 4.4rem;
+    padding: 0.28rem 0.12rem 0.32rem;
+  }
+
+  #advent2026-page .advent-cell__date {
+    font-size: 0.82rem;
+  }
+
+  #advent2026-page .advent-cell__status {
+    margin-top: 0.35rem;
+    padding: 0.1rem 0.22rem;
+    font-size: 0.5rem;
+    letter-spacing: 0;
   }
 
   #advent2026-page .advent-list .card--article {
