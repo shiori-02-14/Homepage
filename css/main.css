@@ -9742,7 +9742,9 @@ body *::after {
 
 .card__thumb img.thumb-logo--app,
 #works-page .card--work .card__thumb img.thumb-logo--app,
-#top .cards-scroll--works .card--work .card__thumb img.thumb-logo--app {
+#top .cards-scroll--works .card--work .card__thumb img.thumb-logo--app,
+#profile-page .profile-timeline__title-icon,
+#profile-page .profile-timeline__title-icon-link {
   border-radius: 22% !important;
 }
 
