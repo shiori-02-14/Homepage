@@ -11,6 +11,13 @@ const ADVENT_ARTICLES = Object.fromEntries(
   Array.from({ length: 25 }, (_, index) => [index + 1, { title: 'タイトル未定' }])
 );
 
+ADVENT_ARTICLES[1] = {
+  title: '一人アドカレ（2026）やってみる。',
+  href: 'https://note.com/shiori_02_14_/n/n9c6f66987918',
+  image: 'https://assets.st-note.com/production/uploads/images/335939889/rectangle_large_type_2_05e290a4453266128b4807e4d43c5ce9.png?width=640',
+  platform: 'note',
+};
+
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
 const VIEW_STORAGE_KEY = 'advent2026-view';

@@ -7960,7 +7960,7 @@ section.fortune-section .fortune-title {
   height: auto;
   padding: 0;
   border: 1px solid var(--line);
-  border-radius: 1.65rem;
+  border-radius: 0;
   background: var(--surface);
   overflow: hidden;
   box-sizing: border-box;
@@ -9526,5 +9526,209 @@ section.fortune-section .fortune-title {
 }
 #coming-soon-page .section__cta {
   margin-top: 1.75rem;
+}
+
+/* Profile: Riot rank */
+#profile-page .profile-riot-stack {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.55rem;
+  align-items: stretch;
+}
+#profile-page .profile-riot__game,
+#profile-page .profile-riot__tier,
+#profile-page .profile-riot__stats,
+#profile-page .profile-riot__place {
+  word-break: keep-all;
+  line-break: strict;
+}
+#profile-page .profile-riot-block {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 0.35rem;
+  min-width: 0;
+  height: 100%;
+  padding: 0.75rem 0.4rem 0.7rem;
+  border-radius: 18px;
+  border: 1px solid var(--line);
+  background: var(--panel-bg);
+  color: inherit;
+  text-align: center;
+  text-decoration: none;
+}
+#profile-page .profile-riot-block:hover,
+#profile-page .profile-riot-block:focus-visible {
+  border-color: var(--line-strong);
+  background: var(--accent-weak);
+}
+#profile-page .profile-riot__emblem-frame {
+  width: 76px;
+  height: 76px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  flex: none;
+}
+#profile-page .profile-riot__emblem {
+  width: 76px;
+  height: 76px;
+  flex: none;
+  object-fit: contain;
+}
+#profile-page .profile-riot__emblem--wide {
+  width: 520%;
+  height: auto;
+  max-width: none;
+}
+#profile-page .profile-riot__copy {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.12rem;
+  width: 100%;
+  min-width: 0;
+}
+#profile-page .profile-riot__game {
+  display: flex;
+  align-items: baseline;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.4rem;
+  font-size: 0.72rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+}
+#profile-page .profile-riot__tier {
+  font-size: clamp(1.02rem, 2vw, 1.28rem);
+  font-weight: 650;
+  letter-spacing: 0.03em;
+  line-height: 1.25;
+  color: var(--riot-tier, var(--fg));
+}
+#profile-page .profile-riot__stats,
+#profile-page .profile-riot__place {
+  font-size: 0.74rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+#profile-page .profile-riot__bar {
+  display: block;
+  width: min(100%, 7.5rem);
+  height: 4px;
+  margin-top: 0.28rem;
+  border-radius: 999px;
+  background: var(--line-strong);
+  overflow: hidden;
+}
+#profile-page .profile-riot__bar > span {
+  display: block;
+  height: 100%;
+  width: var(--riot-winrate, 0%);
+  border-radius: inherit;
+  background: var(--riot-tier, var(--accent));
+}
+#profile-page .profile-riot-block[data-tier='iron'] { --riot-tier: #6a5f58; }
+#profile-page .profile-riot-block[data-tier='bronze'] { --riot-tier: #8a5734; }
+#profile-page .profile-riot-block[data-tier='silver'] { --riot-tier: #66707c; }
+#profile-page .profile-riot-block[data-tier='gold'] { --riot-tier: #8f6d22; }
+#profile-page .profile-riot-block[data-tier='platinum'] { --riot-tier: #3c787f; }
+#profile-page .profile-riot-block[data-tier='emerald'] { --riot-tier: #1c7450; }
+#profile-page .profile-riot-block[data-tier='diamond'] { --riot-tier: #3a66ad; }
+#profile-page .profile-riot-block[data-tier='ascendant'] { --riot-tier: #217a55; }
+#profile-page .profile-riot-block[data-tier='immortal'] { --riot-tier: #9d3952; }
+#profile-page .profile-riot-block[data-tier='radiant'] { --riot-tier: #a8842c; }
+#profile-page .profile-riot-block[data-tier='master'] { --riot-tier: #7340a8; }
+#profile-page .profile-riot-block[data-tier='grandmaster'] { --riot-tier: #a61f1f; }
+#profile-page .profile-riot-block[data-tier='challenger'] { --riot-tier: #a67c28; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='iron'] { --riot-tier: #d2c6be; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='bronze'] { --riot-tier: #e0a57a; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='silver'] { --riot-tier: #d5dbe3; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='gold'] { --riot-tier: #e3c36a; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='platinum'] { --riot-tier: #8fd4d4; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='emerald'] { --riot-tier: #7ddeaf; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='diamond'] { --riot-tier: #9ec0f5; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='ascendant'] { --riot-tier: #8ee0b4; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='immortal'] { --riot-tier: #f0a0b0; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='radiant'] { --riot-tier: #f0d78a; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='master'] { --riot-tier: #d2b0f0; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='grandmaster'] { --riot-tier: #f0a0a0; }
+:root[data-theme='dark'] #profile-page .profile-riot-block[data-tier='challenger'] { --riot-tier: #f0d48a; }
+#profile-page .profile-riot__updated {
+  margin: 0.75rem 0 0;
+  font-size: 0.75rem;
+  letter-spacing: 0.02em;
+  color: var(--muted);
+}
+#profile-page .profile-riot__empty {
+  margin: 0;
+  color: var(--muted);
+}
+@media (max-width: 640px) {
+  #profile-page .profile-riot-stack {
+    gap: 0.4rem;
+  }
+  #profile-page .profile-riot-block {
+    padding: 0.6rem 0.25rem 0.55rem;
+  }
+  #profile-page .profile-riot__emblem-frame,
+  #profile-page .profile-riot__emblem {
+    width: 56px;
+    height: 56px;
+  }
+  #profile-page .profile-riot__emblem--wide {
+    width: 520%;
+    height: auto;
+  }
+  #profile-page .profile-riot__tier {
+    font-size: 0.98rem;
+  }
+  #profile-page .profile-riot__stats,
+  #profile-page .profile-riot__place {
+    font-size: 0.66rem;
+  }
+}
+
+/* 全ページ：角丸を外す。円は肖像・状態ドット・スイッチのつまみ・クリック波紋だけ */
+body,
+body *,
+body *::before,
+body *::after {
+  border-radius: 0 !important;
+}
+
+.reload-icon-wrapper,
+.reload-icon,
+.hero__avatar,
+.status-dot,
+.theme-toggle__knob,
+.click-ripple,
+.friend-card__avatar,
+.profile-portrait,
+.profile-timeline__marker,
+.bgm-badge__icon {
+  border-radius: 50% !important;
+}
+
+.theme-toggle,
+.theme-toggle.theme-toggle--switch,
+.theme-toggle.theme-toggle--icon,
+.nav-toggle,
+.theme-toggle__track,
+.theme-toggle__track::after {
+  border-radius: 999px !important;
+}
+
+#profile-page .profile-skills__subgroup {
+  border-radius: 14px !important;
+}
+#profile-page .profile-skills__grid img {
+  border-radius: 10px !important;
+}
+#profile-page .profile-skills__grid img.profile-skills__icon--app {
+  border-radius: 22% !important;
 }
 

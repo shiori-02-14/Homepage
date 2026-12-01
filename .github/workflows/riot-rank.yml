@@ -1,0 +1,45 @@
+# パス太#SIORI のランクを data/riot-rank.json に更新する。
+#
+# League of Legends と TFT を公式 Riot API で更新する場合:
+# 1. https://developer.riotgames.com/ で API キーを発行
+# 2. このリポジトリの Settings → Secrets → Actions に
+#    RIOT_API_KEY として登録
+# 開発用キーは 24 時間で失効する。キーが無いときは公開プロフィールから更新する。
+# VALORANT の個人ランクは公式 API が返さない。TFT は tft/league/v1 を使う。
+
+name: Update Riot Rank
+
+on:
+  schedule:
+    - cron: '30 15 * * *' # 毎日 0:30 JST (15:30 UTC)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Fetch Riot rank
+        env:
+          RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+        run: node tools/fetch-riot-rank.js
+
+      - name: Commit and push if changed
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/riot-rank.json data/riot-rank.js
+          if git diff --staged --quiet; then
+            echo "No changes to commit."
+          else
+            git commit -m "chore: update Riot rank"
+            git push
+          fi
