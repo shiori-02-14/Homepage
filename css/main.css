@@ -9732,3 +9732,17 @@ body *::after {
   border-radius: 22% !important;
 }
 
+#profile-page .profile-riot-block {
+  border-radius: 18px !important;
+}
+#profile-page .profile-riot__bar,
+#profile-page .profile-riot__bar > span {
+  border-radius: 999px !important;
+}
+
+.card__thumb img.thumb-logo--app,
+#works-page .card--work .card__thumb img.thumb-logo--app,
+#top .cards-scroll--works .card--work .card__thumb img.thumb-logo--app {
+  border-radius: 22% !important;
+}
+
