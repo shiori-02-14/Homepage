@@ -18,6 +18,13 @@ ADVENT_ARTICLES[1] = {
   platform: 'note',
 };
 
+ADVENT_ARTICLES[2] = {
+  title: 'AI丸投げnoteで錬金術',
+  href: 'https://note.com/shiori_02_14_/n/nb297f83005ff',
+  image: 'https://assets.st-note.com/production/uploads/images/343295764/rectangle_large_type_2_89c3e72dbf3448dd107554e807efc67e.png?width=640',
+  platform: 'note',
+};
+
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
 const VIEW_STORAGE_KEY = 'advent2026-view';
