@@ -8496,6 +8496,7 @@ section.fortune-section .fortune-title {
 
 #advent2026-page .advent-cell__thumb {
   display: block;
+  position: relative;
   align-self: stretch;
   width: 100%;
   min-width: 0;
@@ -8508,10 +8509,12 @@ section.fortune-section .fortune-title {
 }
 
 #advent2026-page .advent-cell__thumb img {
+  position: absolute;
+  inset: 0;
   display: block;
   width: 100%;
   height: 100%;
-  object-fit: contain;
+  object-fit: cover;
   object-position: center;
 }
 
@@ -8809,6 +8812,12 @@ section.fortune-section .fortune-title {
   #advent2026-page main.wrap,
   #advent2026-page .site-header__inner {
     max-width: min(96vw, 1180px);
+  }
+}
+
+@media (max-width: 640px) {
+  #advent2026-page .advent-calendar {
+    display: none;
   }
 }
 
