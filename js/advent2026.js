@@ -25,6 +25,13 @@ ADVENT_ARTICLES[2] = {
   platform: 'note',
 };
 
+ADVENT_ARTICLES[3] = {
+  title: '〇〇は過小評価されている！',
+  href: 'https://note.com/shiori_02_14_/n/n3274218c9e7b',
+  image: 'https://assets.st-note.com/production/uploads/images/335794150/rectangle_large_type_2_f0267d00619f3697fc61395ffdadf2d9.png?width=640',
+  platform: 'note',
+};
+
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
 const VIEW_STORAGE_KEY = 'advent2026-view';
