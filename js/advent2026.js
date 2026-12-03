@@ -31,6 +31,12 @@ ADVENT_ARTICLES[3] = {
   image: 'https://assets.st-note.com/production/uploads/images/335794150/rectangle_large_type_2_f0267d00619f3697fc61395ffdadf2d9.png?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[4] = {
+  title: '〇〇に課金しろ',
+  href: 'https://note.com/shiori_02_14_/n/nf12c9232eae0',
+  image: 'https://assets.st-note.com/production/uploads/images/344327214/rectangle_large_type_2_0c0d505a591bd8738e555c35851a2c5c.png?width=640',
+  platform: 'note',
+};
 
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
