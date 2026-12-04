@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-02T13:11:15.267Z",
+  "updatedAt": "2026-12-04T22:39:59.953Z",
   "gameName": "パス太",
   "tagLine": "SIORI",
-  "puuid": "SZMJJCuCg8eUeoumkKw2_UYXcNXF8l-2aQ7gLpMM4NtSo4-9kqcxvWtCZYvBeb84EC6Uq3Z2zYgqDg",
+  "puuid": null,
   "avatarUrl": "https://media.valorant-api.com/playercards/7c00e96c-48fa-e79a-8bf7-de9edb529e54/smallart.png",
   "games": [
     {
@@ -24,39 +24,21 @@
       "source": "public-profile"
     },
     {
-      "id": "lol-RANKED_SOLO_5x5",
-      "game": "lol",
-      "name": "League of Legends",
-      "queueType": "RANKED_SOLO_5x5",
-      "region": "JP",
-      "tier": "BRONZE",
-      "rank": "IV",
-      "leaguePoints": 77,
-      "pointsUnit": "LP",
-      "wins": 17,
-      "losses": 17,
-      "hotStreak": false,
-      "level": 33,
-      "emblemUrl": "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-emblem/emblem-bronze.png",
-      "href": "https://op.gg/lol/summoners/jp/%E3%83%91%E3%82%B9%E5%A4%AA-SIORI",
-      "source": "public-profile"
-    },
-    {
       "id": "tft",
       "game": "tft",
       "name": "TFT",
       "queueType": "RANKED_TFT",
       "region": "JP",
-      "tier": "GOLD",
-      "rank": "I",
-      "leaguePoints": 44,
+      "tier": "BRONZE",
+      "rank": "II",
+      "leaguePoints": 55,
       "pointsUnit": "LP",
-      "wins": 119,
-      "losses": 93,
+      "wins": 3,
+      "losses": 3,
       "hotStreak": false,
       "level": 33,
       "record": "top4",
-      "emblemUrl": "https://c-tft-api.op.gg/img/set/18/tft-regalia/TFT_Regalia_Gold.png",
+      "emblemUrl": "https://c-tft-api.op.gg/img/set/18/tft-regalia/TFT_Regalia_Bronze.png",
       "href": "https://op.gg/tft/summoners/jp/%E3%83%91%E3%82%B9%E5%A4%AA-SIORI",
       "source": "public-profile"
     }
