@@ -1,8 +1,8 @@
 window.__RIOT_RANK__ = {
-  "updatedAt": "2026-12-04T22:39:59.953Z",
+  "updatedAt": "2026-12-05T22:25:20.123Z",
   "gameName": "パス太",
   "tagLine": "SIORI",
-  "puuid": null,
+  "puuid": "SZMJJCuCg8eUeoumkKw2_UYXcNXF8l-2aQ7gLpMM4NtSo4-9kqcxvWtCZYvBeb84EC6Uq3Z2zYgqDg",
   "avatarUrl": "https://media.valorant-api.com/playercards/7c00e96c-48fa-e79a-8bf7-de9edb529e54/smallart.png",
   "games": [
     {
@@ -21,6 +21,24 @@ window.__RIOT_RANK__ = {
       "level": 41,
       "emblemUrl": "https://media.valorant-api.com/competitivetiers/03621f52-342b-cf4e-4f86-9350a49c6d04/7/largeicon.png",
       "href": "https://op.gg/valorant/profile/%E3%83%91%E3%82%B9%E5%A4%AA-SIORI",
+      "source": "public-profile"
+    },
+    {
+      "id": "lol-RANKED_SOLO_5x5",
+      "game": "lol",
+      "name": "League of Legends",
+      "queueType": "RANKED_SOLO_5x5",
+      "region": "JP",
+      "tier": "BRONZE",
+      "rank": "III",
+      "leaguePoints": 3,
+      "pointsUnit": "LP",
+      "wins": 18,
+      "losses": 17,
+      "hotStreak": false,
+      "level": 33,
+      "emblemUrl": "https://raw.communitydragon.org/latest/plugins/rcp-fe-lol-static-assets/global/default/images/ranked-emblem/emblem-bronze.png",
+      "href": "https://op.gg/lol/summoners/jp/%E3%83%91%E3%82%B9%E5%A4%AA-SIORI",
       "source": "public-profile"
     },
     {
