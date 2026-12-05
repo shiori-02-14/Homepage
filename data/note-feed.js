@@ -1,5 +1,13 @@
 window.__NOTE_FEED__ = [
   {
+    "title": "滑らない話",
+    "link": "https://note.com/shiori_02_14_/n/ne61cec102bb7",
+    "date": "2026/12/05",
+    "dateMs": 1796441810000,
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/344961925/rectangle_large_type_2_cf49891ae55d9ba88e7e7ab7dd7863d9.png?width=640",
+    "source": "note"
+  },
+  {
     "title": "〇〇に課金しろ",
     "link": "https://note.com/shiori_02_14_/n/nf12c9232eae0",
     "date": "2026/12/03",
