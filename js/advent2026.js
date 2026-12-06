@@ -37,6 +37,12 @@ ADVENT_ARTICLES[4] = {
   image: 'https://assets.st-note.com/production/uploads/images/344327214/rectangle_large_type_2_0c0d505a591bd8738e555c35851a2c5c.png?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[5] = {
+  title: '滑らない話',
+  href: 'https://note.com/shiori_02_14_/n/ne61cec102bb7',
+  image: 'https://assets.st-note.com/production/uploads/images/344961925/rectangle_large_type_2_cf49891ae55d9ba88e7e7ab7dd7863d9.png?width=640',
+  platform: 'note',
+};
 
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
