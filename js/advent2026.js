@@ -43,6 +43,12 @@ ADVENT_ARTICLES[5] = {
   image: 'https://assets.st-note.com/production/uploads/images/344961925/rectangle_large_type_2_cf49891ae55d9ba88e7e7ab7dd7863d9.png?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[6] = {
+  title: 'Macの選び方（令和最新版）',
+  href: 'https://qiita.com/shiori_02_14_/items/3a182431ffa34c755078',
+  image: 'https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDE5OTM5MiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5MTk3NTg0Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTE5MjkxMzNmYWNiZTkwZWY3ZjY4ZjkwMzFmMzAwNDc%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9d666eb65a382fa9d1b3774f2f047a8b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9TWFjJUUzJTgxJUFFJUU5JTgxJUI4JUUzJTgxJUIzJUU2JTk2JUI5JUVGJUJDJTg4JUU0JUJCJUE0JUU1JTkyJThDJUU2JTlDJTgwJUU2JTk2JUIwJUU3JTg5JTg4JUVGJUJDJTg5JnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9ODQ1YzYyM2M2YTU0NmQ2NjlkMzExNDJjZWZjODcxYmQ&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGlvcmlfMDJfMTRfJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTMyMjRlNzQ3ODUxYTFjOGE3YTgxYzU2NmZmMGRiOGQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9a218ea733943f48b35d9f5cc48c1b0c',
+  platform: 'qiita',
+};
 
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
