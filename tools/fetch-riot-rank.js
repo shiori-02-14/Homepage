@@ -7,8 +7,13 @@
  *   本番キーを環境変数 RIOT_API_KEY に入れる。
  * キーが無いときは、同じランクが載っている公開プロフィールから補う。
  *
- * VALORANT の個人ランクは公式 API が返さないので、公開プロフィールの
- * competitiveTier を使う。
+ * VALORANT は Tracker.gg の公開プロフィールを使う。
+ * 公式の Tracker API キーがあるときは TRN_API_KEY を渡す。
+ * キーが無く、サイト側にブロックされたときは前回の VALORANT を残す。
+ *
+ * 表示するランクは、取れた範囲での最高（ピーク）を優先する。
+ * LoL は今シーズンの Top tier、TFT は今セットと過去セットの最高、
+ * VALORANT は Tracker の competitive ピーク。
  *
  * ローカル: node tools/fetch-riot-rank.js
  *          RIOT_API_KEY=RGAPI-... node tools/fetch-riot-rank.js
@@ -28,6 +33,87 @@ const HTML_HEADERS = {
 };
 
 const NUMBER_TO_RANK = { 1: 'I', 2: 'II', 3: 'III', 4: 'IV' };
+
+const TIER_SCORE = {
+  IRON: 1,
+  BRONZE: 2,
+  SILVER: 3,
+  GOLD: 4,
+  PLATINUM: 5,
+  EMERALD: 6,
+  DIAMOND: 7,
+  MASTER: 8,
+  GRANDMASTER: 9,
+  CHALLENGER: 10,
+};
+const DIVISION_SCORE = { IV: 1, III: 2, II: 3, I: 4 };
+
+const rankScore = (tier, division, leaguePoints) => {
+  const tierScore = TIER_SCORE[tier];
+  if (!tierScore) return -1;
+  const divisionScore = division ? (DIVISION_SCORE[division] || 0) : 5;
+  const points = Number.isFinite(leaguePoints) ? leaguePoints : 0;
+  return tierScore * 1000000 + divisionScore * 10000 + points;
+};
+
+const parseTierLabel = (label) => {
+  const match = String(label || '').trim().match(/^(Iron|Bronze|Silver|Gold|Platinum|Emerald|Diamond|Master|Grandmaster|Challenger)(?:\s+([1-4]))?$/i);
+  if (!match) return null;
+  return {
+    tier: match[1].toUpperCase(),
+    rank: match[2] ? NUMBER_TO_RANK[Number(match[2])] : null,
+  };
+};
+
+const parseLolPeak = (html) => {
+  const marker = 'previous season will be recorded.';
+  const start = html.indexOf(marker);
+  if (start < 0) return null;
+  const next = html.indexOf(marker, start + marker.length);
+  const section = html.slice(start, next > start ? next : start + 3000);
+  const badge = section.indexOf('>Top tier<');
+  if (badge < 0) return null;
+  const windowHtml = section.slice(Math.max(0, badge - 700), badge);
+  const tier = [...windowHtml.matchAll(/<strong class="text-sm">([^<]+)<\/strong>/g)].pop();
+  const lp = [...windowHtml.matchAll(/(\d+)(?:<!-- -->)?\s*LP/g)].pop();
+  if (!tier || !lp) return null;
+  const parsed = parseTierLabel(tier[1]);
+  if (!parsed) return null;
+  return { ...parsed, leaguePoints: Number(lp[1]) };
+};
+
+const extractJsonArray = (text, key) => {
+  const token = `"${key}":`;
+  const start = text.indexOf(token);
+  if (start < 0) return null;
+  const bracket = text.indexOf('[', start + token.length);
+  if (bracket < 0 || bracket - start > 24) return null;
+  let depth = 0;
+  let inString = false;
+  let escaped = false;
+  for (let index = bracket; index < text.length; index += 1) {
+    const char = text[index];
+    if (inString) {
+      if (escaped) escaped = false;
+      else if (char === '\\') escaped = true;
+      else if (char === '"') inString = false;
+      continue;
+    }
+    if (char === '"') inString = true;
+    else if (char === '[') depth += 1;
+    else if (char === ']') {
+      depth -= 1;
+      if (depth === 0) {
+        try {
+          return JSON.parse(text.slice(bracket, index + 1));
+        } catch {
+          return null;
+        }
+      }
+    }
+  }
+  return null;
+};
 
 const VALORANT_TIERS = {
   0: ['UNRANKED', null],
@@ -66,7 +152,7 @@ const jsPath = path.join(__dirname, '../data/riot-rank.js');
 const riotIdSlug = `${GAME_NAME}-${TAG_LINE}`;
 
 const lolProfileUrl = () => `https://op.gg/lol/summoners/jp/${encodeURIComponent(riotIdSlug)}`;
-const valorantProfileUrl = () => `https://op.gg/valorant/profile/${encodeURIComponent(riotIdSlug)}`;
+const valorantTrackerPage = () => `https://tracker.gg/valorant/profile/riot/${encodeURIComponent(`${GAME_NAME}#${TAG_LINE}`)}/overview`;
 const tftProfileUrl = () => `https://op.gg/tft/summoners/jp/${encodeURIComponent(riotIdSlug)}`;
 
 const lolEmblemUrl = (tier) => {
@@ -214,6 +300,7 @@ const fetchLolFromPublic = async () => {
     level: null,
     profileIconId: iconMatch ? Number(iconMatch[1]) : null,
     entries: parseLolDescription(description),
+    peak: parseLolPeak(html),
   };
 };
 
@@ -262,32 +349,75 @@ const lolIconUrl = async (iconId) => {
   return `https://raw.communitydragon.org/latest/game/assets/ux/summonericons/profileicon${iconId}.png`;
 };
 
-const fetchValorantFromPublic = async () => {
-  const html = await fetchText(valorantProfileUrl(), HTML_HEADERS);
-  const text = html.replace(/\\"/g, '"');
-  const marker = `"gameName":"${GAME_NAME}","tagLine":"${TAG_LINE}"`;
-  const index = text.indexOf(marker);
-  if (index < 0) throw new Error('VALORANT profile was not found.');
-
-  const slice = text.slice(index, index + 1200);
-  const tierId = Number(slice.match(/"competitiveTier":(\d+)/)?.[1]);
-  const level = Number(slice.match(/"level":(\d+)/)?.[1]);
-  const region = slice.match(/"region":"([a-z]+)"/i)?.[1] || 'ap';
-  const cardId = slice.match(/"playerCardId":"([0-9a-f-]+)"/i)?.[1] || null;
-  const mapped = VALORANT_TIERS[tierId];
-  if (!mapped) throw new Error(`Unknown VALORANT tier id ${tierId}.`);
-
-  const [tier, rank] = mapped;
+const valorantTierFromStat = (stat) => {
+  if (!stat) return null;
+  const named = parseTierLabel(stat.metadata?.tierName || stat.displayValue);
+  const iconId = Number(String(stat.metadata?.iconUrl || '').match(/tiersv2\/(\d+)/)?.[1]);
+  const fromIcon = VALORANT_TIERS[iconId];
+  const tier = named?.tier || fromIcon?.[0];
+  if (!tier || tier === 'UNRANKED') return null;
+  const rank = named ? named.rank : (fromIcon?.[1] ?? null);
+  const tierId = fromIcon ? iconId : Number(Object.entries(VALORANT_TIERS).find(([, value]) => value[0] === tier && value[1] === rank)?.[0]);
   return {
-    source: 'public-profile',
-    tierId,
-    level: Number.isFinite(level) ? level : null,
-    region: region.toUpperCase(),
-    cardId,
     tier,
     rank,
-    emblemUrl: await valorantEmblemUrl(tierId),
+    tierId: Number.isFinite(tierId) ? tierId : null,
+  };
+};
+
+const fetchValorantFromTracker = async () => {
+  const riotId = encodeURIComponent(`${GAME_NAME}#${TAG_LINE}`);
+  const apiKey = process.env.TRN_API_KEY || '';
+  const url = apiKey
+    ? `https://public-api.tracker.gg/v2/valorant/standard/profile/riot/${riotId}`
+    : `https://api.tracker.gg/api/v2/valorant/standard/profile/riot/${riotId}`;
+  const headers = {
+    Accept: 'application/json',
+    'User-Agent': HTML_HEADERS['User-Agent'],
+    Referer: 'https://tracker.gg/',
+    Origin: 'https://tracker.gg',
+  };
+  if (apiKey) headers['TRN-Api-Key'] = apiKey;
+
+  const response = await fetch(url, {
+    headers,
+    signal: AbortSignal.timeout(20000),
+  });
+  if (!response.ok) {
+    throw new Error(`Tracker ${response.status}`);
+  }
+  const payload = await response.json();
+  const data = payload?.data;
+  const segments = data?.segments || [];
+  const season = segments.find((segment) => (
+    segment.type === 'season'
+    && segment.attributes?.playlist === 'competitive'
+    && segment.stats?.rank
+  ));
+  const peakStat = segments.find((segment) => segment.type === 'peak-rating' && segment.attributes?.playlist === 'competitive')?.stats?.peakRating
+    || season?.stats?.peakRank;
+  const current = valorantTierFromStat(season?.stats?.rank);
+  const peak = valorantTierFromStat(peakStat);
+  const shown = peak && rankScore(peak.tier, peak.rank, 0) > rankScore(current?.tier, current?.rank, 0)
+    ? peak
+    : current;
+  if (!shown) throw new Error('Tracker competitive rank was missing.');
+
+  const cardId = String(data.platformInfo?.avatarUrl || '').match(/playercards\/([0-9a-f-]+)/i)?.[1] || null;
+  const wins = season?.stats?.matchesWon?.value;
+  const losses = season?.stats?.matchesLost?.value;
+  return {
+    source: 'tracker',
+    tier: shown.tier,
+    rank: shown.rank,
+    peak: Boolean(peak && shown === peak),
+    wins: Number.isFinite(wins) ? wins : null,
+    losses: Number.isFinite(losses) ? losses : null,
+    level: Number.isFinite(data.metadata?.accountLevel) ? data.metadata.accountLevel : null,
+    region: String(data.metadata?.activeShard || 'ap').toUpperCase(),
+    emblemUrl: shown.tierId ? await valorantEmblemUrl(shown.tierId) : null,
     avatarUrl: await valorantAvatarUrl(cardId),
+    href: valorantTrackerPage(),
   };
 };
 
@@ -302,24 +432,35 @@ const toLolGames = (info) => {
     hotStreak: false,
   }];
 
-  return entries.map((entry) => ({
-    id: entry.queueType ? `lol-${entry.queueType}` : 'lol',
-    game: 'lol',
-    name: 'League of Legends',
-    queueType: entry.queueType,
-    region: 'JP',
-    tier: entry.tier,
-    rank: entry.rank,
-    leaguePoints: entry.leaguePoints,
-    pointsUnit: 'LP',
-    wins: entry.wins,
-    losses: entry.losses,
-    hotStreak: entry.hotStreak,
-    level: info.level,
-    emblemUrl: lolEmblemUrl(entry.tier),
-    href: lolProfileUrl(),
-    source: info.source,
-  }));
+  return entries.map((entry) => {
+    const peak = info.peak;
+    const usePeak = Boolean(
+      peak
+      && entry.queueType === 'RANKED_SOLO_5x5'
+      && rankScore(peak.tier, peak.rank, peak.leaguePoints) > rankScore(entry.tier, entry.rank, entry.leaguePoints),
+    );
+    const sameStep = usePeak && peak.tier === entry.tier && peak.rank === entry.rank;
+    const shown = usePeak ? peak : entry;
+    return {
+      id: entry.queueType ? `lol-${entry.queueType}` : 'lol',
+      game: 'lol',
+      name: 'League of Legends',
+      queueType: entry.queueType,
+      region: 'JP',
+      tier: shown.tier,
+      rank: shown.rank,
+      leaguePoints: shown.leaguePoints,
+      pointsUnit: 'LP',
+      wins: usePeak && !sameStep ? null : entry.wins,
+      losses: usePeak && !sameStep ? null : entry.losses,
+      hotStreak: usePeak && !sameStep ? false : entry.hotStreak,
+      level: info.level,
+      peak: usePeak || undefined,
+      emblemUrl: lolEmblemUrl(shown.tier),
+      href: lolProfileUrl(),
+      source: info.source,
+    };
+  });
 };
 
 const tftEmblemFallback = (tier) => {
@@ -335,7 +476,7 @@ const fetchTftFromPublic = async () => {
   const index = text.indexOf(marker);
   if (index < 0) throw new Error('TFT profile was not found.');
 
-  const slice = text.slice(index, index + 1600);
+  const slice = text.slice(index, index + 5000);
   const level = Number(slice.match(/"level":(\d+)/)?.[1]);
   const iconId = Number(slice.match(/"profileIconId":(\d+)/)?.[1]);
   const ranked = slice.match(/"queueType":"RANKED_TFT","tier":(?:"([A-Z]+)"|null),"division":(?:"([IV]+)"|null),"points":(\d+|null),"pointsType":"[^"]*","imageUrl":"([^"]*)","top4Count":(\d+|null),"games":(\d+|null)/);
@@ -344,6 +485,28 @@ const fetchTftFromPublic = async () => {
   const tier = ranked[1] || 'UNRANKED';
   const top4 = ranked[5] === 'null' ? null : Number(ranked[5]);
   const gamesPlayed = ranked[6] === 'null' ? null : Number(ranked[6]);
+
+  const previousSeasons = extractJsonArray(slice, 'previousSeasons') || [];
+  const bestPast = previousSeasons.reduce((best, season) => {
+    const past = (season.ranks || []).find((item) => item.queueType === 'RANKED_TFT');
+    if (!past?.tier || past.tier === 'UNRANKED') return best;
+    const setNumber = String(season.setName || '').match(/(\d+)/)?.[1] || null;
+    const pastTop4 = typeof past.top4Count === 'number' ? past.top4Count : null;
+    const pastGames = typeof past.games === 'number' ? past.games : null;
+    const candidate = {
+      tier: past.tier,
+      rank: past.division || null,
+      leaguePoints: typeof past.points === 'number' ? past.points : null,
+      wins: pastTop4,
+      losses: Number.isFinite(pastTop4) && Number.isFinite(pastGames) ? pastGames - pastTop4 : null,
+      emblemUrl: past.imageUrl || tftEmblemFallback(past.tier),
+      peakNote: setNumber ? `セット${setNumber}` : null,
+    };
+    if (!best || rankScore(candidate.tier, candidate.rank, candidate.leaguePoints) > rankScore(best.tier, best.rank, best.leaguePoints)) {
+      return candidate;
+    }
+    return best;
+  }, null);
 
   return {
     source: 'public-profile',
@@ -356,6 +519,7 @@ const fetchTftFromPublic = async () => {
     losses: Number.isFinite(top4) && Number.isFinite(gamesPlayed) ? gamesPlayed - top4 : null,
     hotStreak: false,
     emblemUrl: tier === 'UNRANKED' ? null : (ranked[4] || tftEmblemFallback(tier)),
+    bestPast,
   };
 };
 
@@ -379,25 +543,32 @@ const fetchTftFromRiot = async (key, puuid) => {
   };
 };
 
-const toTftGame = (info) => ({
-  id: 'tft',
-  game: 'tft',
-  name: 'TFT',
-  queueType: info.tier === 'UNRANKED' ? null : 'RANKED_TFT',
-  region: 'JP',
-  tier: info.tier,
-  rank: info.rank,
-  leaguePoints: info.leaguePoints,
-  pointsUnit: 'LP',
-  wins: info.wins,
-  losses: info.losses,
-  hotStreak: info.hotStreak,
-  level: info.level,
-  record: 'top4',
-  emblemUrl: info.emblemUrl,
-  href: tftProfileUrl(),
-  source: info.source,
-});
+const toTftGame = (info) => {
+  const past = info.bestPast;
+  const usePast = Boolean(past) && rankScore(past.tier, past.rank, past.leaguePoints) > rankScore(info.tier, info.rank, info.leaguePoints);
+  const shown = usePast ? past : info;
+  return {
+    id: 'tft',
+    game: 'tft',
+    name: 'TFT',
+    queueType: shown.tier === 'UNRANKED' ? null : 'RANKED_TFT',
+    region: 'JP',
+    tier: shown.tier,
+    rank: shown.rank,
+    leaguePoints: shown.leaguePoints,
+    pointsUnit: 'LP',
+    wins: shown.wins,
+    losses: shown.losses,
+    hotStreak: usePast ? false : info.hotStreak,
+    level: info.level,
+    record: 'top4',
+    peak: usePast || undefined,
+    peakNote: usePast ? past.peakNote : undefined,
+    emblemUrl: shown.emblemUrl,
+    href: tftProfileUrl(),
+    source: info.source,
+  };
+};
 
 const toValorantGame = (info) => ({
   id: 'valorant',
@@ -409,12 +580,13 @@ const toValorantGame = (info) => ({
   rank: info.rank,
   leaguePoints: null,
   pointsUnit: 'RR',
-  wins: null,
-  losses: null,
+  wins: Number.isFinite(info.wins) ? info.wins : null,
+  losses: Number.isFinite(info.losses) ? info.losses : null,
   hotStreak: false,
   level: info.level,
+  peak: info.peak || undefined,
   emblemUrl: info.tier === 'UNRANKED' ? null : info.emblemUrl,
-  href: valorantProfileUrl(),
+  href: info.href || valorantTrackerPage(),
   source: info.source,
 });
 
@@ -425,8 +597,8 @@ const canonical = (data) => {
 
 const main = async () => {
   const key = process.env.RIOT_API_KEY || '';
-  const valorantPromise = fetchValorantFromPublic().catch((error) => {
-    console.error(`VALORANT rank fetch failed: ${error.message}`);
+  const valorantPromise = fetchValorantFromTracker().catch((error) => {
+    console.error(`VALORANT tracker fetch failed: ${error.message}`);
     return null;
   });
   const tftPublicPromise = fetchTftFromPublic().catch((error) => {
@@ -438,6 +610,12 @@ const main = async () => {
   let tftInfo = null;
   if (key) {
     lolInfo = await fetchLolFromRiot(key);
+    try {
+      const html = await fetchText(lolProfileUrl(), HTML_HEADERS);
+      lolInfo.peak = parseLolPeak(html);
+    } catch (error) {
+      console.warn(`LoL peak lookup skipped: ${error.message}`);
+    }
     try {
       tftInfo = await fetchTftFromRiot(key, lolInfo.puuid);
     } catch (error) {
@@ -451,10 +629,13 @@ const main = async () => {
     }
   }
 
+  const previous = fs.existsSync(outPath) ? JSON.parse(fs.readFileSync(outPath, 'utf8')) : null;
   const [valorantInfo, tftPublic] = await Promise.all([valorantPromise, tftPublicPromise]);
+  const previousValorant = previous?.games?.find((game) => game.game === 'valorant') || null;
   if (tftInfo) {
     tftInfo.emblemUrl = tftPublic?.emblemUrl || tftInfo.emblemUrl;
     tftInfo.level = tftInfo.level ?? tftPublic?.level ?? null;
+    tftInfo.bestPast = tftPublic?.bestPast || null;
   } else {
     tftInfo = tftPublic;
   }
@@ -463,7 +644,12 @@ const main = async () => {
   }
 
   const games = [];
-  if (valorantInfo) games.push(toValorantGame(valorantInfo));
+  if (valorantInfo) {
+    games.push(toValorantGame(valorantInfo));
+  } else if (previousValorant) {
+    console.warn('Keeping the previous VALORANT snapshot.');
+    games.push(previousValorant);
+  }
   if (lolInfo) games.push(...toLolGames(lolInfo));
   if (tftInfo) games.push(toTftGame(tftInfo));
 
@@ -476,6 +662,7 @@ const main = async () => {
   }
 
   const avatarUrl = valorantInfo?.avatarUrl
+    || previous?.avatarUrl
     || (lolInfo ? await lolIconUrl(lolInfo.profileIconId) : null);
 
   const output = {
@@ -487,10 +674,9 @@ const main = async () => {
     games,
   };
 
-  const previous = fs.existsSync(outPath) ? JSON.parse(fs.readFileSync(outPath, 'utf8')) : null;
   if (previous && canonical(previous) === canonical(output)) {
     console.log('Rank is unchanged.');
-    games.forEach((game) => console.log(`- ${game.name}: ${game.tier} ${game.rank || ''}`.trim()));
+    games.forEach((game) => console.log(`- ${game.name}: ${game.tier} ${game.rank || ''}${game.peak ? ' (peak)' : ''}`.trim()));
     return;
   }
 
@@ -498,7 +684,7 @@ const main = async () => {
   fs.writeFileSync(outPath, jsonText, 'utf8');
   fs.writeFileSync(jsPath, `window.__RIOT_RANK__ = ${JSON.stringify(output, null, 2)};\n`, 'utf8');
   console.log(`Saved ${games.length} rank${games.length === 1 ? '' : 's'}.`);
-  games.forEach((game) => console.log(`- ${game.name}: ${game.tier} ${game.rank || ''} (${game.source})`.trim()));
+  games.forEach((game) => console.log(`- ${game.name}: ${game.tier} ${game.rank || ''}${game.peak ? ' (peak)' : ''} (${game.source})`.trim()));
   console.log(`→ ${outPath}`);
   console.log(`→ ${jsPath}`);
 };

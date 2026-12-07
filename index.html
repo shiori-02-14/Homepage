@@ -27,7 +27,7 @@
   <meta name="twitter:image" content="https://i.pinimg.com/736x/59/0c/a0/590ca0a7e1027cea004f6313ca834456.jpg?v=20260602" />
   <meta name="twitter:image:alt" content="しおり🔖のアイコン" />
   
-  <link rel="stylesheet" href="css/main.css?v=20261201-app" />
+  <link rel="stylesheet" href="css/main.css?v=20261207-omikuji16" />
   <!-- Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -357,45 +357,441 @@
     </section>
 
     <section class="narrow fortune-section" aria-labelledby="fortune">
-      <div class="section__intro section__intro--bar fortune-section__intro">
+      <div class="section__intro section__intro--split fortune-section__intro">
         <h2 id="fortune" class="fortune-title">おみくじ</h2>
+        <button id="fortune-sound-toggle" class="fortune-sound-toggle" type="button" aria-pressed="true" aria-label="効果音をオフにする">
+          <span class="fortune-sound-toggle__dot" aria-hidden="true"></span>
+          <span class="fortune-sound-toggle__label">音 入</span>
+        </button>
       </div>
+
       <div class="fortune-container">
-        <div class="fortune-slip">
-          <div class="fortune-slip__inner">
-            <span class="fortune-slip__mark fortune-slip__mark--tl" aria-hidden="true"></span>
-            <span class="fortune-slip__mark fortune-slip__mark--tr" aria-hidden="true"></span>
-            <span class="fortune-slip__mark fortune-slip__mark--bl" aria-hidden="true"></span>
-            <span class="fortune-slip__mark fortune-slip__mark--br" aria-hidden="true"></span>
-            <div class="fortune-slip__content">
-                <div class="fortune-slip__stage">
-                  <span class="fortune-shine" aria-hidden="true"></span>
-                  <p class="fortune-slip__seal" aria-hidden="true">御神<span class="fortune-slip__kuji">籤</span></p>
-                <button id="fortune-btn" class="btn btn--ghost fortune-btn" type="button">
-                  今日の運勢を引く
-                </button>
-                <div id="fortune-result" class="fortune-result" aria-live="polite">
-                  <div class="fortune-slot">
-                    <div class="fortune-slot-reel" id="fortune-slot-reel"></div>
+        <div class="fortune-sanctuary" id="fortune-sanctuary" data-state="idle">
+          <canvas id="fortune-canvas" class="fortune-canvas" aria-hidden="true"></canvas>
+          <span class="fortune-godrays" aria-hidden="true"></span>
+
+          <span class="fortune-slip__mark fortune-slip__mark--tl" aria-hidden="true"></span>
+          <span class="fortune-slip__mark fortune-slip__mark--tr" aria-hidden="true"></span>
+          <span class="fortune-slip__mark fortune-slip__mark--bl" aria-hidden="true"></span>
+          <span class="fortune-slip__mark fortune-slip__mark--br" aria-hidden="true"></span>
+
+          <!-- 聖域の上部装飾：本格的な注連縄と立体紙垂 -->
+          <div class="fortune-shimenawa-top" aria-hidden="true">
+            <svg class="fortune-shimenawa-top__svg" viewBox="0 0 520 60" fill="none" xmlns="http://www.w3.org/2000/svg">
+              <defs>
+                <linearGradient id="fortune-rope-grad" x1="0" y1="8" x2="0" y2="26" gradientUnits="userSpaceOnUse">
+                  <stop offset="0%" stop-color="var(--fortune-rope-light)" />
+                  <stop offset="52%" stop-color="var(--fortune-rope-mid)" />
+                  <stop offset="100%" stop-color="var(--fortune-rope-dark)" />
+                </linearGradient>
+                <filter id="fortune-shide-shadow" x="-20%" y="-10%" width="140%" height="140%">
+                  <feDropShadow dx="0" dy="2" stdDeviation="1.5" flood-color="#1c1610" flood-opacity="0.12" />
+                </filter>
+              </defs>
+              <!-- 中央が太く両端が細くなる縒り注連縄 -->
+              <path
+                d="M14 10 Q135 20 260 13 Q385 20 506 10 L506 13.5 Q385 27 260 22 Q135 27 14 13.5 Z"
+                fill="url(#fortune-rope-grad)"
+                stroke="var(--fortune-wood-stroke)"
+                stroke-opacity="0.45"
+                stroke-width="0.7"
+              />
+              <!-- 縄の縒り目（ねじり陰影） -->
+              <g stroke="var(--fortune-rope-dark)" stroke-opacity="0.45" stroke-width="0.9" stroke-linecap="round">
+                <path d="M52 12.5 L60 16.5" /><path d="M84 14 L93 18.8" /><path d="M118 15.5 L128 21" />
+                <path d="M154 16.5 L164 22.5" /><path d="M192 16 L202 22.5" /><path d="M230 14.8 L240 21.8" />
+                <path d="M280 21.8 L290 14.8" /><path d="M318 22.5 L328 16" /><path d="M356 22.5 L366 16.5" />
+                <path d="M392 21 L402 15.5" /><path d="M427 18.8 L436 14" /><path d="M460 16.5 L468 12.5" />
+              </g>
+              <!-- 結び目の細い朱紐（中央と両端） -->
+              <line x1="258" y1="12.5" x2="258" y2="22.5" stroke="var(--fortune-red)" stroke-opacity="0.65" stroke-width="1.2" />
+              <line x1="262" y1="12.5" x2="262" y2="22.5" stroke="var(--fortune-red)" stroke-opacity="0.65" stroke-width="1.2" />
+              <line x1="28" y1="10.5" x2="28" y2="15" stroke="var(--fortune-red)" stroke-opacity="0.55" stroke-width="1.1" />
+              <line x1="492" y1="10.5" x2="492" y2="15" stroke="var(--fortune-red)" stroke-opacity="0.55" stroke-width="1.1" />
+
+              <!-- 折り目のある立体的な紙垂 4枚 -->
+              <g filter="url(#fortune-shide-shadow)">
+                <g class="fortune-shide fortune-shide--1">
+                  <polygon points="104,19 112,19 109,29 101,29" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="101,29 114,29 110,39 103,39" fill="var(--fortune-shide-fold)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="103,39 115,39 109,52 100,45" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                </g>
+                <g class="fortune-shide fortune-shide--2">
+                  <polygon points="204,21 212,21 209,31 201,31" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="201,31 214,31 210,41 203,41" fill="var(--fortune-shide-fold)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="203,41 215,41 209,54 200,47" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                </g>
+                <g class="fortune-shide fortune-shide--3">
+                  <polygon points="308,21 316,21 319,31 311,31" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="306,31 319,31 317,41 310,41" fill="var(--fortune-shide-fold)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="305,41 317,41 320,47 311,54" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                </g>
+                <g class="fortune-shide fortune-shide--4">
+                  <polygon points="408,19 416,19 419,29 411,29" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="406,29 419,29 417,39 410,39" fill="var(--fortune-shide-fold)" stroke="var(--line-strong)" stroke-width="0.7" />
+                  <polygon points="405,39 417,39 420,45 411,52" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.7" />
+                </g>
+              </g>
+            </svg>
+          </div>
+
+          <!-- 第1幕：おみくじ筒ステージ -->
+          <div class="fortune-shrine-stage">
+            <div class="fortune-shrine-visual">
+              <p class="fortune-shrine-side fortune-shrine-side--left" aria-hidden="true">今日の運勢を占う</p>
+
+              <button
+                id="fortune-tube-trigger"
+                class="fortune-tube-trigger"
+                type="button"
+                aria-label="御神籤筒を振って今日の運勢を引く"
+              >
+                <svg class="fortune-tube-svg" viewBox="0 0 260 286" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <defs>
+                    <clipPath id="fortune-stick-clip">
+                      <rect x="88" y="-26" width="84" height="114" />
+                    </clipPath>
+                    <radialGradient id="fortune-ambient-glow" cx="50%" cy="52%" r="48%">
+                      <stop offset="0%" stop-color="var(--fortune-gold)" stop-opacity="0.18" />
+                      <stop offset="55%" stop-color="var(--fortune-gold)" stop-opacity="0.05" />
+                      <stop offset="100%" stop-color="var(--fortune-gold)" stop-opacity="0" />
+                    </radialGradient>
+                    <radialGradient id="fortune-floor-shadow" cx="50%" cy="50%" r="50%">
+                      <stop offset="0%" stop-color="var(--fortune-shadow-color)" stop-opacity="0.22" />
+                      <stop offset="60%" stop-color="var(--fortune-shadow-color)" stop-opacity="0.08" />
+                      <stop offset="100%" stop-color="var(--fortune-shadow-color)" stop-opacity="0" />
+                    </radialGradient>
+                    <linearGradient id="fortune-wood-front-grad" x1="94" y1="98" x2="166" y2="242" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="var(--fortune-wood-highlight)" />
+                      <stop offset="32%" stop-color="var(--fortune-wood-light)" />
+                      <stop offset="100%" stop-color="var(--fortune-wood-mid)" />
+                    </linearGradient>
+                    <linearGradient id="fortune-wood-left-grad" x1="68" y1="86" x2="94" y2="240" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="var(--fortune-wood-mid)" />
+                      <stop offset="65%" stop-color="var(--fortune-wood-dark)" />
+                      <stop offset="100%" stop-color="var(--fortune-wood-deep)" />
+                    </linearGradient>
+                    <linearGradient id="fortune-wood-right-grad" x1="166" y1="98" x2="192" y2="228" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="var(--fortune-wood-light)" />
+                      <stop offset="55%" stop-color="var(--fortune-wood-mid)" />
+                      <stop offset="100%" stop-color="var(--fortune-wood-dark)" />
+                    </linearGradient>
+                    <linearGradient id="fortune-wood-top-grad" x1="68" y1="74" x2="192" y2="98" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="var(--fortune-wood-highlight)" />
+                      <stop offset="55%" stop-color="var(--fortune-wood-top)" />
+                      <stop offset="100%" stop-color="var(--fortune-wood-mid)" />
+                    </linearGradient>
+                    <linearGradient id="fortune-gold-band-grad" x1="68" y1="108" x2="192" y2="118" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="#8f7028" stop-opacity="0.5" />
+                      <stop offset="28%" stop-color="#e8cc7c" stop-opacity="0.82" />
+                      <stop offset="52%" stop-color="#c4a35a" stop-opacity="0.58" />
+                      <stop offset="76%" stop-color="#f0d991" stop-opacity="0.78" />
+                      <stop offset="100%" stop-color="#8c6d28" stop-opacity="0.48" />
+                    </linearGradient>
+                    <radialGradient id="fortune-hole-grad" cx="50%" cy="60%" r="55%">
+                      <stop offset="0%" stop-color="#050403" />
+                      <stop offset="75%" stop-color="var(--fortune-hole)" />
+                      <stop offset="100%" stop-color="#4a3927" />
+                    </radialGradient>
+                    <linearGradient id="fortune-tassel-grad" x1="196" y1="128" x2="206" y2="168" gradientUnits="userSpaceOnUse">
+                      <stop offset="0%" stop-color="var(--fortune-red)" />
+                      <stop offset="100%" stop-color="#6e1d1d" />
+                    </linearGradient>
+                    <filter id="fortune-label-shadow" x="-15%" y="-10%" width="130%" height="125%">
+                      <feDropShadow dx="0" dy="1.5" stdDeviation="1.4" flood-color="#1c1610" flood-opacity="0.14" />
+                    </filter>
+                  </defs>
+
+                  <!-- 柔らかな和光の背景 -->
+                  <circle cx="130" cy="158" r="106" fill="url(#fortune-ambient-glow)" />
+
+                  <!-- 繊細な回転後光（極細リング＆12方位目盛り） -->
+                  <g class="fortune-tube-halo">
+                    <circle cx="130" cy="158" r="98" stroke="var(--fortune-gold)" stroke-opacity="0.16" stroke-width="0.7" />
+                    <circle cx="130" cy="158" r="88" stroke="currentColor" stroke-opacity="0.09" stroke-width="0.65" stroke-dasharray="1.5 5.5" />
+                    <g stroke="var(--fortune-gold)" stroke-opacity="0.48" stroke-width="0.9">
+                      <line x1="130" y1="54" x2="130" y2="62" />
+                      <line x1="130" y1="254" x2="130" y2="262" />
+                      <line x1="26" y1="158" x2="34" y2="158" />
+                      <line x1="226" y1="158" x2="234" y2="158" />
+                    </g>
+                  </g>
+
+                  <!-- 柔らかな接地影 -->
+                  <ellipse class="fortune-tube-shadow" cx="130" cy="256" rx="64" ry="11" fill="url(#fortune-floor-shadow)" />
+
+                  <!-- ドラッグ追従ラッパー -->
+                  <g id="fortune-tube-drag" class="fortune-tube-drag">
+                    <!-- 六角おみくじ筒＋竹棒（一体で傾くリグ） -->
+                    <g class="fortune-tube-body">
+                      <!-- 左側面 -->
+                      <polygon points="68,86 94,99 94,242 68,228" fill="url(#fortune-wood-left-grad)" stroke="var(--fortune-wood-stroke)" stroke-opacity="0.6" stroke-width="0.95" stroke-linejoin="miter" />
+                      <!-- 右側面 -->
+                      <polygon points="192,86 166,99 166,242 192,228" fill="url(#fortune-wood-right-grad)" stroke="var(--fortune-wood-stroke)" stroke-opacity="0.6" stroke-width="0.95" stroke-linejoin="miter" />
+                      <!-- 正面 -->
+                      <polygon points="94,99 166,99 166,242 94,242" fill="url(#fortune-wood-front-grad)" stroke="var(--fortune-wood-stroke)" stroke-opacity="0.55" stroke-width="0.95" stroke-linejoin="miter" />
+
+                      <!-- 繊細な木目テクスチャ -->
+                      <g stroke="var(--fortune-wood-stroke)" stroke-opacity="0.14" stroke-width="0.65">
+                        <line x1="74" y1="90" x2="74" y2="231" />
+                        <line x1="81" y1="93" x2="81" y2="235" />
+                        <line x1="88" y1="96" x2="88" y2="239" />
+                        <line x1="101" y1="100" x2="101" y2="241" />
+                        <line x1="106" y1="100" x2="106" y2="241" />
+                        <line x1="154" y1="100" x2="154" y2="241" />
+                        <line x1="159" y1="100" x2="159" y2="241" />
+                        <line x1="173" y1="96" x2="173" y2="238" />
+                        <line x1="180" y1="93" x2="180" y2="234" />
+                        <line x1="186" y1="90" x2="186" y2="231" />
+                      </g>
+
+                      <!-- 稜線（光の当たる角）の極細ハイライト -->
+                      <line x1="94.5" y1="100" x2="94.5" y2="241" stroke="#ffffff" stroke-opacity="0.35" stroke-width="0.9" />
+                      <line x1="165.5" y1="100" x2="165.5" y2="241" stroke="#ffffff" stroke-opacity="0.22" stroke-width="0.8" />
+
+                      <!-- 天面蓋の下の落ち影 -->
+                      <polygon points="68,86 94,99 166,99 192,86 192,92 166,105 94,105 68,92" fill="#1a130b" fill-opacity="0.09" />
+
+                      <!-- 天面（六角蓋＋面取り） -->
+                      <polygon points="68,86 94,73 166,73 192,86 166,99 94,99" fill="url(#fortune-wood-top-grad)" stroke="var(--fortune-wood-stroke)" stroke-opacity="0.65" stroke-width="0.95" stroke-linejoin="miter" />
+                      <polygon points="76,86 97,76 163,76 184,86 163,96 97,96" fill="none" stroke="var(--fortune-gold)" stroke-opacity="0.34" stroke-width="0.7" />
+                      <!-- 取り出し穴（奥行きグラデーション＋内縁ハイライト） -->
+                      <ellipse cx="130" cy="86" rx="14.5" ry="6.6" fill="none" stroke="var(--fortune-gold)" stroke-opacity="0.48" stroke-width="0.8" />
+                      <ellipse cx="130" cy="86" rx="10.5" ry="4.8" fill="url(#fortune-hole-grad)" stroke="var(--fortune-gold)" stroke-width="1" />
+
+                      <!-- 穴から真っ直ぐ飛び出す竹棒（みくじ棒） -->
+                      <g clip-path="url(#fortune-stick-clip)">
+                        <g id="fortune-stick-group" class="fortune-stick-group" transform="translate(0, 82)">
+                          <rect class="fortune-stick-shaft" x="122" y="10" width="16" height="96" fill="var(--fortune-stick-bg)" stroke="var(--fortune-stick-stroke)" stroke-width="1" />
+                          <rect class="fortune-stick-tip" x="122" y="10" width="16" height="14" fill="var(--fortune-red)" />
+                          <line x1="122" y1="24" x2="138" y2="24" stroke="var(--fortune-gold)" stroke-width="1.3" />
+                          <text
+                            id="fortune-stick-text"
+                            class="fortune-stick-text"
+                            x="130"
+                            y="54"
+                            text-anchor="middle"
+                            dominant-baseline="central"
+                            fill="var(--fortune-stick-ink)"
+                            font-size="8.4"
+                            font-weight="600"
+                            font-family="var(--font-serif)"
+                            writing-mode="tb"
+                            letter-spacing="1.2"
+                          >第一番</text>
+                        </g>
+                      </g>
+
+                      <!-- 真鍮の飾り帯（上下・留め鋲付き） -->
+                      <polygon points="68,103 94,116 166,116 192,103 192,110 166,123 94,123 68,110" fill="url(#fortune-gold-band-grad)" stroke="var(--fortune-gold)" stroke-opacity="0.85" stroke-width="0.7" />
+                      <polygon points="68,214 94,227 166,227 192,214 192,221 166,234 94,234 68,221" fill="url(#fortune-gold-band-grad)" stroke="var(--fortune-gold)" stroke-opacity="0.85" stroke-width="0.7" />
+                      <g fill="#f6e4a6" fill-opacity="0.85">
+                        <circle cx="101" cy="119.5" r="1.2" /><circle cx="159" cy="119.5" r="1.2" />
+                        <circle cx="101" cy="230.5" r="1.2" /><circle cx="159" cy="230.5" r="1.2" />
+                      </g>
+
+                      <!-- 首元の朱赤組紐と繊細な飾り房 -->
+                      <path d="M68 110 L94 123 L166 123 L192 110" stroke="var(--fortune-red)" stroke-opacity="0.72" stroke-width="1.4" fill="none" />
+                      <g class="fortune-tube-tassel">
+                        <path d="M192 110 Q201 116 202 125" stroke="var(--fortune-red)" stroke-width="1.5" fill="none" />
+                        <!-- 組紐の結び目 -->
+                        <polygon points="198,125 206,125 204,131 200,131" fill="var(--fortune-gold)" stroke="#8c6d28" stroke-width="0.5" />
+                        <rect x="199.5" y="131" width="5" height="3.2" fill="var(--fortune-red)" />
+                        <!-- 房の糸束 -->
+                        <polygon points="199,134 205,134 208.5,168 195.5,168" fill="url(#fortune-tassel-grad)" />
+                        <g stroke="#f5d9a8" stroke-opacity="0.34" stroke-width="0.55">
+                          <line x1="200.5" y1="135" x2="198.5" y2="167" />
+                          <line x1="202" y1="135" x2="202" y2="167" />
+                          <line x1="203.5" y1="135" x2="205.5" y2="167" />
+                        </g>
+                      </g>
+
+                      <!-- 正面の和紙短冊ラベル（ドロップシャドウ付き） -->
+                      <g filter="url(#fortune-label-shadow)">
+                        <rect x="110" y="132" width="40" height="86" fill="var(--fortune-label-bg)" stroke="var(--fortune-wood-stroke)" stroke-opacity="0.55" stroke-width="0.85" />
+                        <rect x="113.5" y="135.5" width="33" height="79" fill="none" stroke="var(--fortune-red)" stroke-opacity="0.42" stroke-width="0.65" />
+                        <text
+                          x="130"
+                          y="165"
+                          text-anchor="middle"
+                          dominant-baseline="central"
+                          fill="var(--fg)"
+                          font-size="13.5"
+                          font-weight="600"
+                          font-family="var(--font-serif)"
+                          writing-mode="tb"
+                          letter-spacing="3.5"
+                        >御神籤</text>
+                        <!-- 小さな栞の朱印 -->
+                        <rect x="123.5" y="196" width="13" height="13" fill="none" stroke="var(--fortune-red)" stroke-width="1" />
+                        <text x="130" y="202.7" text-anchor="middle" dominant-baseline="central" fill="var(--fortune-red)" font-size="8" font-family="var(--font-serif)">栞</text>
+                      </g>
+                    </g>
+                  </g>
+                </svg>
+              </button>
+
+              <p class="fortune-shrine-side fortune-shrine-side--right" aria-hidden="true">御神<span class="fortune-kuji">籤</span></p>
+            </div>
+
+            <div class="fortune-charge-track" aria-hidden="true">
+              <span id="fortune-charge-fill" class="fortune-charge-fill"></span>
+            </div>
+
+            <button id="fortune-btn" class="btn fortune-btn fortune-draw-btn" type="button">
+              今日の運勢を引く
+            </button>
+            <p id="fortune-hint" class="fortune-hint">筒を振る、または押して引く</p>
+          </div>
+
+          <!-- 第2〜3幕：和紙の御神籤札（3D折り展開＋パララックス箔押し光沢） -->
+          <div id="fortune-paper-stage" class="fortune-paper-stage">
+            <article id="fortune-paper" class="fortune-paper" aria-live="polite">
+              <span class="fortune-shine" aria-hidden="true"></span>
+              <span class="fortune-foil-sheen" aria-hidden="true"></span>
+
+              <!-- 折りパネル1：札の上段（番数・運勢・総評） -->
+              <div class="fortune-fold fortune-fold--1">
+                <div class="fortune-paper__header">
+                  <p class="fortune-paper__shrine" aria-hidden="true">
+                    御神<span class="fortune-kuji">籤</span>
+                  </p>
+
+                  <div class="fortune-paper__center">
+                    <svg class="fortune-rank-aura" viewBox="0 0 180 180" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                      <circle cx="90" cy="90" r="74" stroke="currentColor" stroke-width="0.7" stroke-dasharray="2 5" />
+                      <circle cx="90" cy="90" r="58" stroke="currentColor" stroke-width="0.85" />
+                      <polygon points="90,8 93,17 90,26 87,17" fill="currentColor" />
+                      <polygon points="90,154 93,163 90,172 87,163" fill="currentColor" />
+                      <polygon points="8,90 17,93 26,90 17,87" fill="currentColor" />
+                      <polygon points="154,90 163,93 172,90 163,87" fill="currentColor" />
+                    </svg>
+                    <div class="fortune-paper__rank-row">
+                      <h3 id="fortune-rank" class="fortune-paper__rank"></h3>
+                    </div>
                   </div>
-                  <div class="fortune-result-text"></div>
+
+                  <div class="fortune-paper__meta">
+                    <span id="fortune-number" class="fortune-paper__number"></span>
+                    <span id="fortune-date" class="fortune-paper__date"></span>
+                  </div>
+                </div>
+
+                <!-- お告げ -->
+                <div class="fortune-verse-block">
+                  <blockquote class="fortune-oracle">
+                    <span class="fortune-oracle__label">お告げ</span>
+                    <p id="fortune-message" class="fortune-oracle__text"></p>
+                  </blockquote>
                 </div>
               </div>
-              <p id="fortune-hint" class="fortune-hint">↓ ボタンを押して引く</p>
-            </div>
-            <div class="fortune-slip__outcome">
-              <div id="fortune-comment" class="fortune-comment" aria-live="polite">
-                <p class="fortune-comment__category" hidden></p>
-                <p class="fortune-comment__text"></p>
+
+              <!-- 折りパネル2：おみくじ各項目 -->
+              <div class="fortune-fold fortune-fold--2">
+                <div id="fortune-items-grid" class="fortune-grid"></div>
               </div>
-              <div id="fortune-lucky" class="fortune-lucky" aria-live="polite">
-                <p class="fortune-lucky__label">Lucky item</p>
-                <p class="fortune-lucky__item"></p>
+
+              <!-- 折りパネル3：開運の品・吉色・おすすめアニメ・アクション -->
+              <div class="fortune-fold fortune-fold--3">
+                <div class="fortune-blessings">
+                  <div class="fortune-blessing fortune-blessing--item">
+                    <span class="fortune-blessing__label">Lucky Item</span>
+                    <span id="fortune-lucky-item" class="fortune-blessing__value"></span>
+                  </div>
+                  <div class="fortune-blessing fortune-blessing--color">
+                    <span class="fortune-blessing__label">吉色</span>
+                    <span class="fortune-blessing__color">
+                      <span id="fortune-lucky-color-swatch" class="fortune-color-swatch" aria-hidden="true"></span>
+                      <span id="fortune-lucky-color-name"></span>
+                    </span>
+                  </div>
+                </div>
+
+                <a
+                  id="fortune-anime"
+                  class="fortune-anime"
+                  href="https://animestore.docomo.ne.jp/"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <span id="fortune-anime-poster-frame" class="fortune-anime__poster-frame">
+                    <img
+                      id="fortune-anime-cover"
+                      class="fortune-anime__cover"
+                      src=""
+                      alt=""
+                      width="96"
+                      height="54"
+                      loading="lazy"
+                      decoding="async"
+                      referrerpolicy="no-referrer"
+                    />
+                  </span>
+                  <span class="fortune-anime__body">
+                    <span class="fortune-blessing__label">おすすめアニメ</span>
+                    <span id="fortune-anime-title" class="fortune-anime__title"></span>
+                    <span id="fortune-anime-meta" class="fortune-anime__meta"></span>
+                  </span>
+                  <span class="fortune-anime__arrow" aria-hidden="true">↗</span>
+                </a>
+
+                <div class="fortune-actions">
+                  <button id="fortune-tie-btn" class="btn btn--ghost fortune-btn fortune-action" type="button">
+                    境内に結ぶ
+                  </button>
+                  <button id="fortune-retry-btn" class="btn btn--ghost fortune-btn fortune-action fortune-action--retry" type="button">
+                    もう一度引く
+                  </button>
+                </div>
               </div>
-              <button id="fortune-retry-btn" class="btn btn--ghost fortune-btn fortune-retry-btn" type="button" style="display: none;">
-                もう一度引く
-              </button>
-            </div>
+            </article>
+          </div>
+
+          <!-- 第4幕：境内の結び所（みくじ掛け） -->
+          <div class="fortune-tied-stage" aria-live="polite">
+            <svg class="fortune-shimenawa-svg" viewBox="0 0 380 156" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <!-- 左右の木柱（笠木付き） -->
+              <rect x="20" y="14" width="16" height="6" fill="var(--fortune-wood-dark)" stroke="var(--fortune-wood-stroke)" stroke-width="0.8" />
+              <rect x="24" y="20" width="8" height="122" fill="var(--fortune-wood-mid)" stroke="var(--fortune-wood-stroke)" stroke-width="0.9" />
+              <rect x="344" y="14" width="16" height="6" fill="var(--fortune-wood-dark)" stroke="var(--fortune-wood-stroke)" stroke-width="0.8" />
+              <rect x="348" y="20" width="8" height="122" fill="var(--fortune-wood-mid)" stroke="var(--fortune-wood-stroke)" stroke-width="0.9" />
+              <!-- 張り渡された結び綱 -->
+              <path d="M32 42 Q190 64 348 42" stroke="var(--fortune-gold)" stroke-width="2.5" fill="none" />
+              <path d="M32 45 Q190 67 348 45" stroke="var(--fortune-wood-stroke)" stroke-width="0.7" stroke-opacity="0.45" fill="none" />
+
+              <!-- 境内の和紙（左右対称に揺れる） -->
+              <g class="fortune-tied-other fortune-tied-other--1" opacity="0.44">
+                <polygon points="89,49 95,49 99,91 85,89" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+                <polygon points="87,48 97,48 92,56" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+              </g>
+              <g class="fortune-tied-other fortune-tied-other--2" opacity="0.38">
+                <polygon points="131,52 137,52 141,89 128,87" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+                <polygon points="129,51 139,51 134,59" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+              </g>
+              <g class="fortune-tied-other fortune-tied-other--3" opacity="0.38">
+                <polygon points="243,52 249,52 253,89 240,87" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+                <polygon points="241,51 251,51 246,59" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+              </g>
+              <g class="fortune-tied-other fortune-tied-other--4" opacity="0.44">
+                <polygon points="285,49 291,49 295,91 281,89" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+                <polygon points="283,48 293,48 288,56" fill="var(--fortune-label-bg)" stroke="var(--line-strong)" stroke-width="0.8" />
+              </g>
+
+              <!-- 今結んだあなたの御神籤（中央でゆらゆら揺れる） -->
+              <g class="fortune-tied-mine">
+                <polygon points="185,54 195,54 206,126 191,118 178,128" fill="var(--fortune-label-bg)" stroke="var(--fortune-red)" stroke-width="1.25" />
+                <line x1="190" y1="62" x2="190" y2="114" stroke="var(--fortune-red)" stroke-opacity="0.35" stroke-width="0.75" />
+                <!-- 結び目 -->
+                <polygon points="182,51 198,51 195,61 185,61" fill="var(--fortune-label-bg)" stroke="var(--fortune-red)" stroke-width="1.25" />
+                <line x1="183" y1="56" x2="197" y2="56" stroke="var(--fortune-gold)" stroke-width="1.15" />
+              </g>
+            </svg>
+
+            <p id="fortune-tied-slip-label" class="fortune-tied-slip-label"></p>
+            <p id="fortune-tied-message" class="fortune-tied-message"></p>
+            <button id="fortune-tied-retry-btn" class="btn btn--ghost fortune-btn fortune-action--retry" type="button">
+              もう一度引く
+            </button>
           </div>
         </div>
       </div>
@@ -407,7 +803,9 @@
     </footer>
   </main>
 
-  <script src="js/main.js?v=20261011-nav-width" defer></script>
+  <script src="js/main.js?v=20261206-omikuji" defer></script>
+  <script src="data/danime-works.js?v=20261207-danime" defer></script>
+  <script src="js/fortune.js?v=20261207-omikuji16" defer></script>
   <script src="data/article-images.js" defer></script>
   <script src="data/note-feed.js" defer></script>
   <script src="data/local-articles.js" defer></script>

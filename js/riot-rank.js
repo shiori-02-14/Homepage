@@ -43,6 +43,11 @@
     return Math.round((game.wins / total) * 100);
   };
 
+  const lpFill = (game) => {
+    if (!Number.isFinite(game.leaguePoints)) return null;
+    return Math.min(100, Math.max(0, game.leaguePoints));
+  };
+
   const tierLabel = (game) => {
     if (!game.tier || game.tier === 'UNRANKED') return 'アンランク';
     const name = TIER_JA[game.tier] || game.tier;
@@ -72,7 +77,8 @@
     if (game.game) link.dataset.game = game.game;
 
     const rate = winRate(game);
-    if (rate != null) link.style.setProperty('--riot-winrate', `${rate}%`);
+    const lp = lpFill(game);
+    if (lp != null) link.style.setProperty('--riot-lp', `${lp}%`);
 
     if (game.emblemUrl) {
       const frame = document.createElement('span');
@@ -95,7 +101,13 @@
 
     const gameName = document.createElement('span');
     gameName.className = 'profile-riot__game';
-    gameName.textContent = GAME_LABEL[game.game] || game.name || '';
+    gameName.append(document.createTextNode(GAME_LABEL[game.game] || game.name || ''));
+    if (game.peak) {
+      const peak = document.createElement('span');
+      peak.className = 'profile-riot__peak';
+      peak.textContent = 'ピーク';
+      gameName.append(peak);
+    }
     copy.append(gameName);
 
     const tier = document.createElement('span');
@@ -119,7 +131,7 @@
       copy.append(stats);
     }
 
-    const placeText = [QUEUE_LABEL[game.queueType] || '', game.region].filter(Boolean).join(' · ');
+    const placeText = [game.peakNote || QUEUE_LABEL[game.queueType] || '', game.region].filter(Boolean).join(' · ');
     if (placeText) {
       const place = document.createElement('span');
       place.className = 'profile-riot__place';
@@ -127,7 +139,7 @@
       copy.append(place);
     }
 
-    if (rate != null) {
+    if (lp != null) {
       const bar = document.createElement('span');
       bar.className = 'profile-riot__bar';
       bar.setAttribute('aria-hidden', 'true');

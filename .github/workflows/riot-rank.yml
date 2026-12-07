@@ -5,7 +5,9 @@
 # 2. このリポジトリの Settings → Secrets → Actions に
 #    RIOT_API_KEY として登録
 # 開発用キーは 24 時間で失効する。キーが無いときは公開プロフィールから更新する。
-# VALORANT の個人ランクは公式 API が返さない。TFT は tft/league/v1 を使う。
+# VALORANT は Tracker.gg から取る。サイト側にブロックされるときは
+# https://tracker.gg/developers のキーを TRN_API_KEY として登録する。
+# キーが無くて取得できないときは、前回の VALORANT を残す。
 
 name: Update Riot Rank
 
@@ -30,6 +32,7 @@ jobs:
       - name: Fetch Riot rank
         env:
           RIOT_API_KEY: ${{ secrets.RIOT_API_KEY }}
+          TRN_API_KEY: ${{ secrets.TRN_API_KEY }}
         run: node tools/fetch-riot-rank.js
 
       - name: Commit and push if changed

@@ -8,6 +8,7 @@
     "build:sitemap": "node tools/build-sitemap.js",
     "fetch:contributions": "node tools/fetch-github-contributions.js",
     "fetch:riot": "node tools/fetch-riot-rank.js",
+    "fetch:danime": "node tools/fetch-danime.js",
     "build": "npm run build:articles && npm run build:images && npm run build:sitemap"
   }
 }
