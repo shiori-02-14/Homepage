@@ -1,5 +1,13 @@
 window.__NOTE_FEED__ = [
   {
+    "title": "ラーメン二郎のすゝめ",
+    "link": "https://note.com/shiori_02_14_/n/ncaf9f69f3306",
+    "date": "2026/12/07",
+    "dateMs": 1796613089000,
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/340494628/rectangle_large_type_2_d213f8c04206e6cce4cd94331223ffe6.png?width=640",
+    "source": "note"
+  },
+  {
     "title": "滑らない話",
     "link": "https://note.com/shiori_02_14_/n/ne61cec102bb7",
     "date": "2026/12/05",
