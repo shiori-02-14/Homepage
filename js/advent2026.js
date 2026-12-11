@@ -55,6 +55,18 @@ ADVENT_ARTICLES[7] = {
   image: 'https://assets.st-note.com/production/uploads/images/340494628/rectangle_large_type_2_d213f8c04206e6cce4cd94331223ffe6.png?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[11] = {
+  title: '再現料理にチャレンジ Part1',
+  href: 'https://note.com/shiori_02_14_/n/n35c8e9b9690c',
+  image: 'https://assets.st-note.com/production/uploads/images/345850326/rectangle_large_type_2_4f179748cd690124479918745ee2e88e.png?width=640',
+  platform: 'note',
+};
+ADVENT_ARTICLES[12] = {
+  title: 'アキバ飯。',
+  href: 'https://note.com/shiori_02_14_/n/n45ed6a6cccee',
+  image: 'https://assets.st-note.com/production/uploads/images/346787735/rectangle_large_type_2_9472ac14404b779494b8e834d7c52657.png?width=640',
+  platform: 'note',
+};
 
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
