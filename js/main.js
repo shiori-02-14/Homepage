@@ -1127,17 +1127,30 @@ const initWorksScroller = () => {
 };
 
 const initFriendAvatars = () => {
+  const day = new Date().toISOString().slice(0, 10);
+  document.querySelectorAll('.friend-card__avatar img[data-x-user]').forEach((img) => {
+    const handle = img.dataset.xUser.trim();
+    if (!handle) return;
+    img.src = `https://unavatar.io/x/${encodeURIComponent(handle)}?t=${day}`;
+  });
+
   document.querySelectorAll('.friend-card__avatar img').forEach((img) => {
     img.referrerPolicy = 'no-referrer';
 
     img.addEventListener('error', () => {
+      const fallback = img.dataset.fallback || '';
+      if (fallback && img.src !== fallback) {
+        img.dataset.fallback = '';
+        img.src = fallback;
+        return;
+      }
       const avatar = img.closest('.friend-card__avatar');
       const name = img.closest('.friend-card')?.querySelector('.friend-card__name')?.textContent?.trim();
       if (!avatar || avatar.dataset.fallbackApplied === 'true') return;
       avatar.dataset.fallbackApplied = 'true';
       avatar.dataset.initial = name ? name.charAt(0) : '?';
       img.remove();
-    }, { once: true });
+    });
   });
 };
 
