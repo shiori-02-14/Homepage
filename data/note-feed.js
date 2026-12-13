@@ -1,5 +1,13 @@
 window.__NOTE_FEED__ = [
   {
+    "title": "技育祭2026【秋】に行ってみた",
+    "link": "https://note.com/shiori_02_14_/n/nb525edd78208",
+    "date": "2026/12/13",
+    "dateMs": 1797151419000,
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/347043136/rectangle_large_type_2_5a837f06810825a053bec0143e6bfcfe.png?width=640",
+    "source": "note"
+  },
+  {
     "title": "アキバ飯。",
     "link": "https://note.com/shiori_02_14_/n/n45ed6a6cccee",
     "date": "2026/12/11",

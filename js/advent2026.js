@@ -67,6 +67,12 @@ ADVENT_ARTICLES[12] = {
   image: 'https://assets.st-note.com/production/uploads/images/346787735/rectangle_large_type_2_9472ac14404b779494b8e834d7c52657.png?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[13] = {
+  title: '技育祭2026【秋】に行ってみた',
+  href: 'https://note.com/shiori_02_14_/n/nb525edd78208',
+  image: 'https://assets.st-note.com/production/uploads/images/347043136/rectangle_large_type_2_5a837f06810825a053bec0143e6bfcfe.png?width=640',
+  platform: 'note',
+};
 
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
