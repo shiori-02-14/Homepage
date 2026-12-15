@@ -1,5 +1,13 @@
 window.__NOTE_FEED__ = [
   {
+    "title": "Twitterタラーを冷笑するな☝️",
+    "link": "https://note.com/shiori_02_14_/n/nf7e9b03602c3",
+    "date": "2026/12/16",
+    "dateMs": 1797348954000,
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/347947076/rectangle_large_type_2_7d5626d8d73d0d7e2be94bca70c58161.png?width=640",
+    "source": "note"
+  },
+  {
     "title": "技育祭2026【秋】に行ってみた",
     "link": "https://note.com/shiori_02_14_/n/nb525edd78208",
     "date": "2026/12/13",

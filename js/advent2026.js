@@ -73,6 +73,12 @@ ADVENT_ARTICLES[13] = {
   image: 'https://assets.st-note.com/production/uploads/images/347043136/rectangle_large_type_2_5a837f06810825a053bec0143e6bfcfe.png?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[14] = {
+  title: 'Twitterタラーを冷笑するな☝️',
+  href: 'https://note.com/shiori_02_14_/n/nf7e9b03602c3',
+  image: 'https://assets.st-note.com/production/uploads/images/347947076/rectangle_large_type_2_7d5626d8d73d0d7e2be94bca70c58161.png?width=640',
+  platform: 'note',
+};
 
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
