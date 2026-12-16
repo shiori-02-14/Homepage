@@ -1,8 +1,8 @@
 window.__NOTE_FEED__ = [
   {
-    "title": "Twitterタラーを冷笑するな☝️",
+    "title": "Twitter/タラーを冷笑するな☝️",
     "link": "https://note.com/shiori_02_14_/n/nf7e9b03602c3",
-    "date": "2026/12/16",
+    "date": "2026/12/15",
     "dateMs": 1797348954000,
     "imageUrl": "https://assets.st-note.com/production/uploads/images/347947076/rectangle_large_type_2_7d5626d8d73d0d7e2be94bca70c58161.png?width=640",
     "source": "note"
@@ -18,7 +18,7 @@ window.__NOTE_FEED__ = [
   {
     "title": "アキバ飯。",
     "link": "https://note.com/shiori_02_14_/n/n45ed6a6cccee",
-    "date": "2026/12/12",
+    "date": "2026/12/11",
     "dateMs": 1797011623000,
     "imageUrl": "https://assets.st-note.com/production/uploads/images/346787735/rectangle_large_type_2_9472ac14404b779494b8e834d7c52657.png?width=640",
     "source": "note"
@@ -26,7 +26,7 @@ window.__NOTE_FEED__ = [
   {
     "title": "再現料理にチャレンジ Part1",
     "link": "https://note.com/shiori_02_14_/n/n35c8e9b9690c",
-    "date": "2026/12/11",
+    "date": "2026/12/10",
     "dateMs": 1796914872000,
     "imageUrl": "https://assets.st-note.com/production/uploads/images/345850326/rectangle_large_type_2_4f179748cd690124479918745ee2e88e.png?width=640",
     "source": "note"
