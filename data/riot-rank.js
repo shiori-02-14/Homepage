@@ -1,5 +1,5 @@
 window.__RIOT_RANK__ = {
-  "updatedAt": "2026-12-06T14:48:48.119Z",
+  "updatedAt": "2026-12-18T19:54:42.548Z",
   "gameName": "パス太",
   "tagLine": "SIORI",
   "puuid": "SZMJJCuCg8eUeoumkKw2_UYXcNXF8l-2aQ7gLpMM4NtSo4-9kqcxvWtCZYvBeb84EC6Uq3Z2zYgqDg",
@@ -34,8 +34,8 @@ window.__RIOT_RANK__ = {
       "rank": "III",
       "leaguePoints": 4,
       "pointsUnit": "LP",
-      "wins": 18,
-      "losses": 17,
+      "wins": null,
+      "losses": null,
       "hotStreak": false,
       "level": 33,
       "peak": true,
