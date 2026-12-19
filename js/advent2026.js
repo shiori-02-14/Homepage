@@ -74,9 +74,21 @@ ADVENT_ARTICLES[13] = {
   platform: 'note',
 };
 ADVENT_ARTICLES[14] = {
-  title: 'Twitterタラーを冷笑するな☝️',
+  title: 'Twitter/タラーを冷笑するな☝️',
   href: 'https://note.com/shiori_02_14_/n/nf7e9b03602c3',
   image: 'https://assets.st-note.com/production/uploads/images/347947076/rectangle_large_type_2_7d5626d8d73d0d7e2be94bca70c58161.png?width=640',
+  platform: 'note',
+};
+ADVENT_ARTICLES[15] = {
+  title: '～死ぬまでにしたい100のこと〜',
+  href: 'https://note.com/shiori_02_14_/n/n6088d4d4d795',
+  image: 'https://assets.st-note.com/production/uploads/images/352069122/rectangle_large_type_2_b5890472d6bbbee9eb6eb5d58258f3bd.jpg?width=640',
+  platform: 'note',
+};
+ADVENT_ARTICLES[16] = {
+  title: 'ほろよいTier',
+  href: 'https://note.com/shiori_02_14_/n/n16eb4ef20c0e',
+  image: 'https://assets.st-note.com/production/uploads/images/352098124/rectangle_large_type_2_869a5faf09de0760c4ccc82aa76bf717.jpg?width=640',
   platform: 'note',
 };
 
