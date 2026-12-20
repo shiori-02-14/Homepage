@@ -91,6 +91,12 @@ ADVENT_ARTICLES[16] = {
   image: 'https://assets.st-note.com/production/uploads/images/352098124/rectangle_large_type_2_869a5faf09de0760c4ccc82aa76bf717.jpg?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[21] = {
+  title: 'Twitterで自己分析してみた',
+  href: 'https://qiita.com/shiori_02_14_/items/552e3f9f6c8180bf8413',
+  image: 'https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Farticle-ogp-background-afbab5eb44e0b055cce1258705637a91.png%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDE5OTM5MiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5MTk3NTg0Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTE5MjkxMzNmYWNiZTkwZWY3ZjY4ZjkwMzFmMzAwNDc%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9d666eb65a382fa9d1b3774f2f047a8b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9VHdpdHRlciVFMyU4MSVBNyVFOCU4NyVBQSVFNSVCNyVCMSVFNSU4OCU4NiVFNiU5RSU5MCVFMyU4MSU5NyVFMyU4MSVBNiVFMyU4MSVCRiVFMyU4MSU5RiZ0eHQtYWxpZ249bGVmdCUyQ3RvcCZ0eHQtY29sb3I9JTIzMUUyMTIxJnR4dC1mb250PUhpcmFnaW5vJTIwU2FucyUyMFc2JnR4dC1zaXplPTU2JnR4dC1wYWQ9MCZzPTM4YzYxMDRhOTU1NWEyOGRmYjNhNmYyYjY2NDc4NTcx&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGlvcmlfMDJfMTRfJnR4dC1jb2xvcj0lMjMxRTIxMjEmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9MTMyMjRlNzQ3ODUxYTFjOGE3YTgxYzU2NmZmMGRiOGQ&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=7524e189079c5dcf4b35db9de9fa7a44',
+  platform: 'qiita',
+};
 
 const ADVENT_DAYS = 25;
 const READ_STORAGE_KEY = 'advent2026-read';
