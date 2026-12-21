@@ -91,6 +91,12 @@ ADVENT_ARTICLES[16] = {
   image: 'https://assets.st-note.com/production/uploads/images/352098124/rectangle_large_type_2_869a5faf09de0760c4ccc82aa76bf717.jpg?width=640',
   platform: 'note',
 };
+ADVENT_ARTICLES[17] = {
+  title: 'ハッカソン←意味ある？笑',
+  href: 'https://qiita.com/shiori_02_14_/items/88697cca4588173f8283',
+  image: 'https://qiita-user-contents.imgix.net/https%3A%2F%2Fqiita-user-contents.imgix.net%2Fhttps%253A%252F%252Fcdn.qiita.com%252Fassets%252Fpublic%252Fadvent-calendar-ogp-background-7940cd1c8db80a7ec40711d90f43539e.jpg%3Fixlib%3Drb-4.1.1%26w%3D1200%26blend64%3DaHR0cHM6Ly9xaWl0YS11c2VyLXByb2ZpbGUtaW1hZ2VzLmltZ2l4Lm5ldC9odHRwcyUzQSUyRiUyRnFpaXRhLWltYWdlLXN0b3JlLnMzLmFwLW5vcnRoZWFzdC0xLmFtYXpvbmF3cy5jb20lMkYwJTJGNDE5OTM5MiUyRnByb2ZpbGUtaW1hZ2VzJTJGMTc5MTk3NTg0Nj9peGxpYj1yYi00LjEuMSZhcj0xJTNBMSZmaXQ9Y3JvcCZtYXNrPWVsbGlwc2UmYmc9RkZGRkZGJmZtPXBuZzMyJnM9YTE5MjkxMzNmYWNiZTkwZWY3ZjY4ZjkwMzFmMzAwNDc%26blend-x%3D120%26blend-y%3D467%26blend-w%3D82%26blend-h%3D82%26blend-mode%3Dnormal%26s%3D9115c376ab19c73f914e417039cb911b?ixlib=rb-4.1.1&w=1200&fm=jpg&mark64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTk2MCZoPTMyNCZ0eHQ9JUUzJTgzJThGJUUzJTgzJTgzJUUzJTgyJUFCJUUzJTgyJUJEJUUzJTgzJUIzJUUyJTg2JTkwJUU2JTg0JThGJUU1JTkxJUIzJUUzJTgxJTgyJUUzJTgyJThCJUVGJUJDJTlGJUU3JUFDJTkxJnR4dC1hbGlnbj1sZWZ0JTJDdG9wJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9NTYmdHh0LXBhZD0wJnM9YjA3YjNkM2ExYTk1NDA1MDgyNzMwNDNhMzg3ZDE2ZjY&mark-x=120&mark-y=112&blend64=aHR0cHM6Ly9xaWl0YS11c2VyLWNvbnRlbnRzLmltZ2l4Lm5ldC9-dGV4dD9peGxpYj1yYi00LjEuMSZ3PTgzOCZoPTU4JnR4dD0lNDBzaGlvcmlfMDJfMTRfJnR4dC1jb2xvcj0lMjMzQTNDM0MmdHh0LWZvbnQ9SGlyYWdpbm8lMjBTYW5zJTIwVzYmdHh0LXNpemU9MzYmdHh0LXBhZD0wJnM9ZDZhNWMxYTE1ZmU1ZDc4ODcyMGI3ZWZiZDM4Yzk1ZTI&blend-x=242&blend-y=480&blend-w=838&blend-h=46&blend-fit=crop&blend-crop=left%2Cbottom&blend-mode=normal&s=9b43aa8ad9ce2b7350fd530a3f92c198',
+  platform: 'qiita',
+};
 ADVENT_ARTICLES[21] = {
   title: 'Twitterで自己分析してみた',
   href: 'https://qiita.com/shiori_02_14_/items/552e3f9f6c8180bf8413',
