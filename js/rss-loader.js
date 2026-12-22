@@ -19,7 +19,7 @@
   const ZENN_API_URL = `https://zenn.dev/api/articles?username=${ZENN_USER_ID}&order=latest`;
   const PREVIEW_DEFAULT_AUTHOR = 'しおり🔖';
   const PREVIEW_FALLBACK_AVATAR = 'https://i.pinimg.com/736x/59/0c/a0/590ca0a7e1027cea004f6313ca834456.jpg';
-  const articleListCacheStorageKey = '__SHIORI_ARTICLES_CACHE_V7__';
+  const articleListCacheStorageKey = '__SHIORI_ARTICLES_CACHE_V8__';
   const articleListCacheTtlMs = 30 * 60 * 1000; // 30分
   
   // CORSプロキシ（必要に応じて変更可能）
@@ -710,14 +710,16 @@
 
   const applySeededImages = (articles) => {
     return (Array.isArray(articles) ? articles : []).map((item) => {
+      const seeded = lookupSeededImageUrl(item?.link);
+      if (seeded) {
+        const imageUrl = item?.source === 'note'
+          ? normalizeThumbnailUrl(seeded)
+          : seeded;
+        return { ...item, imageUrl };
+      }
       const existing = String(item?.imageUrl || '').trim();
       if (existing) return item;
-      const seeded = lookupSeededImageUrl(item?.link);
-      if (!seeded) return item;
-      const imageUrl = item?.source === 'note'
-        ? normalizeThumbnailUrl(seeded)
-        : seeded;
-      return { ...item, imageUrl };
+      return item;
     });
   };
 

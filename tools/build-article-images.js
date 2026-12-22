@@ -163,11 +163,9 @@ const buildNoteImages = async (manifest, noteFeedOut) => {
     })));
   }
   for (const item of items) {
-    let imageUrl = item.imageUrl;
-    if (!imageUrl) {
-      const noteKey = extractNoteKey(item.link);
-      imageUrl = await fetchNoteEyecatch(noteKey);
-    }
+    const noteKey = extractNoteKey(item.link);
+    let imageUrl = await fetchNoteEyecatch(noteKey);
+    if (!imageUrl) imageUrl = item.imageUrl;
     if (!imageUrl) {
       imageUrl = await fetchOgpImage(item.link);
     }

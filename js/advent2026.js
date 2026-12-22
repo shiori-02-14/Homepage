@@ -106,7 +106,7 @@ ADVENT_ARTICLES[18] = {
 ADVENT_ARTICLES[19] = {
   title: 'クレカデッキ',
   href: 'https://note.com/shiori_02_14_/n/n209c9e19b500',
-  image: 'https://assets.st-note.com/production/uploads/images/353966527/rectangle_large_type_2_b2075953e3988761dd08cbb16ed02313.jpg?width=640',
+  image: 'https://assets.st-note.com/production/uploads/images/353990018/rectangle_large_type_2_2119dd714fe1e7d3b253f280363ad9ac.png?width=640',
   platform: 'note',
 };
 ADVENT_ARTICLES[21] = {
