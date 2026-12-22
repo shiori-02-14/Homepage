@@ -17,7 +17,7 @@ const QIITA_USER_ID = 'shiori_02_14_';
 const QIITA_API_URL = `https://qiita.com/api/v2/users/${QIITA_USER_ID}/items`;
 const ZENN_USER_ID = 'shiori_02_14';
 const ZENN_FEED_URL = `https://zenn.dev/${ZENN_USER_ID}/feed`;
-const RSS2JSON = 'https://api.rss2json.com/v1/api.json?rss_url=';
+const ZENN_API_URL = `https://zenn.dev/api/articles?username=${ZENN_USER_ID}&order=latest`;
 
 const MRSS_NS_THUMB_RE = /<media:thumbnail\b[^>]*\burl=["']([^"']+)["']/i;
 const MRSS_NS_THUMB_TEXT_RE = /<media:thumbnail[^>]*>([^<]+)<\/media:thumbnail>/i;
@@ -141,21 +141,6 @@ const fetchOgpImage = async (articleUrl) => {
   }
 };
 
-const imageFromRss2JsonItem = (item) => {
-  let imageUrl = '';
-  if (item.enclosure) {
-    if (typeof item.enclosure === 'string') imageUrl = item.enclosure;
-    else if (item.enclosure.link) imageUrl = item.enclosure.link;
-    else if (item.enclosure.url) imageUrl = item.enclosure.url;
-  }
-  if (!imageUrl && item.thumbnail) imageUrl = item.thumbnail;
-  if (!imageUrl && item.description) {
-    const imgMatch = item.description.match(/<img[^>]+src=["']([^"']+)["']/i);
-    if (imgMatch && imgMatch[1]) imageUrl = imgMatch[1].replace(/&amp;/g, '&').trim();
-  }
-  return imageUrl;
-};
-
 const setImage = (manifest, link, imageUrl) => {
   const normalizedLink = normalizeLink(link);
   const url = String(imageUrl || '').trim();
@@ -209,17 +194,51 @@ const buildQiitaImages = async (manifest) => {
   }
 };
 
+const parseZennRss = (xmlText) => {
+  const items = [];
+  const blocks = xmlText.match(/<item>[\s\S]*?<\/item>/gi) || [];
+  for (const block of blocks) {
+    const link = block.match(/<link>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/link>/i)?.[1]?.trim() || '';
+    const title = block.match(/<title>(?:<!\[CDATA\[)?([\s\S]*?)(?:\]\]>)?<\/title>/i)?.[1]?.trim() || '';
+    const enclosure = block.match(/<enclosure\b[^>]*\burl=["']([^"']+)["']/i)?.[1] || '';
+    if (link && title) {
+      items.push({
+        link,
+        title,
+        imageUrl: enclosure.replace(/&amp;/g, '&').trim()
+      });
+    }
+  }
+  return items;
+};
+
 const buildZennImages = async (manifest) => {
-  console.log('zenn RSS (rss2json)...');
-  const data = await fetchJson(`${RSS2JSON}${encodeURIComponent(ZENN_FEED_URL)}`);
-  const items = Array.isArray(data?.items) ? data.items : [];
+  console.log('zenn feed...');
+  let items = [];
+  try {
+    items = parseZennRss(await fetchText(ZENN_FEED_URL));
+  } catch (error) {
+    console.warn('  zenn RSS skip:', error.message);
+  }
+  if (!items.length) {
+    const payload = await fetchJson(ZENN_API_URL);
+    const articles = Array.isArray(payload?.articles) ? payload.articles : [];
+    items = articles.map((item) => {
+      const pathName = item.path || (item.slug ? `/${ZENN_USER_ID}/articles/${item.slug}` : '');
+      return {
+        title: item.title || '',
+        link: pathName ? `https://zenn.dev${pathName}` : '',
+        imageUrl: ''
+      };
+    }).filter((item) => item.link && item.title);
+  }
   for (const item of items) {
     const link = item.link || '';
     if (hasImage(manifest, link)) {
       console.log(`  · ${(item.title || '').slice(0, 40)}`);
       continue;
     }
-    let imageUrl = imageFromRss2JsonItem(item);
+    let imageUrl = item.imageUrl || '';
     if (!imageUrl) imageUrl = await fetchOgpImage(link);
     setImage(manifest, link, imageUrl);
     console.log(`  ${imageUrl ? '✓' : '–'} ${(item.title || '').slice(0, 40)}`);

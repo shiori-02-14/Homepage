@@ -19,7 +19,7 @@
   const ZENN_API_URL = `https://zenn.dev/api/articles?username=${ZENN_USER_ID}&order=latest`;
   const PREVIEW_DEFAULT_AUTHOR = 'しおり🔖';
   const PREVIEW_FALLBACK_AVATAR = 'https://i.pinimg.com/736x/59/0c/a0/590ca0a7e1027cea004f6313ca834456.jpg';
-  const articleListCacheStorageKey = '__SHIORI_ARTICLES_CACHE_V6__';
+  const articleListCacheStorageKey = '__SHIORI_ARTICLES_CACHE_V7__';
   const articleListCacheTtlMs = 30 * 60 * 1000; // 30分
   
   // CORSプロキシ（必要に応じて変更可能）
@@ -491,13 +491,42 @@
     }
   };
 
-  // Zenn API（CORS 非対応のためプロキシ経由。rss2json は別経路で併用）
+  const parseJinaJsonPayload = (text) => {
+    const raw = String(text || '').trim();
+    if (!raw) return null;
+    try {
+      const parsed = JSON.parse(raw);
+      if (parsed?.articles) return parsed;
+      const content = parsed?.data?.content;
+      if (content && typeof content === 'object' && Array.isArray(content.articles)) return content;
+      if (typeof content === 'string') {
+        const innerStart = content.indexOf('{');
+        const innerEnd = content.lastIndexOf('}');
+        if (innerStart !== -1 && innerEnd > innerStart) {
+          return JSON.parse(content.slice(innerStart, innerEnd + 1));
+        }
+      }
+    } catch (_) {}
+    const start = raw.indexOf('{');
+    const end = raw.lastIndexOf('}');
+    if (start === -1 || end <= start) return null;
+    try {
+      return JSON.parse(raw.slice(start, end + 1));
+    } catch (_) {
+      return null;
+    }
+  };
+
+  // Zenn API は CORS 非対応。r.jina.ai 経由で最新一覧を取る
   const fetchZennItemsViaAPI = async () => {
-    const fetchAndNormalize = async (url, label, timeoutMs) => {
+    const fetchAndNormalize = async (url, label, timeoutMs, { parseText } = {}) => {
       try {
-        const res = await fetchWithTimeout(url, { timeoutMs });
+        const headers = parseText ? { Accept: 'application/json' } : undefined;
+        const res = await fetchWithTimeout(url, { timeoutMs, headers, cache: 'no-store' });
         if (!res.ok) throw new Error(`${label} error: ${res.status}`);
-        const payload = await res.json();
+        const payload = parseText
+          ? parseJinaJsonPayload(await res.text())
+          : await res.json();
         return normalizeZennApiItems(payload);
       } catch (error) {
         debugWarn(`Zenn API ${label} fetch failed:`, error);
@@ -507,7 +536,7 @@
 
     return firstNonEmptyArray([
       fetchAndNormalize(ZENN_API_URL, 'direct', 3800),
-      fetchAndNormalize(`https://corsproxy.io/?${encodeURIComponent(ZENN_API_URL)}`, 'corsproxy', 6000)
+      fetchAndNormalize(`https://r.jina.ai/${ZENN_API_URL}`, 'jina', 7000, { parseText: true })
     ]);
   };
 
@@ -764,15 +793,79 @@
     }
   };
 
+  const fetchZennRssXml = async () => {
+    const fromJina = (async () => {
+      try {
+        const res = await fetchWithTimeout(`https://r.jina.ai/${ZENN_FEED_URL}`, {
+          timeoutMs: 8000,
+          headers: {
+            'X-Return-Format': 'text',
+            Accept: 'text/plain'
+          },
+          cache: 'no-store'
+        });
+        if (!res.ok) return '';
+        const text = await res.text();
+        return text.includes('<item') ? text : '';
+      } catch (error) {
+        debugWarn('zenn RSS via jina failed:', error);
+        return '';
+      }
+    })();
+
+    const fromProxy = fetchTextViaCorsProxy(ZENN_FEED_URL, { timeoutMs: 6000 })
+      .then((text) => (text && text.includes('<item') ? text : ''))
+      .catch(() => '');
+
+    return firstTruthy([fromJina, fromProxy]);
+  };
+
   const fetchZennViaFeedRaw = async () => {
     try {
-      const xmlText = await fetchTextViaCorsProxy(ZENN_FEED_URL, { timeoutMs: 5500 });
+      const xmlText = await fetchZennRssXml();
       if (!xmlText) return [];
       return parseFeedItemsAuto(xmlText, 'zenn');
     } catch (e) {
       debugWarn('Zenn feed proxy failed:', e);
       return [];
     }
+  };
+
+  const mergeZennArticles = (groups) => {
+    const byLink = new Map();
+    (Array.isArray(groups) ? groups : []).forEach((items) => {
+      (Array.isArray(items) ? items : []).forEach((item) => {
+        if (!item?.link || !item?.title) return;
+        const key = normalizeArticleLink(item.link);
+        const next = { ...item, source: 'zenn' };
+        const prev = byLink.get(key);
+        if (!prev) {
+          byLink.set(key, next);
+          return;
+        }
+        const nextMs = Number(next.dateMs) || 0;
+        const prevMs = Number(prev.dateMs) || 0;
+        const newer = nextMs >= prevMs ? next : prev;
+        const older = nextMs >= prevMs ? prev : next;
+        byLink.set(key, {
+          ...newer,
+          imageUrl: String(newer.imageUrl || '').trim() || String(older.imageUrl || '').trim()
+        });
+      });
+    });
+    return Array.from(byLink.values());
+  };
+
+  // 公式 API / RSS を正とし、rss2json の古い一覧で新しい記事を落とさない
+  const fetchZennArticlesMerged = async () => {
+    const [apiItems, feedItems, rss2jsonItems] = await Promise.all([
+      fetchZennItemsViaAPI().catch(() => []),
+      fetchZennViaFeedRaw().catch(() => []),
+      fetchFeedItems(ZENN_FEED_URL, 'zenn', { timeoutMs: 4500 }).catch(() => [])
+    ]);
+    const official = mergeZennArticles([apiItems, feedItems]);
+    if (official.length) return official;
+    return Array.isArray(rss2jsonItems) ? rss2jsonItems : [];
   };
 
   const parseAtomFeed = (xmlText, source) => {
@@ -1060,6 +1153,10 @@
       
       // note 等: アイキャッチは media:thumbnail に入る（description には img が無いことが多い）
       let imageUrl = extractMrssThumbnail(item);
+      if (!imageUrl) {
+        const enclosureUrl = item.querySelector('enclosure')?.getAttribute('url') || '';
+        if (enclosureUrl) imageUrl = enclosureUrl.replace(/&amp;/g, '&').trim();
+      }
       if (!imageUrl) {
         const imgMatch = description.match(/<img[^>]+src=["']([^"']+)["']/i)
           || description.match(/<img[^>]+src="([^"]+)"/i);
@@ -1482,11 +1579,7 @@
           debugWarn('qiita fetch failed:', error);
         });
 
-      const zennTask = firstNonEmptyArray([
-        fetchFeedItems(ZENN_FEED_URL, 'zenn', { timeoutMs: 4500 }),
-        fetchZennItemsViaAPI(),
-        fetchZennViaFeedRaw()
-      ])
+      const zennTask = fetchZennArticlesMerged()
         .then((items) => {
           sourceArticles.zenn = Array.isArray(items) ? items : [];
           renderLive();
