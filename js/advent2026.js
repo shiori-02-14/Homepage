@@ -103,6 +103,12 @@ ADVENT_ARTICLES[18] = {
   image: 'https://res.cloudinary.com/zenn/image/upload/s--wzZ1kvZ1--/c_fit%2Cg_north_west%2Cl_text:notosansjp-medium.otf_55:%25E5%2590%258C%25E7%25AA%2593%25E4%25BC%259A%25E3%2581%25A7%25E4%25BD%25BF%25E3%2581%2586%25E5%25B8%25AD%25E6%259B%25BF%25E3%2581%2588%25E3%2583%2584%25E3%2583%25BC%25E3%2583%25AB%25E3%2582%2592%25E4%25BD%259C%25E3%2581%25A3%25E3%2581%259F%25E8%25A9%25B1%2Cw_1010%2Cx_90%2Cy_100/g_south_west%2Cl_text:notosansjp-medium.otf_37:%25E3%2581%2597%25E3%2581%258A%25E3%2582%258A%2520%2Cx_203%2Cy_121/g_south_west%2Ch_90%2Cl_fetch:aHR0cHM6Ly9zdGF0aWMuemVubi5zdHVkaW8vdXNlci11cGxvYWQvYXZhdGFyL2U5YzkwNTk1YmMuanBlZw==%2Cr_max%2Cw_90%2Cx_87%2Cy_95/v1627283836/default/og-base-w1200-v2.png?_a=BACMTiAE',
   platform: 'zenn',
 };
+ADVENT_ARTICLES[19] = {
+  title: 'クレカデッキ',
+  href: 'https://note.com/shiori_02_14_/n/n209c9e19b500',
+  image: 'https://assets.st-note.com/production/uploads/images/353966527/rectangle_large_type_2_b2075953e3988761dd08cbb16ed02313.jpg?width=640',
+  platform: 'note',
+};
 ADVENT_ARTICLES[21] = {
   title: 'Twitterで自己分析してみた',
   href: 'https://qiita.com/shiori_02_14_/items/552e3f9f6c8180bf8413',
