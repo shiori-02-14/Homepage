@@ -117,7 +117,6 @@ ADVENT_ARTICLES[21] = {
 };
 
 const ADVENT_DAYS = 25;
-const READ_STORAGE_KEY = 'advent2026-read';
 const VIEW_STORAGE_KEY = 'advent2026-view';
 const VALID_VIEWS = new Set(['grid', 'list']);
 
@@ -135,6 +134,14 @@ const getJstDate = () => {
   const utc = now.getTime() + now.getTimezoneOffset() * 60000;
   return new Date(utc + 9 * 3600000);
 };
+
+const getTodayAdventDay = (jst) => {
+  if (jst.getFullYear() !== 2026 || jst.getMonth() !== 11) return 0;
+  const day = jst.getDate();
+  return day >= 1 && day <= ADVENT_DAYS ? day : 0;
+};
+
+const isAdventSeason = (jst) => getTodayAdventDay(jst) > 0;
 
 const isDayUnlocked = (day, jst) => {
   const year = jst.getFullYear();
@@ -160,26 +167,6 @@ const escapeHtml = (value) => String(value)
   .replace(/</g, '&lt;')
   .replace(/>/g, '&gt;')
   .replace(/"/g, '&quot;');
-
-const getReadDays = () => {
-  try {
-    const raw = localStorage.getItem(READ_STORAGE_KEY);
-    const parsed = raw ? JSON.parse(raw) : [];
-    return new Set(Array.isArray(parsed) ? parsed.map(Number).filter(Number.isFinite) : []);
-  } catch {
-    return new Set();
-  }
-};
-
-const markDayRead = (day) => {
-  try {
-    const read = getReadDays();
-    read.add(day);
-    localStorage.setItem(READ_STORAGE_KEY, JSON.stringify([...read].sort((a, b) => a - b)));
-  } catch {
-    /* localStorage unavailable */
-  }
-};
 
 const resolveArticleMeta = (article) => {
   if (!article) return article;
@@ -239,9 +226,6 @@ const createCalendarCell = (day, article, status) => {
 
   if (isOpen) {
     item.innerHTML = `<a class="advent-cell__body" href="${escapeHtml(meta.href)}" aria-label="${escapeHtml(label)}">${body}</a>`;
-    item.querySelector('a')?.addEventListener('click', () => {
-      markDayRead(day);
-    });
   } else {
     item.innerHTML = `<div class="advent-cell__body" aria-label="${escapeHtml(label)}">${body}</div>`;
   }
@@ -249,7 +233,7 @@ const createCalendarCell = (day, article, status) => {
   return item;
 };
 
-const createListCard = ({ day, article, isRead }) => {
+const createListCard = ({ day, article }) => {
   const meta = article ? resolveArticleMeta(article) : null;
   const title = meta?.title?.trim() || 'タイトル未定';
 
@@ -257,7 +241,7 @@ const createListCard = ({ day, article, isRead }) => {
   const isOpen = Boolean(meta?.href);
   const badge = meta?.platform ? getPlatformBadge(meta.platform) : null;
   const item = document.createElement('li');
-  item.className = `card card--article${isOpen ? '' : ' card--upcoming'}${isOpen && isRead ? ' card--read' : ''}`;
+  item.className = `card card--article${isOpen ? '' : ' card--upcoming'}`;
   item.dataset.day = String(day);
 
   const thumbHtml = isOpen && meta?.image
@@ -279,9 +263,6 @@ const createListCard = ({ day, article, isRead }) => {
 
   if (isOpen) {
     item.innerHTML = `<a class="card__link" href="${escapeHtml(meta.href)}">${body}</a>`;
-    item.querySelector('a')?.addEventListener('click', () => {
-      markDayRead(day);
-    });
   } else {
     item.innerHTML = `<div class="card__link">${body}</div>`;
   }
@@ -304,7 +285,7 @@ const getStoredView = () => {
   }
 };
 
-const buildDayState = (day, jst, readDays) => {
+const buildDayState = (day, jst) => {
   const article = ADVENT_ARTICLES[day];
   const unlocked = isDayUnlocked(day, jst);
   const canPreview = unlocked || isBeforeAdventSeason(jst);
@@ -314,13 +295,13 @@ const buildDayState = (day, jst, readDays) => {
       return {
         published: true,
         grid: () => createCalendarCell(day, article, 'open'),
-        list: () => createListCard({ day, article, isRead: readDays.has(day) }),
+        list: () => createListCard({ day, article }),
       };
     }
     return {
       published: true,
       grid: () => createCalendarCell(day, article, 'locked'),
-      list: () => createListCard({ day, article, isRead: readDays.has(day) }),
+      list: () => createListCard({ day, article }),
     };
   }
 
@@ -328,14 +309,14 @@ const buildDayState = (day, jst, readDays) => {
     return {
       published: false,
       grid: () => createCalendarCell(day, article, 'ready'),
-      list: () => createListCard({ day, article, isRead: readDays.has(day) }),
+      list: () => createListCard({ day, article }),
     };
   }
 
   return {
     published: false,
     grid: () => createCalendarCell(day, article, 'locked'),
-    list: () => createListCard({ day, article, isRead: readDays.has(day) }),
+    list: () => createListCard({ day, article }),
   };
 };
 
@@ -511,18 +492,90 @@ const hydrateAdventThumbs = async () => {
   }
 };
 
+const syncSeasonalAdventUi = (jst) => {
+  const inSeason = isAdventSeason(jst);
+  document.querySelectorAll('.advent-banner').forEach((banner) => {
+    banner.hidden = !inSeason;
+  });
+};
+
+const renderTodayPanel = (jst) => {
+  const root = document.getElementById('advent-today');
+  if (!root) return;
+
+  const day = getTodayAdventDay(jst);
+  if (!day) {
+    root.hidden = true;
+    root.replaceChildren();
+    return;
+  }
+
+  const meta = resolveArticleMeta(ADVENT_ARTICLES[day]);
+  const published = Boolean(meta?.href);
+  const title = meta?.title?.trim() || 'タイトル未定';
+  const image = String(meta?.image || '').trim() || UNPUBLISHED_THUMB;
+  const badge = published && meta?.platform ? getPlatformBadge(meta.platform) : null;
+  const onCalendarPage = Boolean(document.getElementById('advent-grid'));
+  const href = published ? meta.href : (onCalendarPage ? '#advent-grid' : 'advent2026.html');
+  const cta = published ? '記事を読む →' : 'カレンダーを見る →';
+  const status = published ? `12月${day}日の記事` : `12月${day}日の記事はまだ公開されていません`;
+  const badgeHtml = badge
+    ? `<span class="badge ${badge.className}">${escapeHtml(badge.label)}</span>`
+    : '';
+  const calendarLink = (!onCalendarPage && published)
+    ? '<a class="advent-today__calendar" href="advent2026.html">カレンダーを見る →</a>'
+    : '';
+
+  root.hidden = false;
+  root.innerHTML = `
+    <a class="advent-today__card" href="${escapeHtml(href)}">
+      <span class="advent-today__thumb">
+        <img src="${escapeHtml(image)}" alt="" />
+      </span>
+      <span class="advent-today__body">
+        <span class="advent-today__eyebrow">本日のアドカレ</span>
+        <span class="advent-today__day">Day ${day}</span>
+        <span class="advent-today__title">${escapeHtml(published ? title : status)}</span>
+        <span class="advent-today__meta">
+          ${badgeHtml}
+          <span class="advent-today__status">${escapeHtml(published ? status : '公開されたらここに出ます')}</span>
+        </span>
+        <span class="advent-today__cta">${cta}</span>
+      </span>
+    </a>
+    ${calendarLink}
+  `;
+};
+
+const markTodayCell = (jst) => {
+  const day = getTodayAdventDay(jst);
+  if (!day) return;
+  const cell = document.querySelector(`#advent-grid [data-day="${day}"]`);
+  if (!cell) return;
+  cell.classList.add('advent-cell--today');
+  const date = cell.querySelector('.advent-cell__date');
+  if (date && !cell.querySelector('.advent-cell__today')) {
+    const mark = document.createElement('span');
+    mark.className = 'advent-cell__today';
+    mark.textContent = '今日';
+    date.after(mark);
+  }
+};
+
 const initAdvent2026 = () => {
+  const jst = getJstDate();
+  syncSeasonalAdventUi(jst);
+  renderTodayPanel(jst);
+
   const grid = document.getElementById('advent-grid');
   const list = document.getElementById('advent-list');
   if (!grid || !list) return;
 
-  const jst = getJstDate();
-  const readDays = getReadDays();
   const dayStates = [];
   let publishedCount = 0;
 
   for (let day = 1; day <= ADVENT_DAYS; day += 1) {
-    const state = buildDayState(day, jst, readDays);
+    const state = buildDayState(day, jst);
     if (state.published) publishedCount += 1;
     dayStates.push(state);
   }
@@ -551,6 +604,7 @@ const initAdvent2026 = () => {
   list.appendChild(listFragment);
 
   updateProgress(publishedCount);
+  markTodayCell(jst);
   void hydrateAdventThumbs();
 };
 

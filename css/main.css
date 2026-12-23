@@ -9056,6 +9056,154 @@ section.fortune-section .fortune-title {
   color: var(--accent);
 }
 
+.advent-today[hidden],
+.advent-banner[hidden],
+#top .advent-banner[hidden] {
+  display: none;
+}
+
+.advent-today {
+  margin: 0 0 1rem;
+}
+
+.advent-today__card {
+  display: grid;
+  grid-template-columns: minmax(0, 11.5rem) minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: stretch;
+  padding: 0.75rem;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+  background:
+    linear-gradient(135deg, color-mix(in srgb, var(--gold) 12%, transparent) 0%, transparent 58%),
+    var(--surface);
+  text-decoration: none;
+  color: inherit;
+  transition: background 0.15s ease, border-color 0.15s ease, transform 0.18s ease;
+}
+
+.advent-today__card:hover,
+.advent-today__card:focus-visible {
+  background: var(--row-hover);
+  border-color: var(--gold);
+  outline: none;
+  transform: translateY(-2px);
+}
+
+.advent-today__thumb {
+  display: block;
+  overflow: hidden;
+  width: 100%;
+  min-width: 0;
+  border-radius: calc(var(--radius-md) - 4px);
+  background: var(--accent-weak);
+  aspect-ratio: 16 / 9;
+}
+
+.advent-today__thumb img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.advent-today__body {
+  display: flex;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0.1rem 0.15rem 0.05rem 0;
+}
+
+.advent-today__eyebrow {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", monospace;
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  color: var(--accent);
+}
+
+.advent-today__day {
+  margin-top: 0.2rem;
+  font-family: var(--font-serif);
+  font-size: 0.82rem;
+  letter-spacing: 0.04em;
+  color: var(--muted);
+}
+
+.advent-today__title {
+  margin-top: 0.28rem;
+  font-family: var(--font-serif);
+  font-size: clamp(1.02rem, 2.2vw, 1.18rem);
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  line-height: 1.45;
+  color: var(--fg);
+}
+
+.advent-today__meta {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem 0.55rem;
+  margin-top: 0.45rem;
+}
+
+.advent-today__status {
+  font-size: 0.78rem;
+  line-height: 1.45;
+  color: var(--muted);
+}
+
+.advent-today__cta {
+  margin-top: auto;
+  padding-top: 0.55rem;
+  font-size: 0.8rem;
+  font-weight: 500;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+}
+
+.advent-today__calendar {
+  display: inline-flex;
+  margin-top: 0.55rem;
+  font-size: 0.8rem;
+  letter-spacing: 0.04em;
+  color: var(--accent);
+  text-decoration: none;
+}
+
+.advent-today__calendar:hover,
+.advent-today__calendar:focus-visible {
+  text-decoration: underline;
+  outline: none;
+}
+
+#advent2026-page .advent-cell--today .advent-cell__body {
+  box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--gold) 72%, transparent);
+}
+
+#advent2026-page .advent-cell__today {
+  position: relative;
+  z-index: 4;
+  align-self: flex-start;
+  margin: 0.28rem 0 0 0.4rem;
+  padding: 0.08rem 0.38rem;
+  border-radius: 999px;
+  font-size: 0.62rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  color: var(--accent-strong);
+  background: color-mix(in srgb, var(--gold) 22%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--gold) 45%, var(--line));
+}
+
+@media (max-width: 640px) {
+  .advent-today__card {
+    grid-template-columns: 1fr;
+    gap: 0.7rem;
+  }
+}
+
 #advent2026-page .advent-toolbar {
   display: flex;
   justify-content: flex-end;
@@ -9647,15 +9795,6 @@ section.fortune-section .fortune-title {
 #advent2026-page .advent-list .card--article:hover .card__thumb img,
 #advent2026-page .advent-list .card--article:focus-within .card__thumb img {
   transform: none;
-}
-
-#advent2026-page .advent-list .card--read .card__content h3 {
-  color: var(--muted);
-}
-
-#advent2026-page .advent-list .card--read .card__thumb img {
-  filter: grayscale(0.4) brightness(0.96);
-  opacity: 0.9;
 }
 
 @media (min-width: 760px) {
