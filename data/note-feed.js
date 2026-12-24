@@ -1,5 +1,13 @@
 window.__NOTE_FEED__ = [
   {
+    "title": "イブの夜なにしてる？",
+    "link": "https://note.com/shiori_02_14_/n/na2b20dea049e",
+    "date": "2026/12/24",
+    "dateMs": 1798103101000,
+    "imageUrl": "https://assets.st-note.com/production/uploads/images/354905265/rectangle_large_type_2_fdb65d9b6f1fcc3485dda03edfc25be4.png?width=640",
+    "source": "note"
+  },
+  {
     "title": "クレカデッキ",
     "link": "https://note.com/shiori_02_14_/n/n209c9e19b500",
     "date": "2026/12/22",
