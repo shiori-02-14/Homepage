@@ -1,5 +1,5 @@
 window.__DANIME_WORKS__ = {
-  "updatedAt": "2026-12-30T21:48:09.641Z",
+  "updatedAt": "2026-12-31T21:42:56.467Z",
   "source": "danime-store",
   "count": 250,
   "works": [
@@ -9,7 +9,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24292",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/92/OF1Iaw/24292_1_2.png?1661502607754",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/92/OF1Iaw/24292_1_6.png?1661502607754",
-      "favorites": 324514,
+      "favorites": 324540,
       "category": "人気作"
     },
     {
@@ -18,7 +18,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22421",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/24/21/cpmp_A/22421_1_2.png?1551351683000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/24/21/cpmp_A/22421_1_6.png?1551351683000",
-      "favorites": 283231,
+      "favorites": 283234,
       "category": "人気作"
     },
     {
@@ -27,7 +27,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25786",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/57/86/Hgy2Yg/25786_1_2.png?1663038478862",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/57/86/Hgy2Yg/25786_1_6.png?1663038478862",
-      "favorites": 233485,
+      "favorites": 233498,
       "category": "人気作"
     },
     {
@@ -36,7 +36,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26609",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/66/09/8kZG9w/26609_1_2.png?1706157006637",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/66/09/8kZG9w/26609_1_6.png?1706157006637",
-      "favorites": 321494,
+      "favorites": 321528,
       "category": "人気作"
     },
     {
@@ -45,7 +45,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25202",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/52/02/rzWFbg/25202_1_2.png?1639560672000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/52/02/rzWFbg/25202_1_6.png?1639560672000",
-      "favorites": 257128,
+      "favorites": 257137,
       "category": "人気作"
     },
     {
@@ -54,7 +54,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24382",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/43/82/o0LK2w/24382_1_2.png?1623225606000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/43/82/o0LK2w/24382_1_6.png?1623225606000",
-      "favorites": 266839,
+      "favorites": 266837,
       "category": "人気作"
     },
     {
@@ -63,7 +63,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20213",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/02/13/og2-mg/20213_1_2.png?1551175024000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/02/13/og2-mg/20213_1_6.png?1551175024000",
-      "favorites": 185882,
+      "favorites": 185889,
       "category": "人気作"
     },
     {
@@ -72,7 +72,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22675",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/26/75/6iProw/22675_1_2.png?1553502608000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/26/75/6iProw/22675_1_6.png?1553502608000",
-      "favorites": 272489,
+      "favorites": 272499,
       "category": "人気作"
     },
     {
@@ -81,7 +81,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25617",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/17/0_v7Bg/25617_1_2.png?1655098229012",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/17/0_v7Bg/25617_1_6.png?1655098229012",
-      "favorites": 151345,
+      "favorites": 151335,
       "category": "人気作"
     },
     {
@@ -90,7 +90,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23126",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/31/26/zowtag/23126_1_2.png?1575598181000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/31/26/zowtag/23126_1_6.png?1575598181000",
-      "favorites": 192373,
+      "favorites": 192374,
       "category": "人気作"
     },
     {
@@ -99,7 +99,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22251",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/22/51/2SH9Ug/22251_1_2.png?1551350346000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/22/51/2SH9Ug/22251_1_6.png?1551350346000",
-      "favorites": 129526,
+      "favorites": 129533,
       "category": "人気作"
     },
     {
@@ -108,7 +108,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21936",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/19/36/AmF3QQ/21936_1_2.png?1552447633000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/19/36/AmF3QQ/21936_1_6.png?1552447633000",
-      "favorites": 124663,
+      "favorites": 124662,
       "category": "人気作"
     },
     {
@@ -117,7 +117,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25620",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/20/El85sg/25620_1_2.png?1655364686317",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/20/El85sg/25620_1_6.png?1655364686317",
-      "favorites": 277342,
+      "favorites": 277356,
       "category": "人気作"
     },
     {
@@ -126,7 +126,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25806",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/58/06/PQ3qvQ/25806_1_2.png?1663664406946",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/58/06/PQ3qvQ/25806_1_6.png?1663664406946",
-      "favorites": 224980,
+      "favorites": 225013,
       "category": "人気作"
     },
     {
@@ -135,7 +135,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25927",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/59/27/0LNRWg/25927_1_2.png?1694417406168",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/59/27/0LNRWg/25927_1_6.png?1694417406168",
-      "favorites": 149643,
+      "favorites": 149641,
       "category": "人気作"
     },
     {
@@ -144,7 +144,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24508",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/45/08/Di2YnA/24508_1_2.png?1611297005000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/45/08/Di2YnA/24508_1_6.png?1611297005000",
-      "favorites": 95681,
+      "favorites": 95670,
       "category": "人気作"
     },
     {
@@ -153,7 +153,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24243",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/43/HICEzQ/24243_1_2.png?1598868008000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/43/HICEzQ/24243_1_6.png?1598868008000",
-      "favorites": 98642,
+      "favorites": 98646,
       "category": "人気作"
     },
     {
@@ -171,7 +171,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27012",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/70/12/ohDDYQ/27012_1_2.png?1709697607608",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/70/12/ohDDYQ/27012_1_6.png?1709697607608",
-      "favorites": 194753,
+      "favorites": 194741,
       "category": "人気作"
     },
     {
@@ -180,7 +180,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27090",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/70/90/M3OZTA/27090_1_2.png?1711956905185",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/70/90/M3OZTA/27090_1_6.png?1711956905185",
-      "favorites": 115037,
+      "favorites": 115029,
       "category": "人気作"
     },
     {
@@ -189,7 +189,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20525",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/05/25/3GxsBg/20525_1_2.png?1551266686000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/05/25/3GxsBg/20525_1_6.png?1551266686000",
-      "favorites": 202631,
+      "favorites": 202632,
       "category": "人気作"
     },
     {
@@ -198,7 +198,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26299",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/62/99/cnQ1Vg/26299_1_2.png?1685338207874",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/62/99/cnQ1Vg/26299_1_6.png?1685338207874",
-      "favorites": 148903,
+      "favorites": 148894,
       "category": "人気作"
     },
     {
@@ -207,7 +207,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11240",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/12/40/uqfv0g/11240_1_2.png?1551183470000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/12/40/uqfv0g/11240_1_6.png?1551183470000",
-      "favorites": 216731,
+      "favorites": 216739,
       "category": "人気作"
     },
     {
@@ -216,7 +216,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23657",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/36/57/aoW_rw/23657_1_2.png?1591151616000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/36/57/aoW_rw/23657_1_6.png?1591151616000",
-      "favorites": 158086,
+      "favorites": 158091,
       "category": "人気作"
     },
     {
@@ -225,7 +225,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26315",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/63/15/PpZ61Q/26315_1_2.png?1680588007246",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/63/15/PpZ61Q/26315_1_6.png?1680588007246",
-      "favorites": 234324,
+      "favorites": 234309,
       "category": "人気作"
     },
     {
@@ -234,7 +234,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25102",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/51/02/oH-QVQ/25102_1_2.png?1642755662157",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/51/02/oH-QVQ/25102_1_6.png?1642755662157",
-      "favorites": 140514,
+      "favorites": 140513,
       "category": "人気作"
     },
     {
@@ -243,7 +243,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21543",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/15/43/FQsNyw/21543_1_2.png?1551261136000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/15/43/FQsNyw/21543_1_6.png?1551261136000",
-      "favorites": 193646,
+      "favorites": 193649,
       "category": "人気作"
     },
     {
@@ -252,7 +252,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22568",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/25/68/esVyKg/22568_1_2.png?1551353888000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/25/68/esVyKg/22568_1_6.png?1551353888000",
-      "favorites": 195720,
+      "favorites": 195710,
       "category": "人気作"
     },
     {
@@ -261,7 +261,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26466",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/64/66/Fl9X6A/26466_1_2.png?1686276037954",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/64/66/Fl9X6A/26466_1_6.png?1686276037954",
-      "favorites": 74549,
+      "favorites": 74543,
       "category": "人気作"
     },
     {
@@ -270,7 +270,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21651",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/16/51/O1TzMg/21651_1_2.png?1551269371000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/16/51/O1TzMg/21651_1_6.png?1551269371000",
-      "favorites": 157202,
+      "favorites": 157213,
       "category": "人気作"
     },
     {
@@ -279,7 +279,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24024",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/40/24/1SKdmg/24024_1_2.png?1608107405000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/40/24/1SKdmg/24024_1_6.png?1608107405000",
-      "favorites": 225527,
+      "favorites": 225514,
       "category": "人気作"
     },
     {
@@ -288,7 +288,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24786",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/47/86/AnZ_lQ/24786_1_2.png?1622016054000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/47/86/AnZ_lQ/24786_1_6.png?1622016054000",
-      "favorites": 135494,
+      "favorites": 135491,
       "category": "人気作"
     },
     {
@@ -297,7 +297,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24405",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/44/05/eKewMQ/24405_1_2.png?1709168409163",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/44/05/eKewMQ/24405_1_6.png?1709168409163",
-      "favorites": 301155,
+      "favorites": 301159,
       "category": "人気作"
     },
     {
@@ -306,7 +306,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28608",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/86/08/9NgQ1g/28608_1_2.png?1765520708988",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/86/08/9NgQ1g/28608_1_6.png?1765520708988",
-      "favorites": 176693,
+      "favorites": 176713,
       "category": "人気作"
     },
     {
@@ -315,7 +315,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22541",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/25/41/dzFzPg/22541_1_2.png?1551354381000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/25/41/dzFzPg/22541_1_6.png?1551354381000",
-      "favorites": 193252,
+      "favorites": 193263,
       "category": "人気作"
     },
     {
@@ -324,7 +324,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25335",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/53/35/Q6DV0w/25335_1_2.png?1663318806505",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/53/35/Q6DV0w/25335_1_6.png?1663318806505",
-      "favorites": 351595,
+      "favorites": 351589,
       "category": "人気作"
     },
     {
@@ -333,7 +333,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22674",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/26/74/SiDjSA/22674_1_2.png?1553844659000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/26/74/SiDjSA/22674_1_6.png?1553844659000",
-      "favorites": 112894,
+      "favorites": 112896,
       "category": "人気作"
     },
     {
@@ -342,7 +342,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26481",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/64/81/v_DgkA/26481_1_2.png?1695196834048",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/64/81/v_DgkA/26481_1_6.png?1695196834048",
-      "favorites": 81360,
+      "favorites": 81347,
       "category": "人気作"
     },
     {
@@ -351,7 +351,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26979",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/69/79/Of0c4g/26979_1_2.png?1710475206091",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/69/79/Of0c4g/26979_1_6.png?1710475206091",
-      "favorites": 118606,
+      "favorites": 118596,
       "category": "人気作"
     },
     {
@@ -360,7 +360,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11342",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/13/42/eHHnvw/11342_1_2.png?1551184375000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/13/42/eHHnvw/11342_1_6.png?1551184375000",
-      "favorites": 203086,
+      "favorites": 203110,
       "category": "人気作"
     },
     {
@@ -369,7 +369,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26424",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/64/24/-c2ZCw/26424_1_2.png?1716440405048",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/64/24/-c2ZCw/26424_1_6.png?1716440405048",
-      "favorites": 216126,
+      "favorites": 216107,
       "category": "人気作"
     },
     {
@@ -378,7 +378,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26802",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/68/02/yhwdbg/26802_1_2.png?1736128881262",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/68/02/yhwdbg/26802_1_6.png?1736128881262",
-      "favorites": 205797,
+      "favorites": 205819,
       "category": "人気作"
     },
     {
@@ -387,7 +387,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20868",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/08/68/U7YRmQ/20868_1_2.png?1776128460182",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/08/68/U7YRmQ/20868_1_6.png?1776128460182",
-      "favorites": 148739,
+      "favorites": 148748,
       "category": "人気作"
     },
     {
@@ -405,7 +405,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29056",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/90/56/PAd1pw/29056_1_2.png?1780461308349",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/90/56/PAd1pw/29056_1_6.png?1780461308349",
-      "favorites": 148767,
+      "favorites": 148698,
       "category": "人気作"
     },
     {
@@ -414,7 +414,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22857",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/28/57/Oj1BTw/22857_1_2.png?1560418208000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/28/57/Oj1BTw/22857_1_6.png?1560418208000",
-      "favorites": 125327,
+      "favorites": 125328,
       "category": "人気作"
     },
     {
@@ -423,7 +423,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25339",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/53/39/vVXq3Q/25339_1_2.png?1647568858796",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/53/39/vVXq3Q/25339_1_6.png?1647568858796",
-      "favorites": 123514,
+      "favorites": 123486,
       "category": "人気作"
     },
     {
@@ -432,7 +432,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26284",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/62/84/-58NtA/26284_1_2.png?1678426232215",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/62/84/-58NtA/26284_1_6.png?1678426232215",
-      "favorites": 142613,
+      "favorites": 142635,
       "category": "人気作"
     },
     {
@@ -441,7 +441,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24993",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/49/93/qNN1jA/24993_1_2.png?1631611806000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/49/93/qNN1jA/24993_1_6.png?1631611806000",
-      "favorites": 138231,
+      "favorites": 138228,
       "category": "人気作"
     },
     {
@@ -450,7 +450,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25650",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/50/bO9wxw/25650_1_2.png?1659936742169",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/50/bO9wxw/25650_1_6.png?1659936742169",
-      "favorites": 140627,
+      "favorites": 140618,
       "category": "人気作"
     },
     {
@@ -459,7 +459,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26974",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/69/74/BrGEAg/26974_1_2.png?1710315006352",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/69/74/BrGEAg/26974_1_6.png?1710315006352",
-      "favorites": 145350,
+      "favorites": 145331,
       "category": "人気作"
     },
     {
@@ -468,7 +468,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21680",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/16/80/ji37Xw/21680_1_2.png?1776128500728",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/16/80/ji37Xw/21680_1_6.png?1776128500728",
-      "favorites": 110251,
+      "favorites": 110255,
       "category": "人気作"
     },
     {
@@ -477,7 +477,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22640",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/26/40/5ZJ_Tg/22640_1_2.png?1550824282000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/26/40/5ZJ_Tg/22640_1_6.png?1550824282000",
-      "favorites": 116918,
+      "favorites": 116939,
       "category": "人気作"
     },
     {
@@ -486,7 +486,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25026",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/50/26/y5A5tQ/25026_1_2.png?1632216631000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/50/26/y5A5tQ/25026_1_6.png?1632216631000",
-      "favorites": 144721,
+      "favorites": 144763,
       "category": "人気作"
     },
     {
@@ -495,7 +495,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23559",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/35/59/9nR2SA/23559_1_2.png?1582160551000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/35/59/9nR2SA/23559_1_6.png?1582160551000",
-      "favorites": 91887,
+      "favorites": 91876,
       "category": "人気作"
     },
     {
@@ -504,7 +504,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27158",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/71/58/dq9AKw/27158_1_2.png?1742372408064",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/71/58/dq9AKw/27158_1_6.png?1742372408064",
-      "favorites": 103259,
+      "favorites": 103246,
       "category": "人気作"
     },
     {
@@ -513,7 +513,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20103",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/01/03/nsNsTw/20103_1_2.png?1551182825000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/01/03/nsNsTw/20103_1_6.png?1551182825000",
-      "favorites": 148923,
+      "favorites": 148921,
       "category": "人気作"
     },
     {
@@ -522,7 +522,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26467",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/64/67/rmWBxA/26467_1_2.png?1692943204995",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/64/67/rmWBxA/26467_1_6.png?1692943204995",
-      "favorites": 189301,
+      "favorites": 189310,
       "category": "人気作"
     },
     {
@@ -531,7 +531,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22406",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/24/06/hiMaIQ/22406_1_2.png?1551349361000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/24/06/hiMaIQ/22406_1_6.png?1551349361000",
-      "favorites": 226068,
+      "favorites": 226078,
       "category": "人気作"
     },
     {
@@ -540,7 +540,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24252",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/52/8JXfwQ/24252_1_2.png?1600153547000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/52/8JXfwQ/24252_1_6.png?1600153547000",
-      "favorites": 144926,
+      "favorites": 144916,
       "category": "人気作"
     },
     {
@@ -549,7 +549,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28329",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/83/29/dT1b2Q/28329_1_2.png?1758173408516",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/83/29/dT1b2Q/28329_1_6.png?1758173408516",
-      "favorites": 101358,
+      "favorites": 101341,
       "category": "人気作"
     },
     {
@@ -558,7 +558,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22200",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/22/00/69egXQ/22200_1_2.png?1551350127000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/22/00/69egXQ/22200_1_6.png?1551350127000",
-      "favorites": 132183,
+      "favorites": 132199,
       "category": "人気作"
     },
     {
@@ -567,7 +567,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22282",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/22/82/G5PJtA/22282_1_2.png?1776128533567",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/22/82/G5PJtA/22282_1_6.png?1776128533567",
-      "favorites": 110155,
+      "favorites": 110157,
       "category": "人気作"
     },
     {
@@ -576,7 +576,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21181",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/11/81/pPq_2A/21181_1_2.png?1552446220000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/11/81/pPq_2A/21181_1_6.png?1552446220000",
-      "favorites": 90765,
+      "favorites": 90769,
       "category": "人気作"
     },
     {
@@ -585,7 +585,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21484",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/14/84/Egdkdw/21484_1_2.png?1551267143000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/14/84/Egdkdw/21484_1_6.png?1551267143000",
-      "favorites": 99764,
+      "favorites": 99780,
       "category": "人気作"
     },
     {
@@ -594,7 +594,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25784",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/57/84/fUQK5Q/25784_1_2.png?1662091206974",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/57/84/fUQK5Q/25784_1_6.png?1662091206974",
-      "favorites": 215343,
+      "favorites": 215336,
       "category": "人気作"
     },
     {
@@ -603,16 +603,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27146",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/71/46/RoaP7A/27146_1_2.png?1719391805352",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/71/46/RoaP7A/27146_1_6.png?1719391805352",
-      "favorites": 106032,
-      "category": "人気作"
-    },
-    {
-      "id": "23653",
-      "title": "乙女ゲームの破滅フラグしかない悪役令嬢に転生してしまった…",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23653",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/36/53/unVAdQ/23653_1_2.png?1583305263000",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/36/53/unVAdQ/23653_1_6.png?1583305263000",
-      "favorites": 159422,
+      "favorites": 106012,
       "category": "人気作"
     },
     {
@@ -621,7 +612,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27314",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/73/14/1fm-Tw/27314_1_2.png?1735254454402",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/73/14/1fm-Tw/27314_1_6.png?1735254454402",
-      "favorites": 157624,
+      "favorites": 157599,
       "category": "人気作"
     },
     {
@@ -630,7 +621,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22302",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/23/02/u_-usw/22302_1_2.png?1551353013000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/23/02/u_-usw/22302_1_6.png?1551353013000",
-      "favorites": 90891,
+      "favorites": 90887,
       "category": "人気作"
     },
     {
@@ -639,7 +630,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25689",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/89/Z4xSnA/25689_1_2.png?1656552683526",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/89/Z4xSnA/25689_1_6.png?1656552683526",
-      "favorites": 62782,
+      "favorites": 62776,
       "category": "人気作"
     },
     {
@@ -648,7 +639,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24453",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/44/53/FzFLqA/24453_1_2.png?1735089116107",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/44/53/FzFLqA/24453_1_6.png?1735089116107",
-      "favorites": 103982,
+      "favorites": 103978,
       "category": "人気作"
     },
     {
@@ -657,16 +648,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28540",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/85/40/e8diSg/28540_1_2.png?1764825745455",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/85/40/e8diSg/28540_1_6.png?1764825745455",
-      "favorites": 108537,
-      "category": "人気作"
-    },
-    {
-      "id": "24302",
-      "title": "神達に拾われた男",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24302",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/43/02/AFthhw/24302_1_2.png?1600133926000",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/43/02/AFthhw/24302_1_6.png?1600133926000",
-      "favorites": 126662,
+      "favorites": 108532,
       "category": "人気作"
     },
     {
@@ -675,7 +657,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28823",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/88/23/rEkVQw/28823_1_2.png?1773817208533",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/88/23/rEkVQw/28823_1_6.png?1773817208533",
-      "favorites": 168332,
+      "favorites": 168269,
       "category": "人気作"
     },
     {
@@ -684,7 +666,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27006",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/70/06/52uG7w/27006_1_2.png?1709525249121",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/70/06/52uG7w/27006_1_6.png?1709525249121",
-      "favorites": 108069,
+      "favorites": 108089,
       "category": "人気作"
     },
     {
@@ -693,7 +675,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20944",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/09/44/DCk9_A/20944_1_2.png?1551270927000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/09/44/DCk9_A/20944_1_6.png?1551270927000",
-      "favorites": 174969,
+      "favorites": 174990,
       "category": "人気作"
     },
     {
@@ -702,7 +684,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11260",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/12/60/_MtLvA/11260_1_2.png?1551174136000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/12/60/_MtLvA/11260_1_6.png?1551174136000",
-      "favorites": 187366,
+      "favorites": 187385,
       "category": "人気作"
     },
     {
@@ -711,7 +693,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22658",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/26/58/m_B9Dw/22658_1_2.png?1551920540000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/26/58/m_B9Dw/22658_1_6.png?1551920540000",
-      "favorites": 128348,
+      "favorites": 128337,
       "category": "人気作"
     },
     {
@@ -729,7 +711,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25338",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/53/38/egUEcA/25338_1_2.png?1648789206405",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/53/38/egUEcA/25338_1_6.png?1648789206405",
-      "favorites": 135775,
+      "favorites": 135757,
       "category": "人気作"
     },
     {
@@ -738,7 +720,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22829",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/28/29/NyqKhg/22829_1_2.png?1735089054233",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/28/29/NyqKhg/22829_1_6.png?1735089054233",
-      "favorites": 165679,
+      "favorites": 165688,
       "category": "人気作"
     },
     {
@@ -747,7 +729,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26608",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/66/08/Pp1ltw/26608_1_2.png?1696230004639",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/66/08/Pp1ltw/26608_1_6.png?1696230004639",
-      "favorites": 149656,
+      "favorites": 149650,
       "category": "人気作"
     },
     {
@@ -756,7 +738,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23011",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/30/11/5WwhGg/23011_1_2.png?1574386237000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/30/11/5WwhGg/23011_1_6.png?1574386237000",
-      "favorites": 117136,
+      "favorites": 117135,
       "category": "人気作"
     },
     {
@@ -765,7 +747,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25255",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/52/55/osZyeA/25255_1_2.png?1646186407139",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/52/55/osZyeA/25255_1_6.png?1646186407139",
-      "favorites": 111770,
+      "favorites": 111743,
       "category": "人気作"
     },
     {
@@ -774,7 +756,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26456",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/64/56/hrt8LQ/26456_1_2.png?1687152640398",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/64/56/hrt8LQ/26456_1_6.png?1687152640398",
-      "favorites": 114156,
+      "favorites": 114149,
       "category": "人気作"
     },
     {
@@ -783,7 +765,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28243",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/82/43/qglYgg/28243_1_2.png?1756802457211",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/82/43/qglYgg/28243_1_6.png?1756802457211",
-      "favorites": 50689,
+      "favorites": 50685,
       "category": "人気作"
     },
     {
@@ -792,16 +774,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24272",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/72/DL7Ulg/24272_1_2.png?1600072366000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/72/DL7Ulg/24272_1_6.png?1600072366000",
-      "favorites": 122769,
-      "category": "人気作"
-    },
-    {
-      "id": "26034",
-      "title": "最強陰陽師の異世界転生記",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26034",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/60/34/3p3uyQ/26034_1_2.png?1677164407170",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/60/34/3p3uyQ/26034_1_6.png?1677164407170",
-      "favorites": 114594,
+      "favorites": 122765,
       "category": "人気作"
     },
     {
@@ -810,7 +783,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11344",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/13/44/1rCMoA/11344_1_2.png?1551183438000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/13/44/1rCMoA/11344_1_6.png?1551183438000",
-      "favorites": 140948,
+      "favorites": 140978,
       "category": "人気作"
     },
     {
@@ -819,7 +792,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26917",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/69/17/HTsgUA/26917_1_2.png?1707373865165",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/69/17/HTsgUA/26917_1_6.png?1707373865165",
-      "favorites": 56245,
+      "favorites": 56246,
       "category": "人気作"
     },
     {
@@ -828,7 +801,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22089",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/20/89/24R0Uw/22089_1_2.png?1551351012000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/20/89/24R0Uw/22089_1_6.png?1551351012000",
-      "favorites": 135933,
+      "favorites": 135937,
       "category": "人気作"
     },
     {
@@ -837,7 +810,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22834",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/28/34/AogN_Q/22834_1_2.png?1560306633000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/28/34/AogN_Q/22834_1_6.png?1560306633000",
-      "favorites": 177626,
+      "favorites": 177634,
       "category": "人気作"
     },
     {
@@ -846,7 +819,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20385",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/03/85/oezlBw/20385_1_2.png?1551268947000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/03/85/oezlBw/20385_1_6.png?1551268947000",
-      "favorites": 110621,
+      "favorites": 110630,
       "category": "人気作"
     },
     {
@@ -855,7 +828,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23066",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/30/66/JtxJ8g/23066_1_2.png?1570762807000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/30/66/JtxJ8g/23066_1_6.png?1570762807000",
-      "favorites": 90803,
+      "favorites": 90790,
       "category": "人気作"
     },
     {
@@ -864,7 +837,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26249",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/62/49/WiMKYg/26249_1_2.png?1678429807963",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/62/49/WiMKYg/26249_1_6.png?1678429807963",
-      "favorites": 107217,
+      "favorites": 107201,
       "category": "人気作"
     },
     {
@@ -873,7 +846,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23171",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/31/71/HvL4yw/23171_1_2.png?1576042207000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/31/71/HvL4yw/23171_1_6.png?1576042207000",
-      "favorites": 196549,
+      "favorites": 196550,
       "category": "人気作"
     },
     {
@@ -882,7 +855,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28013",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/80/13/ibt0zQ/28013_1_2.png?1748847908415",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/80/13/ibt0zQ/28013_1_6.png?1748847908415",
-      "favorites": 105722,
+      "favorites": 105720,
       "category": "人気作"
     },
     {
@@ -891,7 +864,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21644",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/16/44/SUSB1g/21644_1_2.png?1551269735000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/16/44/SUSB1g/21644_1_6.png?1551269735000",
-      "favorites": 141988,
+      "favorites": 141995,
       "category": "人気作"
     },
     {
@@ -900,7 +873,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24464",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/44/64/xFe1KA/24464_1_2.png?1607911252000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/44/64/xFe1KA/24464_1_6.png?1607911252000",
-      "favorites": 187398,
+      "favorites": 187432,
       "category": "人気作"
     },
     {
@@ -909,7 +882,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22983",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/29/83/_rQs3g/22983_1_2.png?1569315707000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/29/83/_rQs3g/22983_1_6.png?1569315707000",
-      "favorites": 119197,
+      "favorites": 119192,
       "category": "人気作"
     },
     {
@@ -918,7 +891,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27345",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/73/45/irB0ag/27345_1_2.png?1725859505909",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/73/45/irB0ag/27345_1_6.png?1725859505909",
-      "favorites": 96864,
+      "favorites": 96856,
       "category": "人気作"
     },
     {
@@ -927,7 +900,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27740",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/77/40/kcwpFQ/27740_1_2.png?1741571547341",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/77/40/kcwpFQ/27740_1_6.png?1741571547341",
-      "favorites": 101121,
+      "favorites": 101110,
       "category": "人気作"
     },
     {
@@ -936,7 +909,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11422",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/14/22/lpM-Gw/11422_1_2.png?1551181127000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/14/22/lpM-Gw/11422_1_6.png?1551181127000",
-      "favorites": 80792,
+      "favorites": 80797,
       "category": "人気作"
     },
     {
@@ -945,7 +918,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25097",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/50/97/KcqS3Q/25097_1_2.png?1632299410000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/50/97/KcqS3Q/25097_1_6.png?1632299410000",
-      "favorites": 75360,
+      "favorites": 75371,
       "category": "人気作"
     },
     {
@@ -954,7 +927,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26710",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/67/10/qNe-4g/26710_1_2.png?1712305804587",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/67/10/qNe-4g/26710_1_6.png?1712305804587",
-      "favorites": 112624,
+      "favorites": 112617,
       "category": "人気作"
     },
     {
@@ -963,7 +936,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23714",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/37/14/ildkZA/23714_1_2.png?1583305207000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/37/14/ildkZA/23714_1_6.png?1583305207000",
-      "favorites": 99463,
+      "favorites": 99443,
       "category": "人気作"
     },
     {
@@ -972,7 +945,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25678",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/78/8FoGxQ/25678_1_2.png?1654833606640",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/78/8FoGxQ/25678_1_6.png?1654833606640",
-      "favorites": 102372,
+      "favorites": 102342,
       "category": "人気作"
     },
     {
@@ -981,7 +954,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28601",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/86/01/xTxi2g/28601_1_2.png?1765780552079",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/86/01/xTxi2g/28601_1_6.png?1765780552079",
-      "favorites": 92115,
+      "favorites": 92086,
       "category": "人気作"
     },
     {
@@ -999,7 +972,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28054",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/80/54/ow-B0w/28054_1_2.png?1749632177356",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/80/54/ow-B0w/28054_1_6.png?1749632177356",
-      "favorites": 140253,
+      "favorites": 140243,
       "category": "人気作"
     },
     {
@@ -1008,7 +981,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26746",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/67/46/WJDCjg/26746_1_2.png?1701844250323",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/67/46/WJDCjg/26746_1_6.png?1701844250323",
-      "favorites": 99512,
+      "favorites": 99501,
       "category": "人気作"
     },
     {
@@ -1017,7 +990,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28101",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/81/01/ra4iiw/28101_1_2.png?1751018108600",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/81/01/ra4iiw/28101_1_6.png?1751018108600",
-      "favorites": 133650,
+      "favorites": 133682,
       "category": "人気作"
     },
     {
@@ -1035,7 +1008,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25616",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/16/Rr-Kfg/25616_1_2.png?1654063407827",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/16/Rr-Kfg/25616_1_6.png?1654063407827",
-      "favorites": 103130,
+      "favorites": 103111,
       "category": "人気作"
     },
     {
@@ -1044,7 +1017,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24910",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/49/10/udYqzA/24910_1_2.png?1625112036000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/49/10/udYqzA/24910_1_6.png?1625112036000",
-      "favorites": 72087,
+      "favorites": 72082,
       "category": "人気作"
     },
     {
@@ -1053,7 +1026,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26744",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/67/44/UwqbYg/26744_1_2.png?1701844230714",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/67/44/UwqbYg/26744_1_6.png?1701844230714",
-      "favorites": 104900,
+      "favorites": 104893,
       "category": "人気作"
     },
     {
@@ -1062,7 +1035,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20140",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/01/40/d1BlTg/20140_1_2.png?1551173476000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/01/40/d1BlTg/20140_1_6.png?1551173476000",
-      "favorites": 143848,
+      "favorites": 143867,
       "category": "人気作"
     },
     {
@@ -1071,7 +1044,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26626",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/66/26/zVnHdQ/26626_1_2.png?1694417432047",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/66/26/zVnHdQ/26626_1_6.png?1694417432047",
-      "favorites": 106748,
+      "favorites": 106734,
       "category": "人気作"
     },
     {
@@ -1080,7 +1053,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28623",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/86/23/5BxKCw/28623_1_2.png?1765961109480",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/86/23/5BxKCw/28623_1_6.png?1765961109480",
-      "favorites": 88418,
+      "favorites": 88381,
       "category": "人気作"
     },
     {
@@ -1089,7 +1062,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27039",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/70/39/gWhKjQ/27039_1_2.png?1711600804582",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/70/39/gWhKjQ/27039_1_6.png?1711600804582",
-      "favorites": 129116,
+      "favorites": 129098,
       "category": "人気作"
     },
     {
@@ -1098,7 +1071,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25961",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/59/61/qW2jvw/25961_1_2.png?1671165007829",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/59/61/qW2jvw/25961_1_6.png?1671165007829",
-      "favorites": 140522,
+      "favorites": 140507,
       "category": "人気作"
     },
     {
@@ -1107,7 +1080,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10811",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/08/11/_kvrrA/10811_1_2.png?1551176848000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/08/11/_kvrrA/10811_1_6.png?1551176848000",
-      "favorites": 133225,
+      "favorites": 133272,
       "category": "人気作"
     },
     {
@@ -1116,7 +1089,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20242",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/02/42/Oh9wAA/20242_1_2.png?1551179676000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/02/42/Oh9wAA/20242_1_6.png?1551179676000",
-      "favorites": 125312,
+      "favorites": 125325,
       "category": "人気作"
     },
     {
@@ -1125,7 +1098,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21972",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/19/72/AipAmA/21972_1_2.png?1551349993000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/19/72/AipAmA/21972_1_6.png?1551349993000",
-      "favorites": 105276,
+      "favorites": 105269,
       "category": "人気作"
     },
     {
@@ -1134,7 +1107,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25773",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/57/73/-jJrfQ/25773_1_2.png?1662435039754",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/57/73/-jJrfQ/25773_1_6.png?1662435039754",
-      "favorites": 118490,
+      "favorites": 118479,
       "category": "人気作"
     },
     {
@@ -1143,7 +1116,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26601",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/66/01/x6_ZTA/26601_1_2.png?1703579470178",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/66/01/x6_ZTA/26601_1_6.png?1703579470178",
-      "favorites": 136692,
+      "favorites": 136721,
       "category": "人気作"
     },
     {
@@ -1152,7 +1125,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22543",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/25/43/XnEe_Q/22543_1_2.png?1551346708000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/25/43/XnEe_Q/22543_1_6.png?1551346708000",
-      "favorites": 163638,
+      "favorites": 163635,
       "category": "人気作"
     },
     {
@@ -1161,7 +1134,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23182",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/31/82/T0gPTg/23182_1_2.png?1600419608000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/31/82/T0gPTg/23182_1_6.png?1600419608000",
-      "favorites": 140700,
+      "favorites": 140719,
       "category": "人気作"
     },
     {
@@ -1170,7 +1143,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22016",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/20/16/nZoKzw/22016_1_2.png?1551348360000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/20/16/nZoKzw/22016_1_6.png?1551348360000",
-      "favorites": 57534,
+      "favorites": 57535,
       "category": "人気作"
     },
     {
@@ -1179,7 +1152,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28588",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/85/88/CToLLA/28588_1_2.png?1767889808587",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/85/88/CToLLA/28588_1_6.png?1767889808587",
-      "favorites": 121522,
+      "favorites": 121539,
       "category": "人気作"
     },
     {
@@ -1188,7 +1161,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26964",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/69/64/JnyWaw/26964_1_2.png?1709082008998",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/69/64/JnyWaw/26964_1_6.png?1709082008998",
-      "favorites": 103308,
+      "favorites": 103291,
       "category": "人気作"
     },
     {
@@ -1197,7 +1170,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22982",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/29/82/lDBugw/22982_1_2.png?1585533680000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/29/82/lDBugw/22982_1_6.png?1585533680000",
-      "favorites": 169476,
+      "favorites": 169489,
       "category": "人気作"
     },
     {
@@ -1206,7 +1179,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27315",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/73/15/2dajPA/27315_1_2.png?1726214108257",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/73/15/2dajPA/27315_1_6.png?1726214108257",
-      "favorites": 95318,
+      "favorites": 95295,
       "category": "人気作"
     },
     {
@@ -1215,7 +1188,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26463",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/64/63/RI-zYQ/26463_1_2.png?1686286807496",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/64/63/RI-zYQ/26463_1_6.png?1686286807496",
-      "favorites": 97183,
+      "favorites": 97168,
       "category": "人気作"
     },
     {
@@ -1224,7 +1197,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25184",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/51/84/3PpHfg/25184_1_2.png?1638869407000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/51/84/3PpHfg/25184_1_6.png?1638869407000",
-      "favorites": 84225,
+      "favorites": 84221,
       "category": "人気作"
     },
     {
@@ -1233,7 +1206,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25442",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/54/42/-l8H_w/25442_1_2.png?1648535455089",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/54/42/-l8H_w/25442_1_6.png?1648535455089",
-      "favorites": 121601,
+      "favorites": 121603,
       "category": "人気作"
     },
     {
@@ -1242,7 +1215,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25657",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/57/HxZRhA/25657_1_2.png?1672128006416",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/57/HxZRhA/25657_1_6.png?1672128006416",
-      "favorites": 143789,
+      "favorites": 143774,
       "category": "人気作"
     },
     {
@@ -1251,7 +1224,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26332",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/63/32/cKPZrA/26332_1_2.png?1680231607524",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/63/32/cKPZrA/26332_1_6.png?1680231607524",
-      "favorites": 90296,
+      "favorites": 90282,
       "category": "人気作"
     },
     {
@@ -1260,7 +1233,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28707",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/87/07/JhCMMw/28707_1_2.png?1772436466350",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/87/07/JhCMMw/28707_1_6.png?1772436466350",
-      "favorites": 58420,
+      "favorites": 58400,
       "category": "人気作"
     },
     {
@@ -1269,16 +1242,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20296",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/02/96/Ly25CA/20296_1_2.png?1551265718000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/02/96/Ly25CA/20296_1_6.png?1551265718000",
-      "favorites": 75318,
-      "category": "人気作"
-    },
-    {
-      "id": "24911",
-      "title": "幼女戦記　閑話『砂漠のパスタ大作戦』",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24911",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/49/11/K0xdHw/24911_1_2.png?1626741124000",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/49/11/K0xdHw/24911_1_6.png?1626741124000",
-      "favorites": 47739,
+      "favorites": 75333,
       "category": "人気作"
     },
     {
@@ -1287,16 +1251,16 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27198",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/71/98/7Qgw_A/27198_1_2.png?1717985730976",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/71/98/7Qgw_A/27198_1_6.png?1717985730976",
-      "favorites": 146086,
+      "favorites": 146100,
       "category": "人気作"
     },
     {
-      "id": "26036",
-      "title": "英雄王、武を極めるため転生す ～そして、世界最強の見習い騎士♀～",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26036",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/60/36/UjWJnQ/26036_1_2.png?1677043807691",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/60/36/UjWJnQ/26036_1_6.png?1677043807691",
-      "favorites": 109416,
+      "id": "24911",
+      "title": "幼女戦記　閑話『砂漠のパスタ大作戦』",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24911",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/49/11/K0xdHw/24911_1_2.png?1626741124000",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/49/11/K0xdHw/24911_1_6.png?1626741124000",
+      "favorites": 47737,
       "category": "人気作"
     },
     {
@@ -1305,7 +1269,16 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26969",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/69/69/gLFlKA/26969_1_2.png?1711511404605",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/69/69/gLFlKA/26969_1_6.png?1711511404605",
-      "favorites": 80622,
+      "favorites": 80641,
+      "category": "人気作"
+    },
+    {
+      "id": "26036",
+      "title": "英雄王、武を極めるため転生す ～そして、世界最強の見習い騎士♀～",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26036",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/60/36/UjWJnQ/26036_1_2.png?1677043807691",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/60/36/UjWJnQ/26036_1_6.png?1677043807691",
+      "favorites": 109393,
       "category": "人気作"
     },
     {
@@ -1314,7 +1287,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27545",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/75/45/NxBVSQ/27545_1_2.png?1731924310228",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/75/45/NxBVSQ/27545_1_6.png?1731924310228",
-      "favorites": 79141,
+      "favorites": 79121,
       "category": "人気作"
     },
     {
@@ -1323,7 +1296,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25101",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/51/01/kyN0QQ/25101_1_2.png?1633077046000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/51/01/kyN0QQ/25101_1_6.png?1633077046000",
-      "favorites": 127933,
+      "favorites": 127936,
       "category": "人気作"
     },
     {
@@ -1332,16 +1305,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25175",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/51/75/Dv33Eg/25175_1_2.png?1638869436000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/51/75/Dv33Eg/25175_1_6.png?1638869436000",
-      "favorites": 108049,
-      "category": "人気作"
-    },
-    {
-      "id": "25320",
-      "title": "史上最強の大魔王、村人Aに転生する",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25320",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/53/20/K8Jp6g/25320_1_2.png?1646031606928",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/53/20/K8Jp6g/25320_1_6.png?1646031606928",
-      "favorites": 116717,
+      "favorites": 108040,
       "category": "人気作"
     },
     {
@@ -1350,7 +1314,16 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23560",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/35/60/ua0TyQ/23560_1_2.png?1582160504000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/35/60/ua0TyQ/23560_1_6.png?1582160504000",
-      "favorites": 48101,
+      "favorites": 48095,
+      "category": "人気作"
+    },
+    {
+      "id": "25320",
+      "title": "史上最強の大魔王、村人Aに転生する",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25320",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/53/20/K8Jp6g/25320_1_2.png?1646031606928",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/53/20/K8Jp6g/25320_1_6.png?1646031606928",
+      "favorites": 116691,
       "category": "人気作"
     },
     {
@@ -1359,16 +1332,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21928",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/19/28/YDBnlQ/21928_1_2.png?1552444916000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/19/28/YDBnlQ/21928_1_6.png?1552444916000",
-      "favorites": 186102,
-      "category": "人気作"
-    },
-    {
-      "id": "21657",
-      "title": "異世界はスマートフォンとともに。",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21657",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/16/57/dT_nyQ/21657_1_2.png?1551267050000",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/16/57/dT_nyQ/21657_1_6.png?1551267050000",
-      "favorites": 95369,
+      "favorites": 186118,
       "category": "人気作"
     },
     {
@@ -1377,7 +1341,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22851",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/28/51/ZWijZw/22851_1_2.png?1562043600000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/28/51/ZWijZw/22851_1_6.png?1562043600000",
-      "favorites": 182444,
+      "favorites": 182437,
       "category": "人気作"
     },
     {
@@ -1386,7 +1350,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26065",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/60/65/HaTLQA/26065_1_2.png?1670918406513",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/60/65/HaTLQA/26065_1_6.png?1670918406513",
-      "favorites": 68424,
+      "favorites": 68405,
       "category": "人気作"
     },
     {
@@ -1395,7 +1359,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28801",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/88/01/67bYLQ/28801_1_2.png?1787040609208",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/88/01/67bYLQ/28801_1_6.png?1787040609208",
-      "favorites": 129276,
+      "favorites": 129209,
       "category": "人気作"
     },
     {
@@ -1404,7 +1368,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27228",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/72/28/gvotXQ/27228_1_2.png?1718694605734",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/72/28/gvotXQ/27228_1_6.png?1718694605734",
-      "favorites": 128854,
+      "favorites": 128835,
       "category": "人気作"
     },
     {
@@ -1413,7 +1377,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25778",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/57/78/Si5vhw/25778_1_2.png?1673330528383",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/57/78/Si5vhw/25778_1_6.png?1673330528383",
-      "favorites": 158496,
+      "favorites": 158488,
       "category": "人気作"
     },
     {
@@ -1422,7 +1386,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24462",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/44/62/yqkx4g/24462_1_2.png?1607911271000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/44/62/yqkx4g/24462_1_6.png?1607911271000",
-      "favorites": 112181,
+      "favorites": 112178,
       "category": "人気作"
     },
     {
@@ -1431,7 +1395,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28245",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/82/45/PEfJGg/28245_1_2.png?1762349408349",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/82/45/PEfJGg/28245_1_6.png?1762349408349",
-      "favorites": 80549,
+      "favorites": 80521,
       "category": "人気作"
     },
     {
@@ -1440,7 +1404,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25174",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/51/74/vNYTQQ/25174_1_2.png?1638869460000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/51/74/vNYTQQ/25174_1_6.png?1638869460000",
-      "favorites": 110932,
+      "favorites": 110920,
       "category": "人気作"
     },
     {
@@ -1449,7 +1413,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24536",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/45/36/hoC8sw/24536_1_2.png?1625124606000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/45/36/hoC8sw/24536_1_6.png?1625124606000",
-      "favorites": 178113,
+      "favorites": 178106,
       "category": "人気作"
     },
     {
@@ -1458,7 +1422,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10838",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/08/38/7VMg7A/10838_1_2.png?1551181755000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/08/38/7VMg7A/10838_1_6.png?1551181755000",
-      "favorites": 263382,
+      "favorites": 263446,
       "category": "人気作"
     },
     {
@@ -1467,7 +1431,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25680",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/80/le7wAw/25680_1_2.png?1655107271941",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/80/le7wAw/25680_1_6.png?1655107271941",
-      "favorites": 155997,
+      "favorites": 155985,
       "category": "人気作"
     },
     {
@@ -1476,7 +1440,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28253",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/82/53/Terc6Q/28253_1_2.png?1756968679896",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/82/53/Terc6Q/28253_1_6.png?1756968679896",
-      "favorites": 102130,
+      "favorites": 102096,
       "category": "人気作"
     },
     {
@@ -1485,7 +1449,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28626",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/86/26/wm1nEw/28626_1_2.png?1766638507991",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/86/26/wm1nEw/28626_1_6.png?1766638507991",
-      "favorites": 84878,
+      "favorites": 84846,
       "category": "人気作"
     },
     {
@@ -1494,7 +1458,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24591",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/45/91/N2rzuQ/24591_1_2.png?1776128578023",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/45/91/N2rzuQ/24591_1_6.png?1776128578023",
-      "favorites": 120366,
+      "favorites": 120361,
       "category": "人気作"
     },
     {
@@ -1503,7 +1467,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24571",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/45/71/84k3TA/24571_1_2.png?1615964628000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/45/71/84k3TA/24571_1_6.png?1615964628000",
-      "favorites": 127125,
+      "favorites": 127111,
       "category": "人気作"
     },
     {
@@ -1512,7 +1476,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27003",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/70/03/3NPSvg/27003_1_2.png?1710133261503",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/70/03/3NPSvg/27003_1_6.png?1710133261503",
-      "favorites": 110911,
+      "favorites": 110898,
       "category": "人気作"
     },
     {
@@ -1521,7 +1485,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22967",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/29/67/OpiHKg/22967_1_2.png?1564642932000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/29/67/OpiHKg/22967_1_6.png?1564642932000",
-      "favorites": 151277,
+      "favorites": 151287,
       "category": "人気作"
     },
     {
@@ -1530,7 +1494,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29039",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/90/39/f2Zm-Q/29039_1_2.png?1780645551610",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/90/39/f2Zm-Q/29039_1_6.png?1780645551610",
-      "favorites": 92864,
+      "favorites": 92799,
       "category": "人気作"
     },
     {
@@ -1539,7 +1503,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26045",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/60/45/P3bGow/26045_1_2.png?1670566365799",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/60/45/P3bGow/26045_1_6.png?1670566365799",
-      "favorites": 146599,
+      "favorites": 146592,
       "category": "人気作"
     },
     {
@@ -1548,7 +1512,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25965",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/59/65/2lGyQw/25965_1_2.png?1669712406744",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/59/65/2lGyQw/25965_1_6.png?1669712406744",
-      "favorites": 98865,
+      "favorites": 98856,
       "category": "人気作"
     },
     {
@@ -1557,7 +1521,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22429",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/24/29/6hOTvg/22429_1_2.png?1551349466000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/24/29/6hOTvg/22429_1_6.png?1551349466000",
-      "favorites": 131304,
+      "favorites": 131296,
       "category": "人気作"
     },
     {
@@ -1566,7 +1530,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25892",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/58/92/lmO93Q/25892_1_2.png?1666674034526",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/58/92/lmO93Q/25892_1_6.png?1666674034526",
-      "favorites": 193549,
+      "favorites": 193565,
       "category": "人気作"
     },
     {
@@ -1575,7 +1539,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25658",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/56/58/yw_fFg/25658_1_2.png?1654821388042",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/56/58/yw_fFg/25658_1_6.png?1654821388042",
-      "favorites": 107580,
+      "favorites": 107568,
       "category": "人気作"
     },
     {
@@ -1584,7 +1548,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24504",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/45/04/xBTQ0w/24504_1_2.png?1615518076000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/45/04/xBTQ0w/24504_1_6.png?1615518076000",
-      "favorites": 117087,
+      "favorites": 117081,
       "category": "人気作"
     },
     {
@@ -1593,7 +1557,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26312",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/63/12/DcOl-w/26312_1_2.png?1735089173067",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/63/12/DcOl-w/26312_1_6.png?1735089173067",
-      "favorites": 105333,
+      "favorites": 105330,
       "category": "人気作"
     },
     {
@@ -1602,7 +1566,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10234",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/02/34/vYubMQ/10234_1_2.png?1797498008773",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/02/34/vYubMQ/10234_1_6.png?1797498008773",
-      "favorites": 169863,
+      "favorites": 169869,
       "category": "人気作"
     },
     {
@@ -1611,7 +1575,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28010",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/80/10/YoQDmg/28010_1_2.png?1748510147101",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/80/10/YoQDmg/28010_1_6.png?1748510147101",
-      "favorites": 84317,
+      "favorites": 84307,
       "category": "人気作"
     },
     {
@@ -1620,7 +1584,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24410",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/44/10/2fPzoQ/24410_1_2.png?1605603669000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/44/10/2fPzoQ/24410_1_6.png?1605603669000",
-      "favorites": 127265,
+      "favorites": 127260,
       "category": "人気作"
     },
     {
@@ -1629,7 +1593,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10693",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/06/93/m--3Ig/10693_1_2.png?1551421630000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/06/93/m--3Ig/10693_1_6.png?1551421630000",
-      "favorites": 224212,
+      "favorites": 224257,
       "category": "人気作"
     },
     {
@@ -1638,7 +1602,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24273",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/73/AeDngQ/24273_1_2.png?1599544808000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/73/AeDngQ/24273_1_6.png?1599544808000",
-      "favorites": 192777,
+      "favorites": 192786,
       "category": "人気作"
     },
     {
@@ -1647,7 +1611,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25172",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/51/72/gPBlqg/25172_1_2.png?1638433806000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/51/72/gPBlqg/25172_1_6.png?1638433806000",
-      "favorites": 99804,
+      "favorites": 99784,
       "category": "人気作"
     },
     {
@@ -1656,7 +1620,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22968",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/29/68/e_SGgQ/22968_1_2.png?1564643006000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/29/68/e_SGgQ/22968_1_6.png?1564643006000",
-      "favorites": 107329,
+      "favorites": 107334,
       "category": "人気作"
     },
     {
@@ -1665,7 +1629,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22882",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/28/82/XyCQrw/22882_1_2.png?1562043600000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/28/82/XyCQrw/22882_1_6.png?1562043600000",
-      "favorites": 87444,
+      "favorites": 87432,
       "category": "人気作"
     },
     {
@@ -1674,7 +1638,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24425",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/44/25/8xaDZA/24425_1_2.png?1607396917000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/44/25/8xaDZA/24425_1_6.png?1607396917000",
-      "favorites": 109203,
+      "favorites": 109196,
       "category": "人気作"
     },
     {
@@ -1683,7 +1647,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26298",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/62/98/fcrAog/26298_1_2.png?1678942806988",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/62/98/fcrAog/26298_1_6.png?1678942806988",
-      "favorites": 150806,
+      "favorites": 150812,
       "category": "人気作"
     },
     {
@@ -1701,7 +1665,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23980",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/39/80/mlcj2Q/23980_1_2.png?1589765408000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/39/80/mlcj2Q/23980_1_6.png?1589765408000",
-      "favorites": 82280,
+      "favorites": 82270,
       "category": "人気作"
     },
     {
@@ -1710,16 +1674,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=23919",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/39/19/E6tLGw/23919_1_2.png?1589781608000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/39/19/E6tLGw/23919_1_6.png?1589781608000",
-      "favorites": 47444,
-      "category": "人気作"
-    },
-    {
-      "id": "26057",
-      "title": "転生王女と天才令嬢の魔法革命",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26057",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/60/57/G0rfWA/26057_1_2.png?1671003318398",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/60/57/G0rfWA/26057_1_6.png?1671003318398",
-      "favorites": 124516,
+      "favorites": 47442,
       "category": "人気作"
     },
     {
@@ -1728,7 +1683,16 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26737",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/67/37/WaVtaA/26737_1_2.png?1701747271757",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/67/37/WaVtaA/26737_1_6.png?1701747271757",
-      "favorites": 93486,
+      "favorites": 93491,
+      "category": "人気作"
+    },
+    {
+      "id": "26057",
+      "title": "転生王女と天才令嬢の魔法革命",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26057",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/60/57/G0rfWA/26057_1_2.png?1671003318398",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/60/57/G0rfWA/26057_1_6.png?1671003318398",
+      "favorites": 124506,
       "category": "人気作"
     },
     {
@@ -1737,7 +1701,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10796",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/07/96/SkYovQ/10796_1_2.png?1551182373000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/07/96/SkYovQ/10796_1_6.png?1551182373000",
-      "favorites": 116420,
+      "favorites": 116410,
       "category": "人気作"
     },
     {
@@ -1746,16 +1710,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28032",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/80/32/AkYgWQ/28032_1_2.png?1752742808969",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/80/32/AkYgWQ/28032_1_6.png?1752742808969",
-      "favorites": 106312,
-      "category": "人気作"
-    },
-    {
-      "id": "27625",
-      "title": "新米オッサン冒険者、最強パーティに死ぬほど鍛えられて無敵になる。",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27625",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/76/25/xtVV9g/27625_1_2.png?1735254518504",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/76/25/xtVV9g/27625_1_6.png?1735254518504",
-      "favorites": 54801,
+      "favorites": 106302,
       "category": "人気作"
     },
     {
@@ -1764,7 +1719,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29098",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/90/98/97SQTw/29098_1_2.png?1781679609299",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/90/98/97SQTw/29098_1_6.png?1781679609299",
-      "favorites": 81368,
+      "favorites": 81313,
       "category": "人気作"
     },
     {
@@ -1773,16 +1728,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=11425",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/14/25/nvDosw/11425_1_2.png?1551178937000",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/14/25/nvDosw/11425_1_6.png?1551178937000",
-      "favorites": 82811,
-      "category": "人気作"
-    },
-    {
-      "id": "10001",
-      "title": "とある魔術の禁書目録",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10001",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/00/01/UcUGAQ/10001_1_2.png?1550563207000",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/00/01/UcUGAQ/10001_1_6.png?1550563207000",
-      "favorites": 148606,
+      "favorites": 82810,
       "category": "人気作"
     },
     {
@@ -1791,7 +1737,16 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26631",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/66/31/uVZXiA/26631_1_2.png?1694392253790",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/66/31/uVZXiA/26631_1_6.png?1694392253790",
-      "favorites": 71980,
+      "favorites": 71973,
+      "category": "人気作"
+    },
+    {
+      "id": "10001",
+      "title": "とある魔術の禁書目録",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=10001",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/1/00/01/UcUGAQ/10001_1_2.png?1550563207000",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/1/00/01/UcUGAQ/10001_1_6.png?1550563207000",
+      "favorites": 148613,
       "category": "人気作"
     },
     {
@@ -1800,26 +1755,53 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26747",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/67/47/chM96w/26747_1_2.png?1702440291169",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/67/47/chM96w/26747_1_6.png?1702440291169",
-      "favorites": 152965,
+      "favorites": 152974,
       "category": "人気作"
     },
     {
-      "id": "29257",
-      "title": "転生ゴブリンだけど質問ある？",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29257",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/57/v-o7vA/29257_1_2.png?1788845108387",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/57/v-o7vA/29257_1_6.png?1788845108387",
-      "favorites": 54576,
-      "category": "注目作"
+      "id": "20029",
+      "title": "コードギアス 反逆のルルーシュ",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=20029",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/00/29/kKix9g/20029_1_2.png?1551174325000",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/00/29/kKix9g/20029_1_6.png?1551174325000",
+      "favorites": 200900,
+      "category": "人気作"
     },
     {
-      "id": "29295",
-      "title": "佐々木とピーちゃんSeason2",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29295",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/95/wFMNiA/29295_1_2.png?1789728007866",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/95/wFMNiA/29295_1_6.png?1789728007866",
-      "favorites": 44907,
-      "category": "注目作"
+      "id": "21676",
+      "title": "甲鉄城のカバネリ",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21676",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/16/76/Qamniw/21676_1_2.png?1682649944211",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/16/76/Qamniw/21676_1_6.png?1682649944211",
+      "favorites": 130914,
+      "category": "人気作"
+    },
+    {
+      "id": "22772",
+      "title": "ゴールデンカムイ",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=22772",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/27/72/hv11XQ/22772_1_2.png?1557721885000",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/27/72/hv11XQ/22772_1_6.png?1557721885000",
+      "favorites": 113542,
+      "category": "人気作"
+    },
+    {
+      "id": "26303",
+      "title": "かぐや様は告らせたい-ファーストキッスは終わらない-",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26303",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/63/03/G8aGCg/26303_1_2.png?1680168608186",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/63/03/G8aGCg/26303_1_6.png?1680168608186",
+      "favorites": 85701,
+      "category": "人気作"
+    },
+    {
+      "id": "24264",
+      "title": "ゴブリンスレイヤー -GOBLIN'S CROWN-",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24264",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/64/wLUkBA/24264_1_2.png?1599195631000",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/64/wLUkBA/24264_1_6.png?1599195631000",
+      "favorites": 47833,
+      "category": "人気作"
     },
     {
       "id": "29107",
@@ -1827,7 +1809,16 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29107",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/91/07/Xo3PPg/29107_1_2.png?1790316008338",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/91/07/Xo3PPg/29107_1_6.png?1790316008338",
-      "favorites": 101681,
+      "favorites": 101294,
+      "category": "注目作"
+    },
+    {
+      "id": "29257",
+      "title": "転生ゴブリンだけど質問ある？",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29257",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/57/v-o7vA/29257_1_2.png?1788845108387",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/57/v-o7vA/29257_1_6.png?1788845108387",
+      "favorites": 54189,
       "category": "注目作"
     },
     {
@@ -1836,16 +1827,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29258",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/58/RX0wSw/29258_1_2.png?1788849608605",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/58/RX0wSw/29258_1_6.png?1788849608605",
-      "favorites": 65216,
-      "category": "注目作"
-    },
-    {
-      "id": "29268",
-      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29268",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/68/4tJ3hA/29268_1_2.png?1789536908995",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/68/4tJ3hA/29268_1_6.png?1789536908995",
-      "favorites": 72548,
+      "favorites": 64940,
       "category": "注目作"
     },
     {
@@ -1854,25 +1836,34 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26610",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/66/10/nlUB1g/26610_1_2.png?1790736909161",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/66/10/nlUB1g/26610_1_6.png?1790736909161",
-      "favorites": 384885,
+      "favorites": 384830,
       "category": "注目作"
     },
     {
-      "id": "29256",
-      "title": "転生した大聖女は、聖女であることをひた隠す",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29256",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/56/iCveRg/29256_1_2.png?1788845313411",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/56/iCveRg/29256_1_6.png?1788845313411",
-      "favorites": 83943,
+      "id": "29421",
+      "title": "魔術を極めて旅に出た転生エルフ、持て余した寿命で生ける伝説となる",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29421",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/94/21/RkF_fQ/29421_1_2.png?1796885808915",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/94/21/RkF_fQ/29421_1_6.png?1796885808915",
+      "favorites": 33595,
       "category": "注目作"
     },
     {
-      "id": "29263",
-      "title": "PSYREN -サイレン-",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29263",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/63/enIyJQ/29263_1_2.png?1789622242042",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/63/enIyJQ/29263_1_6.png?1789622242042",
-      "favorites": 33890,
+      "id": "29295",
+      "title": "佐々木とピーちゃんSeason2",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29295",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/95/wFMNiA/29295_1_2.png?1789728007866",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/95/wFMNiA/29295_1_6.png?1789728007866",
+      "favorites": 44708,
+      "category": "注目作"
+    },
+    {
+      "id": "29268",
+      "title": "目覚めたら最強装備と宇宙船持ちだったので、一戸建て目指して傭兵として自由に生きたい",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29268",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/68/4tJ3hA/29268_1_2.png?1789536908995",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/68/4tJ3hA/29268_1_6.png?1789536908995",
+      "favorites": 72207,
       "category": "注目作"
     },
     {
@@ -1881,7 +1872,16 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29255",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/55/PxgX2A/29255_1_2.png?1789718707765",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/55/PxgX2A/29255_1_6.png?1789718707765",
-      "favorites": 125898,
+      "favorites": 126076,
+      "category": "注目作"
+    },
+    {
+      "id": "29256",
+      "title": "転生した大聖女は、聖女であることをひた隠す",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29256",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/56/iCveRg/29256_1_2.png?1788845313411",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/56/iCveRg/29256_1_6.png?1788845313411",
+      "favorites": 83640,
       "category": "注目作"
     },
     {
@@ -1890,295 +1890,7 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29301",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/01/P_iWuA/29301_1_2.png?1789720584739",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/01/P_iWuA/29301_1_6.png?1789720584739",
-      "favorites": 103896,
-      "category": "注目作"
-    },
-    {
-      "id": "29208",
-      "title": "アオのハコ Season2",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29208",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/08/fWwIhA/29208_1_2.png?1789092008225",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/08/fWwIhA/29208_1_6.png?1789092008225",
-      "favorites": 42545,
-      "category": "注目作"
-    },
-    {
-      "id": "29300",
-      "title": "世界最強の魔女、始めました",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29300",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/00/LwIlEg/29300_1_2.png?1790316308806",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/00/LwIlEg/29300_1_6.png?1790316308806",
-      "favorites": 75308,
-      "category": "注目作"
-    },
-    {
-      "id": "29270",
-      "title": "とある暗部の少女共棲",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29270",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/70/8BeO6Q/29270_1_2.png?1789114886165",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/70/8BeO6Q/29270_1_6.png?1789114886165",
-      "favorites": 74285,
-      "category": "注目作"
-    },
-    {
-      "id": "28844",
-      "title": "氷の城壁",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28844",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/88/44/avsoaA/28844_1_2.png?1790296808774",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/88/44/avsoaA/28844_1_6.png?1790296808774",
-      "favorites": 99506,
-      "category": "注目作"
-    },
-    {
-      "id": "29261",
-      "title": "貸した魔力は【リボ払い】で強制徴収",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29261",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/61/K9oR1Q/29261_1_2.png?1790312108918",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/61/K9oR1Q/29261_1_6.png?1790312108918",
-      "favorites": 84282,
-      "category": "注目作"
-    },
-    {
-      "id": "29267",
-      "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29267",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/67/27hkmQ/29267_1_2.png?1789463108988",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/67/27hkmQ/29267_1_6.png?1789463108988",
-      "favorites": 79163,
-      "category": "注目作"
-    },
-    {
-      "id": "29302",
-      "title": "ホタルの嫁入り",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29302",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/02/fQ73nA/29302_1_2.png?1790572508442",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/02/fQ73nA/29302_1_6.png?1790572508442",
-      "favorites": 66588,
-      "category": "注目作"
-    },
-    {
-      "id": "29254",
-      "title": "冰剣の魔術師が世界を統べるⅡ",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29254",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/54/M0ssdA/29254_1_2.png?1788845186873",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/54/M0ssdA/29254_1_6.png?1788845186873",
-      "favorites": 57587,
-      "category": "注目作"
-    },
-    {
-      "id": "29446",
-      "title": "TVアニメ『スピリットサークル』",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29446",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/94/46/KKPYRg/29446_1_2.png?1796616309119",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/94/46/KKPYRg/29446_1_6.png?1796616309119",
-      "favorites": 8271,
-      "category": "注目作"
-    },
-    {
-      "id": "29279",
-      "title": "帰還者の魔法は特別です 第2期",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29279",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/79/w5OklA/29279_1_2.png?1789622190371",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/79/w5OklA/29279_1_6.png?1789622190371",
-      "favorites": 55832,
-      "category": "注目作"
-    },
-    {
-      "id": "29275",
-      "title": "「ブラッククローバー」2nd Season",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29275",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/75/oH6X2Q/29275_1_2.png?1790314809138",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/75/oH6X2Q/29275_1_6.png?1790314809138",
-      "favorites": 42435,
-      "category": "注目作"
-    },
-    {
-      "id": "29227",
-      "title": "転生貴族、鑑定スキルで成り上がる 第3期",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29227",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/27/yTeU4A/29227_1_2.png?1789097708865",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/27/yTeU4A/29227_1_6.png?1789097708865",
-      "favorites": 86843,
-      "category": "注目作"
-    },
-    {
-      "id": "29233",
-      "title": "テムパル～アイテムの力～",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29233",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/33/F_tv8Q/29233_1_2.png?1790645708451",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/33/F_tv8Q/29233_1_6.png?1790645708451",
-      "favorites": 48895,
-      "category": "注目作"
-    },
-    {
-      "id": "29226",
-      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29226",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/26/IrpseA/29226_1_2.png?1788404408511",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/26/IrpseA/29226_1_6.png?1788404408511",
-      "favorites": 52022,
-      "category": "注目作"
-    },
-    {
-      "id": "29265",
-      "title": "アオアシ Season2",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29265",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/65/HaXyoQ/29265_1_2.png?1789369875317",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/65/HaXyoQ/29265_1_6.png?1789369875317",
-      "favorites": 27451,
-      "category": "注目作"
-    },
-    {
-      "id": "28793",
-      "title": "ダイヤのA actⅡ -Second Season-",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28793",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/87/93/fGsqFw/28793_1_2.png?1773032708694",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/87/93/fGsqFw/28793_1_6.png?1773032708694",
-      "favorites": 30597,
-      "category": "注目作"
-    },
-    {
-      "id": "29276",
-      "title": "マジカル★エクスプローラー",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29276",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/76/U6KekQ/29276_1_2.png?1789527908919",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/76/U6KekQ/29276_1_6.png?1789527908919",
-      "favorites": 50360,
-      "category": "注目作"
-    },
-    {
-      "id": "28457",
-      "title": "名探偵プリキュア！",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28457",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/84/57/K9AgsQ/28457_1_2.png?1768279808454",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/84/57/K9AgsQ/28457_1_6.png?1768279808454",
-      "favorites": 34264,
-      "category": "注目作"
-    },
-    {
-      "id": "29283",
-      "title": "塩対応の佐藤さんが俺にだけ甘い",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29283",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/83/wzCdNg/29283_1_2.png?1789460107611",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/83/wzCdNg/29283_1_6.png?1789460107611",
-      "favorites": 57278,
-      "category": "注目作"
-    },
-    {
-      "id": "29447",
-      "title": "ザ・ファブル",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/94/47/Ulzx0g/29447_1_2.png?1795657508211",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/94/47/Ulzx0g/29447_1_6.png?1795657508211",
-      "favorites": 14166,
-      "category": "注目作"
-    },
-    {
-      "id": "29269",
-      "title": "#ゾンビさがしてます",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29269",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/69/3qGGEg/29269_1_2.png?1789536974858",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/69/3qGGEg/29269_1_6.png?1789536974858",
-      "favorites": 20657,
-      "category": "注目作"
-    },
-    {
-      "id": "29305",
-      "title": "朱色の仮面",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29305",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/05/TIRtKA/29305_1_2.png?1790662280111",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/05/TIRtKA/29305_1_6.png?1790662280111",
-      "favorites": 27491,
-      "category": "注目作"
-    },
-    {
-      "id": "28826",
-      "title": "夜桜さんちの大作戦 第２期",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28826",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/88/26/o73kMg/28826_1_2.png?1790754908566",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/88/26/o73kMg/28826_1_6.png?1790754908566",
-      "favorites": 43847,
-      "category": "注目作"
-    },
-    {
-      "id": "25853",
-      "title": "ブラッククローバー（第1話～第102話・JSAF2018スペシャルアニメ）",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25853",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/58/53/jTCFrA/25853_1_2.png?1664248664650",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/58/53/jTCFrA/25853_1_6.png?1664248664650",
-      "favorites": 43119,
-      "category": "注目作"
-    },
-    {
-      "id": "21292",
-      "title": "美味しんぼ【デジタルリマスター版】",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21292",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/12/92/FFnzrA/21292_1_2.png?1551270222000",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/12/92/FFnzrA/21292_1_6.png?1551270222000",
-      "favorites": 6147,
-      "category": "注目作"
-    },
-    {
-      "id": "24242",
-      "title": "進撃の巨人 The Final Season",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24242",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/42/T0yi6A/24242_1_2.png?1698649204810",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/42/T0yi6A/24242_1_6.png?1698649204810",
-      "favorites": 170664,
-      "category": "注目作"
-    },
-    {
-      "id": "29296",
-      "title": "パンどろぼう",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29296",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/96/xDM9bw/29296_1_2.png?1789728072032",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/96/xDM9bw/29296_1_6.png?1789728072032",
-      "favorites": 8697,
-      "category": "注目作"
-    },
-    {
-      "id": "29386",
-      "title": "総集編 薬屋のひとりごと",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29386",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/86/OG40Ag/29386_1_2.png?1792744509126",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/86/OG40Ag/29386_1_6.png?1792744509126",
-      "favorites": 19224,
-      "category": "注目作"
-    },
-    {
-      "id": "28352",
-      "title": "千歳くんはラムネ瓶のなか",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28352",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/83/52/T6m8ZA/28352_1_2.png?1791300609148",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/83/52/T6m8ZA/28352_1_6.png?1791300609148",
-      "favorites": 76186,
-      "category": "注目作"
-    },
-    {
-      "id": "28099",
-      "title": "ホテル・インヒューマンズ",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28099",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/80/99/EATsDw/28099_1_2.png?1791168607981",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/80/99/EATsDw/28099_1_6.png?1791168607981",
-      "favorites": 33267,
-      "category": "注目作"
-    },
-    {
-      "id": "29440",
-      "title": "機動戦士ガンダムSEED FREEDOM",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29440",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/94/40/wjA81A/29440_1_2.png?1795053608551",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/94/40/wjA81A/29440_1_6.png?1795053608551",
-      "favorites": 10987,
-      "category": "注目作"
-    },
-    {
-      "id": "29282",
-      "title": "桃源暗鬼 ～日光・華厳の滝編～",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29282",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/82/4CRe_Q/29282_1_2.png?1789461908871",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/82/4CRe_Q/29282_1_6.png?1789461908871",
-      "favorites": 32588,
+      "favorites": 103607,
       "category": "注目作"
     },
     {
@@ -2187,34 +1899,313 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29266",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/66/saWDKw/29266_1_2.png?1789536008933",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/66/saWDKw/29266_1_6.png?1789536008933",
-      "favorites": 52120,
+      "favorites": 51847,
       "category": "注目作"
     },
     {
-      "id": "29078",
-      "title": "おわっタヌキ",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29078",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/90/78/dZAAeg/29078_1_2.png?1787717760752",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/90/78/dZAAeg/29078_1_6.png?1787717760752",
-      "favorites": 8234,
+      "id": "29300",
+      "title": "世界最強の魔女、始めました",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29300",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/00/LwIlEg/29300_1_2.png?1790316308806",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/00/LwIlEg/29300_1_6.png?1790316308806",
+      "favorites": 75014,
       "category": "注目作"
     },
     {
-      "id": "29286",
-      "title": "生徒会にも穴はある！【TV放送版】",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29286",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/86/FlckyQ/29286_1_2.png?1789724409053",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/86/FlckyQ/29286_1_6.png?1789724409053",
-      "favorites": 9554,
+      "id": "29270",
+      "title": "とある暗部の少女共棲",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29270",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/70/8BeO6Q/29270_1_2.png?1789114886165",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/70/8BeO6Q/29270_1_6.png?1789114886165",
+      "favorites": 74359,
       "category": "注目作"
     },
     {
-      "id": "21238",
-      "title": "ワールドトリガー",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21238",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/12/38/XbK6SQ/21238_1_2.png?1551269802000",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/12/38/XbK6SQ/21238_1_6.png?1551269802000",
-      "favorites": 176046,
+      "id": "29261",
+      "title": "貸した魔力は【リボ払い】で強制徴収",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29261",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/61/K9oR1Q/29261_1_2.png?1790312108918",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/61/K9oR1Q/29261_1_6.png?1790312108918",
+      "favorites": 83956,
+      "category": "注目作"
+    },
+    {
+      "id": "29267",
+      "title": "どうも、好きな人に惚れ薬を依頼された魔女です。",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29267",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/67/27hkmQ/29267_1_2.png?1789463108988",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/67/27hkmQ/29267_1_6.png?1789463108988",
+      "favorites": 79116,
+      "category": "注目作"
+    },
+    {
+      "id": "28457",
+      "title": "名探偵プリキュア！",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28457",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/84/57/K9AgsQ/28457_1_2.png?1768279808454",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/84/57/K9AgsQ/28457_1_6.png?1768279808454",
+      "favorites": 34289,
+      "category": "注目作"
+    },
+    {
+      "id": "28844",
+      "title": "氷の城壁",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28844",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/88/44/avsoaA/28844_1_2.png?1790296808774",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/88/44/avsoaA/28844_1_6.png?1790296808774",
+      "favorites": 99509,
+      "category": "注目作"
+    },
+    {
+      "id": "29263",
+      "title": "PSYREN -サイレン-",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29263",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/63/enIyJQ/29263_1_2.png?1789622242042",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/63/enIyJQ/29263_1_6.png?1789622242042",
+      "favorites": 33933,
+      "category": "注目作"
+    },
+    {
+      "id": "29208",
+      "title": "アオのハコ Season2",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29208",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/08/fWwIhA/29208_1_2.png?1789092008225",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/08/fWwIhA/29208_1_6.png?1789092008225",
+      "favorites": 42476,
+      "category": "注目作"
+    },
+    {
+      "id": "29302",
+      "title": "ホタルの嫁入り",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29302",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/02/fQ73nA/29302_1_2.png?1790572508442",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/02/fQ73nA/29302_1_6.png?1790572508442",
+      "favorites": 66614,
+      "category": "注目作"
+    },
+    {
+      "id": "29254",
+      "title": "冰剣の魔術師が世界を統べるⅡ",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29254",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/54/M0ssdA/29254_1_2.png?1788845186873",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/54/M0ssdA/29254_1_6.png?1788845186873",
+      "favorites": 57373,
+      "category": "注目作"
+    },
+    {
+      "id": "29446",
+      "title": "TVアニメ『スピリットサークル』",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29446",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/94/46/KKPYRg/29446_1_2.png?1796616309119",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/94/46/KKPYRg/29446_1_6.png?1796616309119",
+      "favorites": 9094,
+      "category": "注目作"
+    },
+    {
+      "id": "29279",
+      "title": "帰還者の魔法は特別です 第2期",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29279",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/79/w5OklA/29279_1_2.png?1789622190371",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/79/w5OklA/29279_1_6.png?1789622190371",
+      "favorites": 55639,
+      "category": "注目作"
+    },
+    {
+      "id": "29227",
+      "title": "転生貴族、鑑定スキルで成り上がる 第3期",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29227",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/27/yTeU4A/29227_1_2.png?1789097708865",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/27/yTeU4A/29227_1_6.png?1789097708865",
+      "favorites": 86626,
+      "category": "注目作"
+    },
+    {
+      "id": "29275",
+      "title": "「ブラッククローバー」2nd Season",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29275",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/75/oH6X2Q/29275_1_2.png?1790314809138",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/75/oH6X2Q/29275_1_6.png?1790314809138",
+      "favorites": 42107,
+      "category": "注目作"
+    },
+    {
+      "id": "28118",
+      "title": "パペットスンスン",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28118",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/81/18/riWgzw/28118_1_2.png?1751008809042",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/81/18/riWgzw/28118_1_6.png?1751008809042",
+      "favorites": 16145,
+      "category": "注目作"
+    },
+    {
+      "id": "29233",
+      "title": "テムパル～アイテムの力～",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29233",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/33/F_tv8Q/29233_1_2.png?1790645708451",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/33/F_tv8Q/29233_1_6.png?1790645708451",
+      "favorites": 48779,
+      "category": "注目作"
+    },
+    {
+      "id": "29250",
+      "title": "ドラゴンボール超 ビルス",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29250",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/50/fLRDcA/29250_1_2.png?1789114956648",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/50/fLRDcA/29250_1_6.png?1789114956648",
+      "favorites": 15169,
+      "category": "注目作"
+    },
+    {
+      "id": "29226",
+      "title": "弱気MAX令嬢なのに、辣腕婚約者様の賭けに乗ってしまった",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29226",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/26/IrpseA/29226_1_2.png?1788404408511",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/26/IrpseA/29226_1_6.png?1788404408511",
+      "favorites": 51865,
+      "category": "注目作"
+    },
+    {
+      "id": "28614",
+      "title": "mofusand animation",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28614",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/86/14/crN4xA/28614_1_2.png?1766544311122",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/86/14/crN4xA/28614_1_6.png?1766544311122",
+      "favorites": 10259,
+      "category": "注目作"
+    },
+    {
+      "id": "29276",
+      "title": "マジカル★エクスプローラー",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29276",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/76/U6KekQ/29276_1_2.png?1789527908919",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/76/U6KekQ/29276_1_6.png?1789527908919",
+      "favorites": 50253,
+      "category": "注目作"
+    },
+    {
+      "id": "29447",
+      "title": "ザ・ファブル",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29447",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/94/47/Ulzx0g/29447_1_2.png?1795657508211",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/94/47/Ulzx0g/29447_1_6.png?1795657508211",
+      "favorites": 14301,
+      "category": "注目作"
+    },
+    {
+      "id": "29265",
+      "title": "アオアシ Season2",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29265",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/65/HaXyoQ/29265_1_2.png?1789369875317",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/65/HaXyoQ/29265_1_6.png?1789369875317",
+      "favorites": 27411,
+      "category": "注目作"
+    },
+    {
+      "id": "28793",
+      "title": "ダイヤのA actⅡ -Second Season-",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28793",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/87/93/fGsqFw/28793_1_2.png?1773032708694",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/87/93/fGsqFw/28793_1_6.png?1773032708694",
+      "favorites": 30578,
+      "category": "注目作"
+    },
+    {
+      "id": "29283",
+      "title": "塩対応の佐藤さんが俺にだけ甘い",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29283",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/83/wzCdNg/29283_1_2.png?1789460107611",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/83/wzCdNg/29283_1_6.png?1789460107611",
+      "favorites": 57176,
+      "category": "注目作"
+    },
+    {
+      "id": "29253",
+      "title": "Battle Spirits [Re] 絶界の空",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29253",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/53/4gHp0w/29253_1_2.png?1789369808011",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/53/4gHp0w/29253_1_6.png?1789369808011",
+      "favorites": 10600,
+      "category": "注目作"
+    },
+    {
+      "id": "29386",
+      "title": "総集編 薬屋のひとりごと",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29386",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/86/OG40Ag/29386_1_2.png?1792744509126",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/86/OG40Ag/29386_1_6.png?1792744509126",
+      "favorites": 19351,
+      "category": "注目作"
+    },
+    {
+      "id": "25853",
+      "title": "ブラッククローバー（第1話～第102話・JSAF2018スペシャルアニメ）",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=25853",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/58/53/jTCFrA/25853_1_2.png?1664248664650",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/58/53/jTCFrA/25853_1_6.png?1664248664650",
+      "favorites": 43190,
+      "category": "注目作"
+    },
+    {
+      "id": "24242",
+      "title": "進撃の巨人 The Final Season",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=24242",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/42/42/T0yi6A/24242_1_2.png?1698649204810",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/42/42/T0yi6A/24242_1_6.png?1698649204810",
+      "favorites": 170686,
+      "category": "注目作"
+    },
+    {
+      "id": "21292",
+      "title": "美味しんぼ【デジタルリマスター版】",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21292",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/12/92/FFnzrA/21292_1_2.png?1551270222000",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/12/92/FFnzrA/21292_1_6.png?1551270222000",
+      "favorites": 6172,
+      "category": "注目作"
+    },
+    {
+      "id": "28826",
+      "title": "夜桜さんちの大作戦 第２期",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28826",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/88/26/o73kMg/28826_1_2.png?1790754908566",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/88/26/o73kMg/28826_1_6.png?1790754908566",
+      "favorites": 43844,
+      "category": "注目作"
+    },
+    {
+      "id": "29305",
+      "title": "朱色の仮面",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29305",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/93/05/TIRtKA/29305_1_2.png?1790662280111",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/93/05/TIRtKA/29305_1_6.png?1790662280111",
+      "favorites": 27431,
+      "category": "注目作"
+    },
+    {
+      "id": "29282",
+      "title": "桃源暗鬼 ～日光・華厳の滝編～",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29282",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/82/4CRe_Q/29282_1_2.png?1789461908871",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/82/4CRe_Q/29282_1_6.png?1789461908871",
+      "favorites": 32564,
+      "category": "注目作"
+    },
+    {
+      "id": "29269",
+      "title": "#ゾンビさがしてます",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29269",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/69/3qGGEg/29269_1_2.png?1789536974858",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/69/3qGGEg/29269_1_6.png?1789536974858",
+      "favorites": 20549,
+      "category": "注目作"
+    },
+    {
+      "id": "28352",
+      "title": "千歳くんはラムネ瓶のなか",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=28352",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/83/52/T6m8ZA/28352_1_2.png?1791300609148",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/83/52/T6m8ZA/28352_1_6.png?1791300609148",
+      "favorites": 76124,
       "category": "注目作"
     },
     {
@@ -2223,34 +2214,43 @@ window.__DANIME_WORKS__ = {
       "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=27364",
       "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/73/64/4TUoyg/27364_1_2.png?1726215326574",
       "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/73/64/4TUoyg/27364_1_6.png?1726215326574",
-      "favorites": 94809,
+      "favorites": 94830,
       "category": "注目作"
     },
     {
-      "id": "26310",
-      "title": "ちいかわ シーズン1",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26310",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/63/10/h4pgrA/26310_1_2.png?1777515081433",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/63/10/h4pgrA/26310_1_6.png?1777515081433",
-      "favorites": 63457,
+      "id": "21238",
+      "title": "ワールドトリガー",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=21238",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/12/38/XbK6SQ/21238_1_2.png?1551269802000",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/12/38/XbK6SQ/21238_1_6.png?1551269802000",
+      "favorites": 176073,
       "category": "注目作"
     },
     {
-      "id": "29194",
-      "title": "ガールズ＆パンツァー もっとらぶらぶ作戦です！",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29194",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/91/94/GUi6fQ/29194_1_2.png?1788759070537",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/91/94/GUi6fQ/29194_1_6.png?1788759070537",
-      "favorites": 19707,
+      "id": "26811",
+      "title": "佐々木とピーちゃん",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=26811",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/68/11/gkIP6w/26811_1_2.png?1702351804965",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/68/11/gkIP6w/26811_1_6.png?1702351804965",
+      "favorites": 73083,
       "category": "注目作"
     },
     {
-      "id": "29292",
-      "title": "超巡！超条先輩",
-      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29292",
-      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/92/qE0MqQ/29292_1_2.png?1789622109009",
-      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/92/qE0MqQ/29292_1_6.png?1789622109009",
-      "favorites": 19722,
+      "id": "29128",
+      "title": "ふつつかな悪女ではございますが ～雛宮蝶鼠とりかえ伝～",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29128",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/91/28/I97CCg/29128_1_2.png?1797838208034",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/91/28/I97CCg/29128_1_6.png?1797838208034",
+      "favorites": 78811,
+      "category": "注目作"
+    },
+    {
+      "id": "29296",
+      "title": "パンどろぼう",
+      "url": "https://animestore.docomo.ne.jp/animestore/ci_pc?workId=29296",
+      "cover": "https://cs1.animestore.docomo.ne.jp/anime/2/92/96/xDM9bw/29296_1_2.png?1789728072032",
+      "coverFallback": "https://cs1.animestore.docomo.ne.jp/anime/2/92/96/xDM9bw/29296_1_6.png?1789728072032",
+      "favorites": 8749,
       "category": "注目作"
     }
   ]
