@@ -1,6 +1,7 @@
 window.__ARTICLE_IMAGES__ = {
   "https://note.com/shiori_02_14_/n/n00f47b24fba6": "https://assets.st-note.com/production/uploads/images/280950915/rectangle_large_type_2_58ffc76676e1da34f882dab025a80f1a.jpeg?fit=bounds&quality=85&width=640",
   "https://note.com/shiori_02_14_/n/n120f55f9ef2d": "https://assets.st-note.com/production/uploads/images/358283491/rectangle_large_type_2_ec49eab9480dbd468c0be841f282e736.png?fit=bounds&quality=85&width=640",
+  "https://note.com/shiori_02_14_/n/n13e8ce39d8ea": "https://d2l930y2yx77uc.cloudfront.net/production/social_images/9e8b55f1411fefbd194e59916f1d6910f97ecf59.png",
   "https://note.com/shiori_02_14_/n/n16eb4ef20c0e": "https://assets.st-note.com/production/uploads/images/352098124/rectangle_large_type_2_869a5faf09de0760c4ccc82aa76bf717.jpg?fit=bounds&quality=85&width=640",
   "https://note.com/shiori_02_14_/n/n19f4742fd92e": "https://assets.st-note.com/production/uploads/images/263359172/rectangle_large_type_2_84d328338d8222b6bc636dcdecb769c7.jpg?fit=bounds&quality=85&width=640",
   "https://note.com/shiori_02_14_/n/n2052af4dd9c2": "https://assets.st-note.com/production/uploads/images/299174508/rectangle_large_type_2_bc8582859b1346c552c2f9507099e14b.png?fit=bounds&quality=85&width=640",
